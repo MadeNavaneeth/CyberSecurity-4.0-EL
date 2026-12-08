@@ -1,0 +1,39 @@
+{
+    "title": "Mappa di Rete",
+    "strings": {
+        "description": "Visualizza la topologia di rete e le connessioni fisiche tra gli asset industriali",
+        "filters": "Filtri",
+        "filterBySite": "Filtra per Sito",
+        "filterByAssetType": "Filtra per Tipo di Asset",
+        "filterByProtocol": "Filtra per Protocollo",
+        "showOnlyConnected": "Mostra solo asset connessi",
+        "allSites": "Tutti i siti",
+        "allTypes": "Tutti i tipi",
+        "allProtocols": "Tutti i protocolli",
+        "clearFilters": "Cancella filtri",
+        "exportMap": "Esporta mappa",
+        "totalAssets": "Asset totali",
+        "connectedAssets": "Asset connessi",
+        "totalConnections": "Connessioni totali",
+        "isolatedAssets": "Asset isolati",
+        "networkTopology": "Topologia di Rete",
+        "zoomIn": "Zoom avanti",
+        "zoomOut": "Zoom indietro",
+        "resetView": "Ripristina vista",
+        "fitToScreen": "Adatta allo schermo",
+        "togglePhysics": "Attiva/Disattiva fisica",
+        "loading": "Caricamento...",
+        "assetDetails": "Dettagli Asset",
+        "assetType": "Tipo di Asset",
+        "site": "Sito",
+        "status": "Stato",
+        "riskScore": "Punteggio di Rischio",
+        "connections": "Connessioni",
+        "viewDetails": "Visualizza dettagli",
+        "exportInfo": "Informazioni esportazione",
+        "exportNotImplemented": "L'esportazione della mappa non è ancora implementata"
+    },
+    "messages": {
+        "fetchError": "Errore nel caricamento dei dati della mappa di rete"
+    }
+}

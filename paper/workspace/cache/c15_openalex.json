@@ -1,0 +1,889 @@
+{
+  "id": "https://openalex.org/W2794421626",
+  "doi": "https://doi.org/10.6028/nist.sp.800-30r1",
+  "title": "Guide for conducting risk assessments",
+  "display_name": "Guide for conducting risk assessments",
+  "alternate_titles": [],
+  "publication_year": 2012,
+  "publication_date": "2012-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+    "openalex": "https://openalex.org/W2794421626",
+    "doi": "https://doi.org/10.6028/nist.sp.800-30r1",
+    "mag": "2794421626"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.6028/nist.sp.800-30r1",
+    "doi": "https://doi.org/10.6028/nist.sp.800-30r1",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.6028/nist.sp.800-30r1",
+    "pdf_url": "https://doi.org/10.6028/nist.sp.800-30r1",
+    "source": null,
+    "license": "public-domain",
+    "license_id": "https://openalex.org/licenses/public-domain",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Institute of Standards and Technology",
+    "raw_type": "report"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W2794421626"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "report",
+  "is_traditional": false,
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.6028/nist.sp.800-30r1",
+    "any_repository_has_fulltext": false
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": null,
+        "display_name": "Joint Task Force Transformation Initiative",
+        "type": "organization",
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Joint Task Force Transformation Initiative",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": null,
+  "has_fulltext": true,
+  "cited_by_count": 659,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": null,
+  "cited_by_percentile_year": {
+    "min": 99,
+    "max": 100
+  },
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10734",
+    "display_name": "Information and Cyber Security",
+    "score": 0.9976000189781189,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10734",
+      "display_name": "Information and Cyber Security",
+      "score": 0.9976000189781189,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12479",
+      "display_name": "Web Application Security Vulnerabilities",
+      "score": 0.0005000000237487257,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11572",
+      "display_name": "Information Technology Governance and Strategy",
+      "score": 0.0003000000142492354,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1404",
+        "display_name": "Management Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/risk-assessment",
+      "display_name": "risk assessment",
+      "score": 0.9670000076293945
+    },
+    {
+      "id": "https://openalex.org/keywords/information-security",
+      "display_name": "information security",
+      "score": 0.847000002861023
+    },
+    {
+      "id": "https://openalex.org/keywords/federal-information-security-management-act",
+      "display_name": "FISMA",
+      "score": 0.8309999704360962
+    },
+    {
+      "id": "https://openalex.org/keywords/federal-information-systems",
+      "display_name": "federal information systems",
+      "score": 0.7059999704360962
+    },
+    {
+      "id": "https://openalex.org/keywords/information-security-standards",
+      "display_name": "information security standards",
+      "score": 0.5839999914169312
+    },
+    {
+      "id": "https://openalex.org/keywords/risk-management",
+      "display_name": "risk management",
+      "score": 0.45899999141693115
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C12174686",
+      "wikidata": "https://www.wikidata.org/wiki/Q1058438",
+      "display_name": "Risk assessment",
+      "level": 2,
+      "score": 0.4107779860496521
+    },
+    {
+      "id": "https://openalex.org/C39432304",
+      "wikidata": "https://www.wikidata.org/wiki/Q188847",
+      "display_name": "Environmental science",
+      "level": 0,
+      "score": 0.37936583161354065
+    },
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.3316943049430847
+    },
+    {
+      "id": "https://openalex.org/C112930515",
+      "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+      "display_name": "Risk analysis (engineering)",
+      "level": 1,
+      "score": 0.32858264446258545
+    },
+    {
+      "id": "https://openalex.org/C144133560",
+      "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+      "display_name": "Business",
+      "level": 0,
+      "score": 0.22532102465629578
+    },
+    {
+      "id": "https://openalex.org/C38652104",
+      "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+      "display_name": "Computer security",
+      "level": 1,
+      "score": 0.06595116853713989
+    }
+  ],
+  "mesh": [],
+  "locations_count": 4,
+  "locations": [
+    {
+      "id": "doi:10.6028/nist.sp.800-30r1",
+      "doi": "https://doi.org/10.6028/nist.sp.800-30r1",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.6028/nist.sp.800-30r1",
+      "pdf_url": "https://doi.org/10.6028/nist.sp.800-30r1",
+      "source": null,
+      "license": "public-domain",
+      "license_id": "https://openalex.org/licenses/public-domain",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "National Institute of Standards and Technology",
+      "raw_type": "report"
+    },
+    {
+      "id": "pmh:oai:CiteSeerX.psu:10.1.1.220.9765",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.220.9765",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "http://csrc.nist.gov/publications/drafts/800-30-rev1/SP800-30-Rev1-ipd.pdf",
+      "raw_type": "text"
+    },
+    {
+      "id": "pmh:oai:CiteSeerX.psu:10.1.1.227.7462",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.227.7462",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "http://csrc.ncsl.nist.gov/publications/drafts/800-30-rev1/SP800-30-Rev1-ipd.pdf",
+      "raw_type": "text"
+    },
+    {
+      "id": "pmh:oai:CiteSeerX.psu:10.1.1.258.8430",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.258.8430",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "http://csrc.nist.gov/publications/nistpubs/800-30-rev1/sp800_30_r1.pdf",
+      "raw_type": "text"
+    }
+  ],
+  "best_oa_location": {
+    "id": "doi:10.6028/nist.sp.800-30r1",
+    "doi": "https://doi.org/10.6028/nist.sp.800-30r1",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.6028/nist.sp.800-30r1",
+    "pdf_url": "https://doi.org/10.6028/nist.sp.800-30r1",
+    "source": null,
+    "license": "public-domain",
+    "license_id": "https://openalex.org/licenses/public-domain",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Institute of Standards and Technology",
+    "raw_type": "report"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+    {
+      "id": "https://openalex.org/F4320312530",
+      "display_name": "Office of the Director of National Intelligence",
+      "ror": "https://ror.org/01v3fsc55"
+    },
+    {
+      "id": "https://openalex.org/F4320315885",
+      "display_name": "Australian Government",
+      "ror": "https://ror.org/0314h5y94"
+    },
+    {
+      "id": "https://openalex.org/F4320332178",
+      "display_name": "National Institute of Standards and Technology",
+      "ror": "https://ror.org/05xpvk416"
+    },
+    {
+      "id": "https://openalex.org/F4320337349",
+      "display_name": "NIH Office of the Director",
+      "ror": "https://ror.org/00fj8a872"
+    }
+  ],
+  "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2794421626.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2794421626.grobid-xml"
+  },
+  "referenced_works_count": 1,
+  "referenced_works": [
+    "https://openalex.org/W7100893856"
+  ],
+  "related_works": [
+    "https://openalex.org/W2726910570",
+    "https://openalex.org/W2657095061",
+    "https://openalex.org/W2665963886",
+    "https://openalex.org/W4250184690",
+    "https://openalex.org/W2617200927",
+    "https://openalex.org/W4205197389",
+    "https://openalex.org/W2892412031",
+    "https://openalex.org/W4246377012",
+    "https://openalex.org/W2789825598",
+    "https://openalex.org/W3012301758"
+  ],
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      66,
+      170
+    ],
+    "publication": [
+      1,
+      118,
+      171
+    ],
+    "has": [
+      2
+    ],
+    "been": [
+      3
+    ],
+    "developed": [
+      4
+    ],
+    "by": [
+      5,
+      135,
+      175,
+      197
+    ],
+    "NIST": [
+      6
+    ],
+    "to": [
+      7,
+      48,
+      122,
+      186
+    ],
+    "further": [
+      8
+    ],
+    "its": [
+      9
+    ],
+    "statutory": [
+      10,
+      141
+    ],
+    "responsibilities": [
+      11
+    ],
+    "under": [
+      12,
+      140
+    ],
+    "the": [
+      13,
+      53,
+      71,
+      74,
+      124,
+      136,
+      153,
+      157,
+      163,
+      189
+    ],
+    "Federal": [
+      14,
+      111
+    ],
+    "Information": [
+      15,
+      87,
+      113
+    ],
+    "Security": [
+      16,
+      109
+    ],
+    "Management": [
+      17,
+      77
+    ],
+    "Act": [
+      18
+    ],
+    "(FISMA),": [
+      19
+    ],
+    "Public": [
+      20
+    ],
+    "Law": [
+      21
+    ],
+    "(P.L.)": [
+      22
+    ],
+    "107-347.NIST": [
+      23
+    ],
+    "is": [
+      24,
+      68,
+      102,
+      183
+    ],
+    "responsible": [
+      25
+    ],
+    "for": [
+      26,
+      36
+    ],
+    "developing": [
+      27
+    ],
+    "information": [
+      28,
+      38,
+      101
+    ],
+    "security": [
+      29,
+      50
+    ],
+    "standards": [
+      30,
+      42,
+      125
+    ],
+    "and": [
+      31,
+      43,
+      78,
+      126,
+      130,
+      182
+    ],
+    "guidelines,": [
+      32
+    ],
+    "including": [
+      33
+    ],
+    "minimum": [
+      34
+    ],
+    "requirements": [
+      35,
+      72
+    ],
+    "federal": [
+      37,
+      58,
+      133,
+      168
+    ],
+    "systems,": [
+      39
+    ],
+    "but": [
+      40
+    ],
+    "such": [
+      41,
+      64
+    ],
+    "guidelines": [
+      44,
+      127,
+      146
+    ],
+    "shall": [
+      45
+    ],
+    "not": [
+      46,
+      184
+    ],
+    "apply": [
+      47
+    ],
+    "national": [
+      49
+    ],
+    "systems": [
+      51
+    ],
+    "without": [
+      52
+    ],
+    "express": [
+      54
+    ],
+    "approval": [
+      55
+    ],
+    "of": [
+      56,
+      73,
+      76,
+      97,
+      110,
+      138,
+      156,
+      159,
+      162
+    ],
+    "appropriate": [
+      57
+    ],
+    "officials": [
+      59
+    ],
+    "exercising": [
+      60
+    ],
+    "policy": [
+      61
+    ],
+    "authority": [
+      62
+    ],
+    "over": [
+      63
+    ],
+    "systems.": [
+      65
+    ],
+    "guideline": [
+      67
+    ],
+    "consistent": [
+      69
+    ],
+    "with": [
+      70
+    ],
+    "Office": [
+      75
+    ],
+    "Budget": [
+      79
+    ],
+    "(OMB)": [
+      80
+    ],
+    "Circular": [
+      81,
+      92,
+      105
+    ],
+    "A-130,": [
+      82,
+      93,
+      106
+    ],
+    "Section": [
+      83
+    ],
+    "8b(3),": [
+      84
+    ],
+    "Securing": [
+      85
+    ],
+    "Agency": [
+      86
+    ],
+    "Systems,": [
+      88
+    ],
+    "as": [
+      89,
+      149
+    ],
+    "analyzed": [
+      90
+    ],
+    "in": [
+      91,
+      104,
+      116,
+      188
+    ],
+    "Appendix": [
+      94,
+      107
+    ],
+    "IV:": [
+      95
+    ],
+    "Analysis": [
+      96
+    ],
+    "Key": [
+      98
+    ],
+    "Sections.": [
+      99
+    ],
+    "Supplemental": [
+      100
+    ],
+    "provided": [
+      103
+    ],
+    "III,": [
+      108
+    ],
+    "Automated": [
+      112
+    ],
+    "Resources.": [
+      114
+    ],
+    "Nothing": [
+      115
+    ],
+    "this": [
+      117
+    ],
+    "should": [
+      119,
+      144
+    ],
+    "be": [
+      120,
+      147,
+      173,
+      195
+    ],
+    "taken": [
+      121
+    ],
+    "contradict": [
+      123
+    ],
+    "made": [
+      128
+    ],
+    "mandatory": [
+      129
+    ],
+    "binding": [
+      131
+    ],
+    "on": [
+      132,
+      178
+    ],
+    "agencies": [
+      134
+    ],
+    "Secretary": [
+      137,
+      158
+    ],
+    "Commerce": [
+      139
+    ],
+    "authority.": [
+      142
+    ],
+    "Nor": [
+      143
+    ],
+    "these": [
+      145
+    ],
+    "interpreted": [
+      148
+    ],
+    "altering": [
+      150
+    ],
+    "or": [
+      151,
+      165
+    ],
+    "superseding": [
+      152
+    ],
+    "existing": [
+      154
+    ],
+    "authorities": [
+      155
+    ],
+    "Commerce,": [
+      160
+    ],
+    "Director": [
+      161
+    ],
+    "OMB,": [
+      164
+    ],
+    "any": [
+      166
+    ],
+    "other": [
+      167
+    ],
+    "official.": [
+      169
+    ],
+    "may": [
+      172
+    ],
+    "used": [
+      174
+    ],
+    "nongovernmental": [
+      176
+    ],
+    "organizations": [
+      177
+    ],
+    "a": [
+      179
+    ],
+    "voluntary": [
+      180
+    ],
+    "basis": [
+      181
+    ],
+    "subject": [
+      185
+    ],
+    "copyright": [
+      187
+    ],
+    "United": [
+      190
+    ],
+    "States.": [
+      191
+    ],
+    "Attribution": [
+      192
+    ],
+    "would,": [
+      193
+    ],
+    "however,": [
+      194
+    ],
+    "appreciated": [
+      196
+    ],
+    "NIST.": [
+      198
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2794421626",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 173
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 87
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 75
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 41
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 41
+    },
+    {
+      "year": 2021,
+      "cited_by_count": 52
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 46
+    },
+    {
+      "year": 2019,
+      "cited_by_count": 23
+    },
+    {
+      "year": 2018,
+      "cited_by_count": 25
+    },
+    {
+      "year": 2017,
+      "cited_by_count": 12
+    },
+    {
+      "year": 2016,
+      "cited_by_count": 13
+    },
+    {
+      "year": 2015,
+      "cited_by_count": 5
+    },
+    {
+      "year": 2014,
+      "cited_by_count": 10
+    },
+    {
+      "year": 2013,
+      "cited_by_count": 8
+    },
+    {
+      "year": 2012,
+      "cited_by_count": 4
+    }
+  ],
+  "updated_date": "2026-12-06T13:09:03.798945",
+  "created_date": "2018-03-29T00:00:00"
+}

@@ -1,0 +1,859 @@
+{
+  "id": "https://openalex.org/W2730472565",
+  "doi": "https://doi.org/10.6028/nist.ir.7435",
+  "title": "The common vulnerability scoring system (CVSS) and its applicability to federal agency systems",
+  "display_name": "The common vulnerability scoring system (CVSS) and its applicability to federal agency systems",
+  "alternate_titles": [],
+  "publication_year": 2007,
+  "publication_date": "2007-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+    "openalex": "https://openalex.org/W2730472565",
+    "doi": "https://doi.org/10.6028/nist.ir.7435",
+    "mag": "2730472565"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.6028/nist.ir.7435",
+    "doi": "https://doi.org/10.6028/nist.ir.7435",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.6028/nist.ir.7435",
+    "pdf_url": "https://doi.org/10.6028/nist.ir.7435",
+    "source": null,
+    "license": "public-domain",
+    "license_id": "https://openalex.org/licenses/public-domain",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Institute of Standards and Technology",
+    "raw_type": "report"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W2730472565"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "report",
+  "is_traditional": false,
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.6028/nist.ir.7435",
+    "any_repository_has_fulltext": false
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5038083931",
+        "display_name": "Peter Mell",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0003-2938-897X",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-2938-897X"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Peter Mell",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5003293104",
+        "display_name": "Karen A. Scarfone",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0001-6334-9486",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-6334-9486"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Karen Scarfone",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5002725626",
+        "display_name": "Sasha Romanosky",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Sasha Romanosky",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": null,
+  "has_fulltext": true,
+  "cited_by_count": 93,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": null,
+  "cited_by_percentile_year": {
+    "min": 95,
+    "max": 96
+  },
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10734",
+    "display_name": "Information and Cyber Security",
+    "score": 0.9125999808311462,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10734",
+      "display_name": "Information and Cyber Security",
+      "score": 0.9125999808311462,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12479",
+      "display_name": "Web Application Security Vulnerabilities",
+      "score": 0.08320000022649765,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11424",
+      "display_name": "Security and Verification in Computing",
+      "score": 0.000699999975040555,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1708",
+        "display_name": "Hardware and Architecture"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/cvss",
+      "display_name": "CVSS",
+      "score": 0.9950000047683716
+    },
+    {
+      "id": "https://openalex.org/keywords/vulnerability-scoring",
+      "display_name": "vulnerability scoring",
+      "score": 0.7369999885559082
+    },
+    {
+      "id": "https://openalex.org/keywords/cybersecurity",
+      "display_name": "cybersecurity",
+      "score": 0.7360000014305115
+    },
+    {
+      "id": "https://openalex.org/keywords/vulnerability-assessment",
+      "display_name": "vulnerability assessment",
+      "score": 0.49900001287460327
+    },
+    {
+      "id": "https://openalex.org/keywords/risk-assessment",
+      "display_name": "risk assessment",
+      "score": 0.45899999141693115
+    },
+    {
+      "id": "https://openalex.org/keywords/information-security-standards",
+      "display_name": "information security standards",
+      "score": 0.45100000500679016
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C108170787",
+      "wikidata": "https://www.wikidata.org/wiki/Q3951828",
+      "display_name": "Agency (philosophy)",
+      "level": 2,
+      "score": 0.7772232294082642
+    },
+    {
+      "id": "https://openalex.org/C95713431",
+      "wikidata": "https://www.wikidata.org/wiki/Q631425",
+      "display_name": "Vulnerability (computing)",
+      "level": 2,
+      "score": 0.7097823619842529
+    },
+    {
+      "id": "https://openalex.org/C167063184",
+      "wikidata": "https://www.wikidata.org/wiki/Q1400839",
+      "display_name": "Vulnerability assessment",
+      "level": 3,
+      "score": 0.501500129699707
+    },
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.4050731658935547
+    },
+    {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.3202171325683594
+    },
+    {
+      "id": "https://openalex.org/C38652104",
+      "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+      "display_name": "Computer security",
+      "level": 1,
+      "score": 0.2369382381439209
+    },
+    {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.18792718648910522
+    },
+    {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.11423316597938538
+    },
+    {
+      "id": "https://openalex.org/C77805123",
+      "wikidata": "https://www.wikidata.org/wiki/Q161272",
+      "display_name": "Social psychology",
+      "level": 1,
+      "score": 0.07572367787361145
+    },
+    {
+      "id": "https://openalex.org/C36289849",
+      "wikidata": "https://www.wikidata.org/wiki/Q34749",
+      "display_name": "Social science",
+      "level": 1,
+      "score": 0.06699159741401672
+    },
+    {
+      "id": "https://openalex.org/C137176749",
+      "wikidata": "https://www.wikidata.org/wiki/Q4105337",
+      "display_name": "Psychological resilience",
+      "level": 2,
+      "score": 0.0
+    }
+  ],
+  "mesh": [],
+  "locations_count": 2,
+  "locations": [
+    {
+      "id": "doi:10.6028/nist.ir.7435",
+      "doi": "https://doi.org/10.6028/nist.ir.7435",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.6028/nist.ir.7435",
+      "pdf_url": "https://doi.org/10.6028/nist.ir.7435",
+      "source": null,
+      "license": "public-domain",
+      "license_id": "https://openalex.org/licenses/public-domain",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "National Institute of Standards and Technology",
+      "raw_type": "report"
+    },
+    {
+      "id": "pmh:oai:CiteSeerX.psu:10.1.1.74.2958",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.74.2958",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "http://csrc.nist.gov/publications/nistir/ir7435/NISTIR-7435.pdf",
+      "raw_type": "text"
+    }
+  ],
+  "best_oa_location": {
+    "id": "doi:10.6028/nist.ir.7435",
+    "doi": "https://doi.org/10.6028/nist.ir.7435",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.6028/nist.ir.7435",
+    "pdf_url": "https://doi.org/10.6028/nist.ir.7435",
+    "source": null,
+    "license": "public-domain",
+    "license_id": "https://openalex.org/licenses/public-domain",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Institute of Standards and Technology",
+    "raw_type": "report"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+    {
+      "id": "https://openalex.org/F4320332178",
+      "display_name": "National Institute of Standards and Technology",
+      "ror": "https://ror.org/05xpvk416"
+    }
+  ],
+  "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2730472565.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2730472565.grobid-xml"
+  },
+  "referenced_works_count": 1,
+  "referenced_works": [
+    "https://openalex.org/W2077937403"
+  ],
+  "related_works": [
+    "https://openalex.org/W2625667081",
+    "https://openalex.org/W2077937403",
+    "https://openalex.org/W3210360585",
+    "https://openalex.org/W2526474558",
+    "https://openalex.org/W2890730120",
+    "https://openalex.org/W7101121937",
+    "https://openalex.org/W2371002253",
+    "https://openalex.org/W2620244897",
+    "https://openalex.org/W7097036914",
+    "https://openalex.org/W4224214280"
+  ],
+  "abstract_inverted_index": {
+    "(NIST)": [
+      0
+    ],
+    "promotes": [
+      1
+    ],
+    "the": [
+      2,
+      13,
+      35,
+      46,
+      58,
+      140,
+      154,
+      161,
+      165
+    ],
+    "U.S.": [
+      3
+    ],
+    "economy": [
+      4
+    ],
+    "and": [
+      5,
+      16,
+      30,
+      37,
+      52,
+      55,
+      61,
+      78,
+      84,
+      91,
+      98,
+      145
+    ],
+    "public": [
+      6
+    ],
+    "welfare": [
+      7
+    ],
+    "by": [
+      8,
+      139
+    ],
+    "providing": [
+      9
+    ],
+    "technical": [
+      10,
+      31
+    ],
+    "leadership": [
+      11
+    ],
+    "for": [
+      12,
+      57,
+      164
+    ],
+    "nation’s": [
+      14
+    ],
+    "measurement": [
+      15
+    ],
+    "standards": [
+      17,
+      54
+    ],
+    "infrastructure.": [
+      18
+    ],
+    "ITL": [
+      19
+    ],
+    "develops": [
+      20
+    ],
+    "tests,": [
+      21
+    ],
+    "test": [
+      22
+    ],
+    "methods,": [
+      23
+    ],
+    "reference": [
+      24
+    ],
+    "data,": [
+      25
+    ],
+    "proof": [
+      26
+    ],
+    "of": [
+      27,
+      40,
+      48,
+      63,
+      96,
+      143
+    ],
+    "concept": [
+      28,
+      127
+    ],
+    "implementations,": [
+      29
+    ],
+    "analysis": [
+      32
+    ],
+    "to": [
+      33,
+      121,
+      134,
+      151
+    ],
+    "advance": [
+      34
+    ],
+    "development": [
+      36,
+      47
+    ],
+    "productive": [
+      38
+    ],
+    "use": [
+      39
+    ],
+    "information": [
+      41,
+      66
+    ],
+    "technology.": [
+      42
+    ],
+    "ITL’s": [
+      43,
+      75
+    ],
+    "responsibilities": [
+      44
+    ],
+    "include": [
+      45
+    ],
+    "technical,": [
+      49
+    ],
+    "physical,": [
+      50
+    ],
+    "administrative,": [
+      51
+    ],
+    "management": [
+      53
+    ],
+    "guidelines": [
+      56
+    ],
+    "cost-effective": [
+      59
+    ],
+    "security": [
+      60,
+      83
+    ],
+    "privacy": [
+      62
+    ],
+    "sensitive": [
+      64
+    ],
+    "unclassified": [
+      65
+    ],
+    "in": [
+      67,
+      81,
+      116,
+      119
+    ],
+    "Federal": [
+      68
+    ],
+    "computer": [
+      69,
+      82
+    ],
+    "systems.": [
+      70
+    ],
+    "This": [
+      71
+    ],
+    "Interagency": [
+      72,
+      100
+    ],
+    "Report": [
+      73,
+      101
+    ],
+    "discusses": [
+      74
+    ],
+    "research,": [
+      76
+    ],
+    "guidance,": [
+      77
+    ],
+    "outreach": [
+      79
+    ],
+    "efforts": [
+      80
+    ],
+    "its": [
+      85
+    ],
+    "collaborative": [
+      86
+    ],
+    "activities": [
+      87
+    ],
+    "with": [
+      88
+    ],
+    "industry,": [
+      89
+    ],
+    "government,": [
+      90
+    ],
+    "academic": [
+      92
+    ],
+    "organizations.": [
+      93
+    ],
+    "National": [
+      94,
+      141
+    ],
+    "Institute": [
+      95,
+      142
+    ],
+    "Standards": [
+      97,
+      144
+    ],
+    "Technology": [
+      99
+    ],
+    "7435": [
+      102
+    ],
+    "33": [
+      103
+    ],
+    "pages": [
+      104
+    ],
+    "(Aug.": [
+      105
+    ],
+    "2007)": [
+      106
+    ],
+    "Certain": [
+      107
+    ],
+    "commercial": [
+      108
+    ],
+    "entities,": [
+      109,
+      155
+    ],
+    "equipment,": [
+      110
+    ],
+    "or": [
+      111,
+      126,
+      137,
+      157
+    ],
+    "materials": [
+      112
+    ],
+    "may": [
+      113
+    ],
+    "be": [
+      114
+    ],
+    "identified": [
+      115
+    ],
+    "this": [
+      117
+    ],
+    "document": [
+      118
+    ],
+    "order": [
+      120
+    ],
+    "describe": [
+      122
+    ],
+    "an": [
+      123
+    ],
+    "experimental": [
+      124
+    ],
+    "procedure": [
+      125
+    ],
+    "adequately.": [
+      128
+    ],
+    "Such": [
+      129
+    ],
+    "identification": [
+      130
+    ],
+    "is": [
+      131,
+      148
+    ],
+    "not": [
+      132
+    ],
+    "intended": [
+      133,
+      150
+    ],
+    "imply": [
+      135,
+      152
+    ],
+    "recommendation": [
+      136
+    ],
+    "endorsement": [
+      138
+    ],
+    "Technology,": [
+      146
+    ],
+    "nor": [
+      147
+    ],
+    "it": [
+      149
+    ],
+    "that": [
+      153
+    ],
+    "materials,": [
+      156
+    ],
+    "equipment": [
+      158
+    ],
+    "are": [
+      159
+    ],
+    "necessarily": [
+      160
+    ],
+    "best": [
+      162
+    ],
+    "available": [
+      163
+    ],
+    "purpose.": [
+      166
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2730472565",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 8
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 7
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 9
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 5
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 4
+    },
+    {
+      "year": 2021,
+      "cited_by_count": 8
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 9
+    },
+    {
+      "year": 2019,
+      "cited_by_count": 5
+    },
+    {
+      "year": 2018,
+      "cited_by_count": 6
+    },
+    {
+      "year": 2017,
+      "cited_by_count": 4
+    },
+    {
+      "year": 2016,
+      "cited_by_count": 6
+    },
+    {
+      "year": 2015,
+      "cited_by_count": 4
+    },
+    {
+      "year": 2014,
+      "cited_by_count": 7
+    },
+    {
+      "year": 2013,
+      "cited_by_count": 3
+    }
+  ],
+  "updated_date": "2026-12-08T11:01:30.141942",
+  "created_date": "2017-07-14T00:00:00"
+}

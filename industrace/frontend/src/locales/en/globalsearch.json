@@ -1,0 +1,29 @@
+{
+    "strings": {
+        "placeholder": "Search by equipment name, tag, or site",
+        "results": "Results",
+        "noResults": "No results found",
+        "loading": "Searching…",
+        "search": "Search",
+        "clear": "Clear",
+        "select": "Select",
+        "view": "View",
+        "edit": "Edit",
+        "delete": "Delete",
+        "restore": "Restore",
+        "startTyping": "Enter at least two characters.",
+        "loginRequired": "Please log in to use this feature",
+        "workspace": "Search workspace",
+        "failed": "Search is unavailable right now."
+    },
+    "types": {
+        "asset": "Assets",
+        "site": "Sites",
+        "location": "Locations",
+        "manufacturer": "Manufacturers",
+        "contact": "Contacts",
+        "role": "Roles",
+        "user": "Users",
+        "supplier": "Suppliers"
+    }
+}

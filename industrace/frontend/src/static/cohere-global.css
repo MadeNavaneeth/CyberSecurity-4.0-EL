@@ -1,0 +1,809 @@
+/* ============================================================
+   Cohere design language — global shell & PrimeVue override
+   ------------------------------------------------------------
+   Phase A: app-wide restyle layer. This file is imported AFTER
+   `static/main.css` in `main.js`, so equal-specificity rules
+   here win the cascade over main.css and the saga-blue theme.
+
+   Scope rules:
+   - Visual only. No layout, no structure, no behavior.
+   - The Risk Register module (`.cohere-risk`, `.rr-masthead`,
+     `.rr-btn-*`) keeps full control of its own components:
+     those selectors carry higher specificity and no `!important`
+     is used here in ways that would fight them.
+   - `!important` is used sparingly, mirroring main.css, only
+     where the saga-blue theme or main.css needs to be beaten.
+   - Flat only: no gradients as UI fills, no box shadows.
+     Borders and hairlines do all structural work.
+   ============================================================ */
+
+/* ---------- 1 · Tokens ---------- */
+:root {
+  /* Brand & accent */
+  --cohere-black: #000000;
+  --near-black: #17171c;
+  --deep-green: #003c33;
+  --navy: #071829;
+  --blue: #1863dc;
+  --coral: #ff7759;
+
+  /* Ink & rules */
+  --ink: #212121;
+  --muted: #93939f;
+  --hairline: #d9d9dd;
+  --stone: #eeece7;
+
+  /* Semantic (flat) */
+  --green: #1e8449;
+  --amber: #b7950b;
+  --red: #c0392b;
+
+  /* Focus */
+  --cg-focus: #9b60aa;   /* input focus — violet */
+  --cg-ring: #4c6ee6;    /* focus-visible ring — blue */
+
+  /* Type */
+  --cg-display: 'Space Grotesk', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --cg-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --cg-mono: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Remap main.css semantic vars onto the Cohere palette so
+     existing consumers stay coherent without edits */
+  --background-color: #fbfaf7;
+  --card-bg: #ffffff;
+  --table-header-bg: #fbfaf7;
+  --table-row-bg: #ffffff;
+  --table-alt-row-bg: #fbfaf7;
+  --text-color: var(--ink);
+  --text-color-light: var(--muted);
+  --border-color: var(--hairline);
+  --primary-color: var(--near-black);
+  --primary-color-dark: var(--cohere-black);
+  --success-color: var(--green);
+  --danger-color: var(--red);
+  --warning-color: var(--amber);
+  --info-color: var(--blue);
+}
+
+/* ---------- 2 · Body / content canvas ---------- */
+body {
+  background: #fbfaf7 !important;
+  color: var(--ink) !important;
+  font-family: var(--cg-body) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--cg-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+a:hover {
+  color: #124ea6;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+::selection {
+  background: #ffd7cc;
+}
+
+/* ---------- 2b · Legacy main.css patterns (kept consistent) ---------- */
+.card, :deep(.p-card) {
+  background: #ffffff !important;
+  border: 1px solid var(--hairline) !important;
+  border-radius: 16px;
+}
+.form-control:focus {
+  outline: none;
+  border-color: var(--cg-focus);
+  box-shadow: 0 0 0 2px var(--cg-focus);
+}
+.btn-primary {
+  background-color: var(--near-black);
+  border: 1px solid var(--near-black);
+  border-radius: 9999px;
+  color: #ffffff;
+}
+.btn-primary:hover {
+  background-color: var(--cohere-black);
+  border-color: var(--cohere-black);
+}
+.btn-outline {
+  color: var(--ink);
+  border: 1px solid var(--hairline);
+  border-radius: 9999px;
+}
+.btn-outline:hover {
+  background-color: var(--stone);
+}
+.badge {
+  border-radius: 8px;
+  font-family: var(--cg-body);
+}
+.badge-success { background: #ffffff; color: var(--green); border: 1px solid #bcd8c8; }
+.badge-danger  { background: #ffffff; color: var(--red);   border: 1px solid #e5b8b2; }
+.badge-warning { background: #ffffff; color: var(--amber); border: 1px solid #e3d19a; }
+.badge-info    { background: #ffffff; color: var(--blue);  border: 1px solid #b9cff2; }
+
+/* ---------- 3 · Sidebar (near-black, coral active accent) ---------- */
+/* Note: scoped to `.modern-sidebar` (verified class in SidebarMenu.vue).
+   The blanket `[class*="sidebar"]` selector was deliberately NOT used —
+   it would also hit `.asset-detail-sidebar`, which is an intentional
+   light sticky card, not app-shell chrome. */
+.modern-sidebar {
+  background: #17171c !important;
+  border-right: 1px solid #17171c !important;
+  color: #ffffff !important;
+}
+.modern-sidebar .sidebar-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09) !important;
+}
+.modern-sidebar .collapse-btn {
+  color: #a5a5b2 !important;
+  transition: color 0.15s ease;
+}
+.modern-sidebar .collapse-btn:hover {
+  color: #ffffff !important;
+}
+.modern-sidebar .section-title {
+  color: #8f8f9c !important;
+}
+.modern-sidebar .sidebar-link {
+  color: #c7c7d1 !important;
+}
+.modern-sidebar .sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: #ffffff !important;
+}
+.modern-sidebar .sidebar-link.router-link-exact-active,
+.modern-sidebar .sidebar-link.router-link-active {
+  background: transparent !important;
+  color: #ff7759 !important;
+  box-shadow: inset 3px 0 0 #ff7759;
+}
+.modern-sidebar .sidebar-link.router-link-exact-active:hover,
+.modern-sidebar .sidebar-link.router-link-active:hover {
+  background: rgba(255, 119, 89, 0.08) !important;
+  color: #ff8f6e !important;
+}
+.modern-sidebar .sidebar-icon {
+  color: inherit !important;
+}
+.modern-sidebar .lang-select {
+  background: #17171c !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #ffffff !important;
+}
+.modern-sidebar .lang-select:focus {
+  outline: 2px solid var(--cg-ring);
+  outline-offset: 1px;
+  border-color: var(--cg-ring) !important;
+  box-shadow: none !important;
+}
+.modern-sidebar .sidebar-logout .logout-link {
+  color: #ff8f6e !important;
+}
+.modern-sidebar .sidebar-logout .logout-link:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: #ffd0c4 !important;
+}
+
+/* ---------- 4 · Buttons (.p-button) ---------- */
+/* Base: near-black pill CTA on light canvas */
+.p-button {
+  background: var(--near-black);
+  border: 1px solid var(--near-black);
+  color: #ffffff;
+  border-radius: 9999px;
+  font-family: var(--cg-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  background-image: none;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.p-button:enabled:hover {
+  background: var(--cohere-black);
+  border-color: var(--cohere-black);
+  color: #ffffff;
+}
+.p-button:enabled:active {
+  background: #2a2a31;
+  border-color: #2a2a31;
+}
+.p-button:disabled,
+.p-button.p-disabled {
+  opacity: 0.45;
+}
+
+/* Secondary — 1px hairline outline pill, transparent fill */
+.p-button-secondary {
+  background: transparent;
+  border: 1px solid var(--hairline);
+  color: var(--ink);
+  border-radius: 9999px;
+}
+.p-button-secondary:enabled:hover {
+  background: var(--stone);
+  border-color: var(--hairline);
+  color: var(--ink);
+}
+.p-button-secondary:enabled:active {
+  background: #e0ded8;
+  border-color: #e0ded8;
+  color: var(--ink);
+}
+
+/* Text — quiet text-action, ink, hover action blue */
+.p-button-text {
+  background: transparent;
+  border: none;
+  color: var(--ink);
+  border-radius: 6px;
+}
+.p-button-text:enabled:hover {
+  background: transparent;
+  color: var(--blue);
+}
+.p-button-text:enabled:active {
+  background: transparent;
+  color: #124ea6;
+}
+
+/* Link-style */
+.p-button-link {
+  background: transparent;
+  border: none;
+  color: var(--blue);
+  border-radius: 6px;
+}
+.p-button-link:enabled:hover {
+  background: transparent;
+  color: #124ea6;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Outlined (no severity) — ink outline pill */
+.p-button.p-button-outlined {
+  background: transparent;
+  border: 1px solid var(--near-black);
+  color: var(--ink);
+  border-radius: 9999px;
+}
+.p-button.p-button-outlined:enabled:hover {
+  background: var(--stone);
+  border-color: var(--near-black);
+  color: var(--ink);
+}
+
+/* Severity fills — flat, desaturated */
+.p-button-success {
+  background: var(--green);
+  border: 1px solid var(--green);
+  color: #ffffff;
+}
+.p-button-success:enabled:hover {
+  background: #186b3c;
+  border-color: #186b3c;
+  color: #ffffff;
+}
+.p-button-danger {
+  background: var(--red);
+  border: 1px solid var(--red);
+  color: #ffffff;
+}
+.p-button-danger:enabled:hover {
+  background: #a5301f;
+  border-color: #a5301f;
+  color: #ffffff;
+}
+.p-button-warning {
+  background: var(--amber);
+  border: 1px solid var(--amber);
+  color: var(--near-black);
+}
+.p-button-warning:enabled:hover {
+  background: #a0830a;
+  border-color: #a0830a;
+  color: var(--near-black);
+}
+.p-button-info {
+  background: var(--navy);
+  border: 1px solid var(--navy);
+  color: #ffffff;
+}
+.p-button-info:enabled:hover {
+  background: #0d2136;
+  border-color: #0d2136;
+  color: #ffffff;
+}
+.p-button-help {
+  background: var(--stone);
+  border: 1px solid var(--hairline);
+  color: var(--ink);
+}
+.p-button-help:enabled:hover {
+  background: #e4e2dc;
+  border-color: var(--hairline);
+  color: var(--ink);
+}
+
+/* Severity on outlined — colored text + border, transparent fill */
+.p-button-outlined.p-button-success { background: transparent; border: 1px solid var(--green); color: var(--green); }
+.p-button-outlined.p-button-success:enabled:hover { background: #eef6f0; border: 1px solid var(--green); color: var(--green); }
+.p-button-outlined.p-button-danger  { background: transparent; border: 1px solid var(--red);   color: var(--red); }
+.p-button-outlined.p-button-danger:enabled:hover  { background: #fbeeeb; border: 1px solid var(--red);   color: var(--red); }
+.p-button-outlined.p-button-warning { background: transparent; border: 1px solid var(--amber); color: #7a5c00; }
+.p-button-outlined.p-button-warning:enabled:hover { background: #fdf6dc; border: 1px solid var(--amber); color: #7a5c00; }
+.p-button-outlined.p-button-info    { background: transparent; border: 1px solid var(--blue);  color: var(--blue); }
+.p-button-outlined.p-button-info:enabled:hover    { background: #eef4fe; border: 1px solid var(--blue);  color: var(--blue); }
+
+/* Severity on text — colored text only */
+.p-button-text.p-button-success { color: var(--green); }
+.p-button-text.p-button-success:enabled:hover { color: #186b3c; background: transparent; }
+.p-button-text.p-button-danger  { color: var(--red); }
+.p-button-text.p-button-danger:enabled:hover  { color: #a5301f; background: transparent; }
+.p-button-text.p-button-warning { color: #7a5c00; }
+.p-button-text.p-button-warning:enabled:hover { color: #5c4600; background: transparent; }
+.p-button-text.p-button-info    { color: var(--blue); }
+.p-button-text.p-button-info:enabled:hover    { color: #124ea6; background: transparent; }
+
+/* Icon-only buttons — 8px radius, square-ish target */
+.p-button-icon-only {
+  border-radius: 8px;
+}
+
+/* Segmented control (.p-selectbutton) — flat, hairline, near-black selected */
+.p-selectbutton {
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.p-selectbutton .p-button {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: var(--ink);
+}
+.p-selectbutton .p-button:enabled:hover {
+  background: var(--stone);
+  color: var(--ink);
+}
+.p-selectbutton .p-button.p-highlight {
+  background: var(--near-black);
+  border: none;
+  color: #ffffff;
+}
+.p-selectbutton .p-button.p-highlight:hover {
+  background: var(--cohere-black);
+  color: #ffffff;
+}
+
+/* Buttons inside input groups (e.g. calendar trigger) attach to the input */
+.p-inputgroup .p-button,
+.p-calendar .p-datepicker-trigger.p-button {
+  border-radius: 0 8px 8px 0;
+}
+.p-calendar .p-datepicker-trigger.p-button {
+  background: var(--near-black);
+  border: 1px solid var(--near-black);
+  color: #ffffff;
+}
+.p-calendar .p-datepicker-trigger.p-button:enabled:hover {
+  background: var(--cohere-black);
+  border-color: var(--cohere-black);
+}
+
+/* ---------- 5 · DataTable ---------- */
+.p-datatable .p-datatable-thead > tr > th {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 2px solid var(--ink) !important;
+  color: var(--muted);
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: none;
+  padding: 0.7rem 1rem;
+}
+.p-datatable .p-datatable-tbody > tr > td {
+  border: none !important;
+  border-bottom: 1px solid var(--hairline) !important;
+  color: var(--ink);
+}
+/* Zebra off */
+.p-datatable.p-datatable-striped .p-datatable-tbody > tr:nth-child(even) > td,
+.p-datatable .p-datatable-tbody > tr:nth-child(even) {
+  background: transparent !important;
+}
+/* Hover — pale blue wash */
+.p-datatable .p-datatable-tbody > tr:hover > td {
+  background: #f1f5ff !important;
+}
+/* Selected — deeper pale blue */
+.p-datatable .p-datatable-tbody > tr.p-highlight > td {
+  background: #eaf0fb !important;
+  color: var(--ink) !important;
+}
+.p-datatable .p-sortable-column:hover {
+  background: var(--stone) !important;
+}
+.p-datatable .p-sortable-column .p-sortable-column-icon {
+  color: var(--muted);
+}
+.p-datatable .p-datatable-emptymessage > td {
+  color: var(--muted);
+}
+.p-datatable .p-paginator {
+  background: transparent;
+  border-top: 1px solid var(--hairline);
+}
+.p-paginator .p-paginator-page.p-highlight {
+  background: var(--near-black) !important;
+  color: #ffffff !important;
+  border-radius: 8px;
+}
+.p-paginator .p-paginator-element:not(.p-highlight):hover {
+  background: #f1f5ff;
+  border-radius: 8px;
+}
+.p-paginator .p-paginator-element:focus-visible {
+  outline: 2px solid var(--cg-ring);
+  outline-offset: 1px;
+}
+
+/* ---------- 6 · Inputs ---------- */
+.p-inputtext,
+.p-inputtextarea,
+.p-textarea,
+.p-dropdown,
+.p-multiselect,
+.p-autocomplete .p-autocomplete-input,
+.p-calendar .p-inputtext,
+.p-inputnumber-input,
+.p-password-input,
+.p-chips .p-chips-multiple-container {
+  background: #ffffff !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--hairline) !important;
+  border-radius: 8px !important;
+  font-family: var(--cg-body);
+  background-image: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.p-inputtext::placeholder,
+.p-inputtextarea::placeholder,
+.p-dropdown .p-dropdown-label.p-placeholder,
+.p-multiselect .p-multiselect-label.p-placeholder {
+  color: var(--muted) !important;
+}
+.p-inputtext:enabled:focus,
+.p-inputtextarea:enabled:focus,
+.p-textarea:enabled:focus,
+.p-dropdown:not(.p-disabled).p-focus,
+.p-multiselect:not(.p-disabled).p-focus,
+.p-calendar:not(.p-disabled).p-focus .p-inputtext,
+.p-autocomplete:not(.p-disabled).p-focus .p-autocomplete-input,
+.p-inputnumber-input:enabled:focus,
+.p-password-input:enabled:focus,
+.p-chips:not(.p-disabled).p-focus .p-chips-multiple-container {
+  border-color: var(--cg-focus) !important;
+  box-shadow: 0 0 0 2px var(--cg-focus) !important;
+  outline: none !important;
+}
+.p-inputtext[readonly],
+.p-inputtextarea[readonly] {
+  background: #f7f6f2 !important;
+}
+.p-inputtext:disabled,
+.p-dropdown.p-disabled,
+.p-multiselect.p-disabled {
+  opacity: 0.6;
+}
+
+/* Chips tokens — stone neutrals */
+.p-chips .p-chip-item,
+.p-chips .p-chips-token {
+  background: var(--stone) !important;
+  color: var(--ink) !important;
+  border: none !important;
+  border-radius: 6px !important;
+}
+
+/* Validation — flat red, no glow */
+.p-error {
+  color: var(--red);
+}
+.p-inputtext.p-invalid,
+.p-dropdown.p-invalid,
+.p-multiselect.p-invalid,
+.p-inputtextarea.p-invalid,
+.p-chips .p-chips-multiple-container.p-invalid {
+  border-color: var(--red) !important;
+  box-shadow: none !important;
+}
+
+/* InputNumber steppers — flat, hairline-divided */
+.p-inputnumber .p-inputnumber-button,
+.p-inputnumber-button {
+  background: transparent;
+  border: none;
+  border-left: 1px solid var(--hairline);
+  border-radius: 0;
+  color: var(--ink);
+}
+.p-inputnumber .p-inputnumber-button:enabled:hover,
+.p-inputnumber-button:enabled:hover {
+  background: var(--stone);
+  color: var(--ink);
+}
+
+/* Overlay panels — white, hairline, no shadow */
+.p-dropdown-panel,
+.p-multiselect-panel,
+.p-autocomplete-panel,
+.p-datepicker,
+.p-tieredmenu,
+.p-menu {
+  background: #ffffff !important;
+  border: 1px solid var(--hairline) !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+.p-dropdown-panel .p-dropdown-item,
+.p-multiselect-panel .p-multiselect-item,
+.p-autocomplete-panel .p-autocomplete-item,
+.p-datepicker td > span:not(.p-datepicker-current) {
+  color: var(--ink);
+  border-radius: 6px;
+}
+.p-dropdown-panel .p-dropdown-item:hover,
+.p-dropdown-panel .p-dropdown-item.p-focus,
+.p-multiselect-panel .p-multiselect-item:hover,
+.p-multiselect-panel .p-multiselect-item.p-focus,
+.p-autocomplete-panel .p-autocomplete-item:hover,
+.p-autocomplete-panel .p-autocomplete-item.p-focus {
+  background: #f1f5ff !important;
+  color: var(--ink) !important;
+}
+.p-dropdown-panel .p-dropdown-item.p-highlight,
+.p-multiselect-panel .p-multiselect-item.p-highlight,
+.p-autocomplete-panel .p-autocomplete-item.p-highlight {
+  background: #eaf0fb !important;
+  color: var(--ink) !important;
+}
+.p-dropdown-panel .p-dropdown-header,
+.p-multiselect-panel .p-multiselect-header {
+  background: #ffffff !important;
+  border-bottom: 1px solid var(--hairline);
+}
+.p-multiselect-panel .p-checkbox .p-checkbox-box.p-highlight {
+  background: var(--near-black) !important;
+  border-color: var(--near-black) !important;
+}
+.p-datepicker .p-highlight {
+  background: var(--near-black) !important;
+  color: #ffffff !important;
+}
+.p-datepicker .p-datepicker-today > span {
+  border-color: var(--coral) !important;
+}
+
+/* ---------- 7 · Cards / panels ---------- */
+.p-card {
+  background: #ffffff !important;
+  border: 1px solid var(--hairline) !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+  color: var(--ink);
+  background-image: none;
+}
+.p-card .p-card-title {
+  font-family: var(--cg-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.p-card .p-card-subtitle {
+  color: var(--muted);
+}
+.p-panel {
+  background: #ffffff !important;
+  border: 1px solid var(--hairline) !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+}
+.p-panel .p-panel-header {
+  background: transparent !important;
+  border-bottom: 1px solid var(--hairline);
+  border-radius: 16px 16px 0 0;
+  color: var(--ink);
+  font-family: var(--cg-body);
+  font-weight: 600;
+}
+.p-fieldset {
+  background: #ffffff;
+  border: 1px solid var(--hairline);
+  border-radius: 16px;
+}
+
+/* ---------- 8 · Tags / badges (.p-tag) ---------- */
+.p-tag {
+  background: #ffffff;
+  color: var(--ink);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  font-family: var(--cg-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: none;
+  padding: 0.18rem 0.55rem;
+  background-image: none;
+}
+.p-tag.p-tag-success { background: #ffffff; color: var(--green); border-color: #bcd8c8; }
+.p-tag.p-tag-info    { background: #ffffff; color: var(--blue);  border-color: #b9cff2; }
+.p-tag.p-tag-warning { background: #ffffff; color: #7a5c00;      border-color: #e3d19a; }
+.p-tag.p-tag-danger  { background: #ffffff; color: var(--red);   border-color: #e5b8b2; }
+.p-tag.p-tag-help    { background: #ffffff; color: var(--muted); border-color: var(--hairline); }
+.p-tag.p-tag-primary { background: #ffffff; color: var(--near-black); border-color: var(--hairline); }
+
+/* p-badge — flat near-black pill, mono numerals */
+.p-badge {
+  background: var(--near-black) !important;
+  color: #ffffff !important;
+  border-radius: 9999px;
+  font-family: var(--cg-mono);
+}
+.p-badge.p-badge-success { background: var(--green) !important; }
+.p-badge.p-badge-danger  { background: var(--red) !important; }
+.p-badge.p-badge-warning { background: var(--amber) !important; color: var(--near-black) !important; }
+.p-badge.p-badge-info    { background: var(--blue) !important; }
+
+/* ---------- 9 · Toasts ---------- */
+.p-toast .p-toast-message {
+  background: #ffffff !important;
+  border: 1px solid var(--hairline) !important;
+  border-left: 4px solid var(--near-black) !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  background-image: none;
+  opacity: 1;
+}
+.p-toast .p-toast-message-content,
+.p-toast .p-toast-summary {
+  color: var(--ink) !important;
+}
+.p-toast .p-toast-detail {
+  color: #4a4a52 !important;
+}
+.p-toast .p-toast-message-success { border-left-color: var(--green) !important; }
+.p-toast .p-toast-message-success .p-toast-message-icon { color: var(--green) !important; }
+.p-toast .p-toast-message-info    { border-left-color: var(--blue) !important; }
+.p-toast .p-toast-message-info .p-toast-message-icon    { color: var(--blue) !important; }
+.p-toast .p-toast-message-warn,
+.p-toast .p-toast-message-warning { border-left-color: var(--amber) !important; }
+.p-toast .p-toast-message-warn .p-toast-message-icon,
+.p-toast .p-toast-message-warning .p-toast-message-icon { color: var(--amber) !important; }
+.p-toast .p-toast-message-error,
+.p-toast .p-toast-message-danger  { border-left-color: var(--red) !important; }
+.p-toast .p-toast-message-error .p-toast-message-icon,
+.p-toast .p-toast-message-danger .p-toast-message-icon  { color: var(--red) !important; }
+.p-toast .p-toast-icon-close {
+  color: var(--muted);
+}
+
+/* ---------- 10 · Focus-visible — 2px blue ring, no glow ---------- */
+/* Inputs already hard-pin `outline: none !important` in their violet
+   focus rule above, so this ring lands on everything else
+   (links, buttons, checkboxes, sidebar items). */
+:focus-visible {
+  outline: 2px solid var(--cg-ring);
+  outline-offset: 2px;
+}
+
+/* ---------- 11 · Scrollbar — thin stone on light track ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f2ee;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8d6cf;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c2c0b8;
+}
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #d8d6cf #f3f2ee;
+}
+
+/* ---------- 12 · Radii — dialogs 16px, pill CTAs full ---------- */
+.p-dialog {
+  border: 1px solid var(--hairline);
+  border-radius: 16px !important;
+  box-shadow: none !important;
+  overflow: hidden;
+  background: #ffffff;
+}
+.p-dialog .p-dialog-header {
+  background: #ffffff;
+  border-bottom: 1px solid var(--hairline);
+  padding: 1rem 1.5rem;
+}
+.p-dialog .p-dialog-title {
+  font-family: var(--cg-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.p-dialog .p-dialog-content {
+  background: #ffffff;
+  color: var(--ink);
+}
+.p-dialog .p-dialog-footer {
+  background: #ffffff;
+  border-top: 1px solid var(--hairline);
+}
+.p-dialog .p-dialog-header-icon {
+  border-radius: 8px;
+  color: var(--muted);
+}
+.p-dialog .p-dialog-header-icon:hover {
+  background: var(--stone);
+  color: var(--ink);
+}
+.p-confirm-dialog .p-dialog-content {
+  color: var(--ink);
+}
+
+/* ---------- 13 · Flat enforcement on PrimeVue surfaces ---------- */
+.p-card,
+.p-panel,
+.p-dialog,
+.p-toast .p-toast-message,
+.p-dropdown-panel,
+.p-multiselect-panel,
+.p-autocomplete-panel,
+.p-datepicker,
+.p-tag,
+.p-button,
+.p-datatable {
+  background-image: none;
+}
+/* Utility shadow classes (PrimeVue) flattened to borders */
+.shadow-1, .shadow-2, .shadow-3, .shadow-4, .shadow-5, .shadow-6, .shadow-7, .shadow-8,
+.p-shadow-1, .p-shadow-2, .p-shadow-3, .p-shadow-4, .p-shadow-5, .p-shadow-6, .p-shadow-7, .p-shadow-8 {
+  box-shadow: none !important;
+}
+
+/* ---------- Tooltips — near-black flat ---------- */
+.p-tooltip .p-tooltip-text {
+  background: var(--near-black);
+  color: #ffffff;
+  border-radius: 6px;
+  font-family: var(--cg-body);
+  font-size: 0.75rem;
+}
+
+/* ============================================================
+   Risk Register module coexistence — `.cohere-risk` selectors
+   (e.g. `.cohere-risk .rr-btn-primary.p-button`, (0,3,0)) outrank
+   every base rule above (≤ (0,1,0)), and this file adds nothing
+   that targets `.rr-*` / `.rr-masthead` in ways they can’t win.
+   Module keep-out list honoured: no gradients introduced, no
+   shadows introduced, semantic severity hues unchanged.
+   ============================================================ */

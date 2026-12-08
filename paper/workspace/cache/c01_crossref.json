@@ -1,0 +1,1413 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T17:54:54Z",
+      "timestamp": 1796493294685,
+      "version": "4.11.3"
+    },
+    "reference-count": 232,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2015,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2015-06-01T00:00:00Z",
+          "timestamp": 1433116800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Industrial Case Ph.D. Studentship",
+        "award": [
+          "IW201340"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "IW201340"
+            ]
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000266",
+        "name": "U.K. Engineering and Physical Sciences Research Council (EPSRC)",
+        "doi-asserted-by": "crossref",
+        "id": [
+          {
+            "id": "10.13039/501100000266",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "name": "Airbus Group Innovations"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "International Journal of Critical Infrastructure Protection"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          6
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ijcip.2015.02.002",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2015,
+          3,
+          2
+        ]
+      ],
+      "date-time": "2015-03-02T23:30:42Z",
+      "timestamp": 1425339042000
+    },
+    "page": "52-80",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 308,
+    "special_numbering": "C",
+    "title": [
+      "A survey of cyber security management in industrial control systems"
+    ],
+    "prefix": "10.1016",
+    "volume": "9",
+    "author": [
+      {
+        "given": "William",
+        "family": "Knowles",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel",
+        "family": "Prince",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Hutchison",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jules Ferdinand Pagna",
+        "family": "Disso",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kevin",
+        "family": "Jones",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Afzaal, C. Di Sarno, L. Coppolino, S. D׳Antonio and L. Romano, A resilient architecture for forensic storage of events in critical infrastructures, Proceedings of the Fourteenth IEEE International Symposium on High-Assurance Systems Engineering, pp. 48–55, 2012.",
+        "DOI": "10.1109/HASE.2012.9"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Alcaraz, G. Fernandez and F. Carvajal, Security aspects of SCADA and DCS environments, in Critical Infrastructure Protection, J. Lopez, R. Setola and S. Wolthusen (Eds.), Springer-Verlag, Berlin Heidelberg, Germany, pp. 120–149, 2012.",
+        "DOI": "10.1007/978-3-642-28920-0_7"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib3",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Alcaraz and J. Lopez, Analysis of requirements for critical control systems, International Journal of Critical Infrastructure Protection, vol. 5(3–4), pp. 137–145, 2012.",
+        "DOI": "10.1016/j.ijcip.2012.08.003"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib4",
+        "unstructured": "American Chemistry Council, Guidance for Addressing Cyber Security in the Chemical Industry, Version 3.0, Washington, DC, 2006."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib5",
+        "unstructured": "American Gas Association, Cryptographic Protection of SCADA Communications, Part 1: Background, Policies and Test Plan, AGA Report No. 12, Washington, DC, 2006."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib6",
+        "unstructured": "American Petroleum Institute, Security Vulnerability Assessment Methodology for the Petroleum and Petrochemical Industries, Washington, DC, 2003."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib7",
+        "unstructured": "American Petroleum Institute, Security Guidelines for the Petroleum Industry, Washington, DC, 2005."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib8",
+        "unstructured": "American Petroleum Institute, Pipeline SCADA Security, Second Edition, API Standard 1164, Washington, DC, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib9",
+        "doi-asserted-by": "crossref",
+        "unstructured": "S. Amin, G. Schwartz and A. Hussain, In quest of benchmarking security risks to cyber-physical systems, IEEE Network, vol. 27(1), pp. 19–24, 2013.",
+        "DOI": "10.1109/MNET.2013.6423187"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Z. Anwar and R. Campbell, Automated assessment of compliance with security best practices, in Critical Infrastructure Protection II, M. Papa and S. Shenoi (Eds.), Springer, Boston, Massachusetts, pp. 173–187, 2008.",
+        "DOI": "10.1007/978-0-387-88523-0_13"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib11",
+        "unstructured": "Association of German Engineers (VDI), IT-Security for Industrial Automation – Example of use of the general model for manufacturers in factory automation – Process control system of an LDPE plant, VDI/VDE 2182, Blatt 3.1, Dusseldorf, Germany, 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib12",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Z. Aung and K. Watanabe, A framework for modeling interdependencies in Japan׳s critical infrastructures, in Critical Infrastructure Protection III, C. Palmer and S. Shenoi (Eds.), Springer, Heidelberg, Germany, pp. 243–257, 2009.",
+        "DOI": "10.1007/978-3-642-04798-5_17"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib13",
+        "unstructured": "N. Bartol, B. Bates, K. Goertzel and T. Winograd, Measuring Cyber Security and Information Assurance: A State-of-the-Art Report, Information Assurance Technology Analysis Center, Herndon, Virginia, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib14",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Beccuti, S. Chiaradonna, F. Di Giandomenico, S. Donatelli, G. Dondossola and G. Franceschinis, Quantification of dependencies between electrical and information infrastructures, International Journal of Critical Infrastructure Protection, vol. 5(1), pp. 14–27, 2012.",
+        "DOI": "10.1016/j.ijcip.2012.01.003"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib15",
+        "unstructured": "M. Berg and J. Stamp, A Reference Model for Control and Automation Systems in Electrical Power, SAND2005-1000C, Sandia National Laboratories, Albuquerque, New Mexico, 2005."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib16",
+        "doi-asserted-by": "crossref",
+        "unstructured": "E. Bompard, T. Huang, Y. Wu and M. Cremenescu, Classification and trend analysis of threat origins to the security of power systems, International Journal of Electrical Power and Energy Systems, vol. 50, pp. 50–64, 2013.",
+        "DOI": "10.1016/j.ijepes.2013.02.008"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "E. Bompard, R. Napoli and F. Xue, Assessment of information impacts in power system security against malicious attacks in a general framework, Reliability Engineering and System Safety, vol. 94(6), pp. 1087–1094, 2009.",
+        "DOI": "10.1016/j.ress.2009.01.002"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib18",
+        "unstructured": "C. Bowen, T. Buennemeyer and R. Thomas, A plan for SCADA security to deter DDoS attacks, Proceedings of the Department of Homeland Security: R&D Partnering Conference, 2005."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib19",
+        "doi-asserted-by": "crossref",
+        "unstructured": "P. Bowen, J. Hash and M. Wilson, Information Security Handbook: A Guide for Managers, NIST Special Publication 800-100, National Institute of Standards and Technology, Gaithersburg, Maryland, 2006.",
+        "DOI": "10.6028/NIST.SP.800-100"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "W. Boyer and M. McQueen, Ideal based cyber security technical metrics for control systems, in Critical Information Infrastructures Security, J. Lopez and B. Hämmerli (Eds.), Springer-Verlag, Berlin, Heidelberg, Germany, pp. 246–260, 2008.",
+        "DOI": "10.1007/978-3-540-89173-4_21"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib21",
+        "doi-asserted-by": "crossref",
+        "unstructured": "T. Brandstetter, K. Knorr and U. Rosenbaum, A manufacturer-specific security assessment methodology for critical infrastructure components, in Critical Infrastructure Protection IV, T. Moore and S. Shenoi (Eds.), Springer, Heidelberg, Germany, pp. 229–244, 2010.",
+        "DOI": "10.1007/978-3-642-16806-2_16"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib22",
+        "unstructured": "British Standards Institution, Information Technology – Security Techniques – Information Security Management – Measurement, BS ISO/IEC 27004:2009, London, United Kingdom, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib23",
+        "doi-asserted-by": "crossref",
+        "unstructured": "W. Burr, D. Dodson, E. Newton, R. Perlner, W. Polk, S. Gupta and E. Nabbus, Electronic Authentication Guideline, NIST Special Publication 800-63-2, National Institute of Standards and Technology, Gaithersburg, Maryland, 2013.",
+        "DOI": "10.6028/NIST.SP.800-63-2"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib24",
+        "unstructured": "E. Byres, M. Franz and D. Miller, The use of attack trees in assessing vulnerabilities in SCADA systems, Proceedings of the International Infrastructure Survivability Workshop, 2004."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib25",
+        "unstructured": "R. Caralli, J. Allen and D. White, CERT Resilience Management Model (CERT-RMM): A Maturity Model for Managing Operational Resilience, Pearson Education, Boston, Massachusetts, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib26",
+        "doi-asserted-by": "crossref",
+        "unstructured": "A. Carcano, A. Coletta, M. Guglielmi, M. Masera, I. Nai Fovino and A. Trombetta, A multidimensional critical state analysis for detecting intrusions in SCADA systems, IEEE Transactions on Industrial Informatics, vol. 7(2), pp. 179–186, 2011.",
+        "DOI": "10.1109/TII.2010.2099234"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib27",
+        "doi-asserted-by": "crossref",
+        "unstructured": "A. Cardenas, S. Amin, Z. Lin, Y. Huang, C. Huang and S. Sastry, Attacks against process control systems: Risk assessment, detection and response, Proceedings of the Sixth ACM Symposium on Information, Computer and Communications Security, pp. 355–366, 2011.",
+        "DOI": "10.1145/1966913.1966959"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib28",
+        "unstructured": "Carnegie Mellon University, Systems Security Engineering Capability Maturity Model (SSE-CMM), Model Description Document, Version 2.0, Pittsburgh, Pennsylvania, 1999."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib29",
+        "unstructured": "Center for Internet Security, CIS Security Benchmarks, East Greenbush, New York (benchmarks.cisecurity.org), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib30",
+        "unstructured": "Centre for the Protection of National Infrastructure, Good Practice Guide, Process Control and SCADA Security, Guide 2: Implement Secure Architecture, London, United Kingdom, 2008."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib31",
+        "unstructured": "Centre for the Protection of National Infrastructure, Good Practice Guide, Process Control and SCADA Security, Guide 4: Improve Awareness and Skills, London, United Kingdom, 2008."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib32",
+        "unstructured": "Centre for the Protection of National Infrastructure, Good Practice Guide, Process Control and SCADA Security, Guide 7: Establish Ongoing Governance, London, United Kingdom, 2008."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib33",
+        "unstructured": "Centre for the Protection of National Infrastructure, Resilience in Converged Networks: Good Practice Guidance, London, United Kingdom, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib34",
+        "unstructured": "Centre for the Protection of National Infrastructure, Cyber Security in Civil Aviation, London, United Kingdom, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib35",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Cheminod, I. Bertolotti, L. Durante, P. Maggi, D. Pozza, R. Sisto and A. Valenzano, Detecting chains of vulnerabilities in industrial networks, IEEE Transactions on Industrial Informatics, vol. 5(2), pp. 181–193, 2009.",
+        "DOI": "10.1109/TII.2009.2018627"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib36",
+        "unstructured": "S. Cheung, B. Dutertre, M. Fong, U. Lindqvist, K. Skinner and A. Valdes, Using model-based intrusion detection for SCADA networks, Proceedings of the SCADA Security Scientific Symposium, 2007."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib37",
+        "doi-asserted-by": "crossref",
+        "unstructured": "E. Chew, M. Swanson, K. Stine, N. Bartol, A. Brown and W. Robinson, Performance Measurement Guide for Information Security, NIST Special Publication 800-55, National Institute of Standards and Technology, Gaithersburg, Maryland, 2008.",
+        "DOI": "10.6028/NIST.SP.800-55r1"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib38",
+        "doi-asserted-by": "crossref",
+        "unstructured": "P. Chopade and M. Bikdash, Structural and functional vulnerability analysis for survivability of smart grid and SCADA network under severe emergencies and WMD attacks, Proceedings of the IEEE International Conference on Technologies for Homeland Security, pp. 99–105, 2013.",
+        "DOI": "10.1109/THS.2013.6698983"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib39",
+        "unstructured": "P. Cichonski, T. Millar, T. Grance and K. Scarfone, Computer Security Incident Handling Guide, NIST Special Publication 800-61, Revision 2, National Institute of Standards and Technology, Gaithersburg, Maryland, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib40",
+        "doi-asserted-by": "crossref",
+        "unstructured": "D. Clark and D. Wilson, A comparison of commercial and military computer security policies, Proceedings of the IEEE Symposium on Security and Privacy, p. 184–194, 1987.",
+        "DOI": "10.1109/SP.1987.10001"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib41",
+        "doi-asserted-by": "crossref",
+        "unstructured": "G. Coates, K. Hopkinson, S. Graham and S. Kurkowski, A trust system architecture for SCADA network security, IEEE Transactions on Power Delivery, vol. 25(1), pp. 158–169, 2010.",
+        "DOI": "10.1109/TPWRD.2009.2034830"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib42",
+        "unstructured": "Community Research and Development Information Service, Critical Information Infrastructure Research Coordination (CI2RCO), European Commission, Luxembourg (cordis.europa.eu/projects/rcn/79305_en.html), 2007."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib43",
+        "unstructured": "Community Research and Development Information Service, Critical Utility Infrastructural Resilience (CRUTIAL), European Commission, Luxembourg (cordis.europa.eu/projects/rcn/79318_en.html), 2008."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib44",
+        "unstructured": "Community Research and Development Information Service, Design of an Interoperable European Federated Simulation Network for Critical Infrastructures (DIESIS), European Commission, Luxembourg (cordis.europa.eu/projects/rcn/92603_en.html), 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib45",
+        "unstructured": "Community Research and Development Information Service, European Network for the Security of Control and Real-Time Systems (ESCoRTS), European Commission, Luxembourg (cordis.europa.eu/project/rcn/87538_en.html), 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib46",
+        "unstructured": "Community Research and Development Information Service, European Risk Assessment and Contingency Planning Methodologies for Interconnected Energy Networks (EURACOM), European Commission, Luxembourg (cordis.europa.eu/project/rcn/92076_en.html), 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib47",
+        "unstructured": "Community Research and Development Information Service, Increasing Security and Protection through Infrastructure Resilience (INSPIRE), European Commission, Luxembourg (cordis.europa.eu/projects/rcn/87757_en.html), 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib48",
+        "unstructured": "Community Research and Development Information Service, Semantically Enhanced Resilient and Secure Critical Infrastructure Services (SERSCIS), European Commission, Luxembourg (cordis.europa.eu/projects/rcn/88496_en.html), 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib49",
+        "unstructured": "Community Research and Development Information Service, Tool for Systemic Risk Analysis and Secure Mediation of Data Exchanged across Linked Critical Information Infrastructures (MICIE), European Commission, Luxembourg (cordis.europa.eu/projects/rcn/88359_en.html), 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib50",
+        "unstructured": "Community Research and Development Information Service, Vital Infrastructure, Networks, Information and Control Systems Management (VIKING), European Commission, Luxembourg (cordis.europa.eu/project/rcn/88625_en.html), 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib51",
+        "unstructured": "Community Research and Development Information Service, Wireless Sensor Networks for the Protection of Critical Infrastructures (WSAN4CIP), European Commission, Luxembourg (cordis.europa.eu/projects/rcn/87709_en.html), 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib52",
+        "unstructured": "Community Research and Development Information Service, Emergency Management in Large Infrastructures (EMILI), European Commission, Luxembourg (cordis.europa.eu/project/rcn/93509_en.html), 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib53",
+        "unstructured": "Community Research and Development Information Service, Strategic Risk Assessment and Contingency Planning in Interconnected Transport Networks (STAR-TRANS), European Commission, Luxembourg (cordis.europa.eu/project/rcn/92440_en.html), 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib54",
+        "unstructured": "Community Research and Development Information Service, A Framework for Electrical Power Systems Vulnerability Identification, Defense and Restoration (AFTER), European Commission, Luxembourg (cordis.europa.eu/projects/261788), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib55",
+        "unstructured": "Community Research and Development Information Service, Critical Infrastructure Security Analysis (CRISALIS), European Commission, Luxembourg (cordis.europa.eu/projects/rcn/103538_en.html), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib56",
+        "unstructured": "Community Research and Development Information Service, Cybersecurity on SCADA: Risk Prediction, Analysis and Reaction Tools for Critical Infrastructures (COCKPITCI), European Commission, Luxembourg (cordis.europa.eu/projects/285647), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib57",
+        "unstructured": "Community Research and Development Information Service, Prevention, Protection and Reaction to Cyber Attacks on Critical Infrastructures (PRECYSE), European Commission, Luxembourg (cordis.europa.eu/project/rcn/102446_en.html), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib58",
+        "unstructured": "Community Research and Development Information Service, Protection of Critical Infrastructures against High Power Microwave Threats (HIPOW), European Commission, Luxembourg (cordis.europa.eu/project/rcn/103869_en.html), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib59",
+        "unstructured": "Community Research and Development Information Service, Strategies for the Improvement of Critical Infrastructure Resilience to Electromagnetic Attacks (STRUCTURES), European Commission, Luxembourg (cordis.europa.eu/project/rcn/104107_en.html), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib60",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Davis, J. Tate, H. Okhravi, C. Grier, T. Overbye and D. Nicol, SCADA cyber security testbed development, Proceedings of the Thirty-Eighth North American Power Symposium, pp. 483–488, 2006.",
+        "DOI": "10.1109/NAPS.2006.359615"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib61",
+        "doi-asserted-by": "crossref",
+        "unstructured": "S. De Porcellinis, G. Oliva, S. Panzieri and R. Setola, A holistic-reductionistic approach for modeling interdependencies, in Critical Infrastructure Protection III, C. Palmer and S. Shenoi (Eds.), Springer, Heidelberg, Germany, pp. 215–227, 2009.",
+        "DOI": "10.1007/978-3-642-04798-5_15"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib62",
+        "unstructured": "P. Didier, F. Macias, J. Harstad, R. Antholine, S. Johnston, S. Piyevsky, M. Schillace, G. Wilcox, D. Zaniewski and S. Zuponcic, Converged Plantwide Ethernet (CPwE) Design and Implementation Guide, ENET-TD001E-EN-P, Cisco Systems, San Jose, California and Rockwell Automation, Milwaukee, Wisconsin, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib63",
+        "unstructured": "Digital Bond, Field Device Protection Profile for SCADA Systems in Medium Robustness Environments, Version 0.75, Sunrise, Florida, 2006."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib64",
+        "doi-asserted-by": "crossref",
+        "unstructured": "J. Disso, K. Jones and S. Bailey, A plausible solution to SCADA security honeypot systems, Proceedings of the Eighth International Conference on Broadband and Wireless Computing, Communication and Applications, pp. 443–448, 2013.",
+        "DOI": "10.1109/BWCCA.2013.77"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib65",
+        "doi-asserted-by": "crossref",
+        "unstructured": "I. dos Anjos, A. Brito and P. Motta Pires, A model for security management of SCADA systems, Proceedings of the Thirteenth IEEE International Conference on Emerging Technologies and Factory Automation, pp. 448–451, 2008.",
+        "DOI": "10.1109/ETFA.2008.4638433"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib66",
+        "doi-asserted-by": "crossref",
+        "unstructured": "D. Dzung, M. Naedele, T. von Hoff and M. Crevatin, Security for industrial communication systems, Proceedings of the IEEE, vol. 93(6), pp. 1152–1177, 2005.",
+        "DOI": "10.1109/JPROC.2005.849714"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib67",
+        "doi-asserted-by": "crossref",
+        "unstructured": "S. East, J. Butts, M. Papa and S. Shenoi, A taxonomy of attacks on the DNP3 protocol, in Critical Infrastructure Protection III, C. Palmer and S. Shenoi (Eds.), Springer, Heidelberg, Germany, pp. 67–81, 2009.",
+        "DOI": "10.1007/978-3-642-04798-5_5"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib68",
+        "unstructured": "Electric Power Research Institute, Security Measures and Metrics Valuation Methodology, Palo Alto, California, 2006."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib69",
+        "unstructured": "Electric Power Research Institute, Transmission System SQRA Assessment Methods, Palo Alto, California, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib70",
+        "unstructured": "Electric Power Research Institute, Cyber Security and Privacy – Program 183, Palo Alto, California (mydocs.epri.com/docs/Portfolio/PDF/2013_P183.pdf), 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib71",
+        "unstructured": "Engineering and Physical Sciences Research Council, Providing Autonomous Capabilities for Evolving SCADA (PACES), Swindon, United Kingdom (gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/J012149/1), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib72",
+        "doi-asserted-by": "crossref",
+        "unstructured": "G. Ericsson, Management of information security for an electric power utility – On security domains and use of the ISO/IEC17799 standard, IEEE Transactions on Power Delivery, vol. 20(2), pp. 683–690, 2005.",
+        "DOI": "10.1109/TPWRD.2005.844318"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib73",
+        "doi-asserted-by": "crossref",
+        "unstructured": "G. Ericsson, Information security for electric power utilities – CIGRÉ developments on frameworks, risk assessment and technology, IEEE Transactions on Power Delivery, vol. 24(3), pp. 1174–1181, 2009.",
+        "DOI": "10.1109/TPWRD.2008.2008470"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib74",
+        "doi-asserted-by": "crossref",
+        "unstructured": "G. Ericsson, Cyber security and power system communication – Essential parts of a smart grid infrastructure, IEEE Transactions on Power Delivery, vol. 25(3), pp. 1501–1507, 2010.",
+        "DOI": "10.1109/TPWRD.2010.2046654"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib75",
+        "unstructured": "European Commission, Proposal for a directive of the European Parliament and of the Council concerning measures to ensure a high common level of network and information security across the Union, COM(2013) 48 final, Brussels, Belgium, 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib76",
+        "unstructured": "European Network and Information Security Agency, Protecting Industrial Control Systems – Recommendations for Europe and Member States, Heraklion, Crete, Greece, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib77",
+        "unstructured": "European Network and Information Security Agency, Protecting Industrial Control Systems, Annex V: Key Findings, Heraklion, Crete, Greece, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib78",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Fabro and E. Cornelius, Recommended Practice: Creating Cyber Forensics Plans for Control Systems, U.S. Department of Homeland Security, Washington, DC, 2008.",
+        "DOI": "10.2172/944209"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib79",
+        "unstructured": "M. Fabro and V. Maio, Using Operational Security (OPSEC) to Support a Cyber Security Culture in Control Systems Environments, Version 1.0, Idaho National Laboratory, Idaho Falls, Idaho, 2007."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib80",
+        "doi-asserted-by": "crossref",
+        "unstructured": "E. Fernandez and M. Larrondo-Petrie, Designing secure SCADA systems using security patterns, Proceedings of the Forty-Third Hawaii International Conference on System Sciences, 2010.",
+        "DOI": "10.1109/HICSS.2010.139"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib81",
+        "doi-asserted-by": "crossref",
+        "unstructured": "T. Fleury, H. Khurana and V. Welch, Towards a taxonomy of attacks against energy control systems, in Critical Infrastructure Protection II, M. Papa and S. Shenoi (Eds.), Springer, Boston, Massachusetts, pp. 71–85, 2008.",
+        "DOI": "10.1007/978-0-387-88523-0_6"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib82",
+        "doi-asserted-by": "crossref",
+        "unstructured": "G. Francia, D. Thornton and T. Brookshire, Wireless vulnerability of SCADA systems, Proceedings of the Fiftieth Annual Southeast Regional Conference, pp. 331–332, 2012.",
+        "DOI": "10.1145/2184512.2184590"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib83",
+        "doi-asserted-by": "crossref",
+        "unstructured": "R. Friend Cassidy, A. Chavez, J. Trent and J. Urrea, Remote forensic analysis of process control systems, in Critical Infrastructure Protection, E. Goetz and S. Shenoi (Eds.), Springer, Boston, Massachusetts, pp. 223–235, 2007.",
+        "DOI": "10.1007/978-0-387-75462-8_16"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib84",
+        "doi-asserted-by": "crossref",
+        "unstructured": "B. Genge, C. Siaterlis, I. Nai Fovino and M. Masera, A cyber-physical experimentation environment for the security analysis of networked industrial control systems, Computers and Electrical Engineering, vol. 38(5), pp. 1146–1161, 2012.",
+        "DOI": "10.1016/j.compeleceng.2012.06.015"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib85",
+        "unstructured": "C. Glantz and L. O׳Neil, 21 Steps Security Metrics Tool, Technical Report, Institute for Information Infrastructure Protection (I3P), Dartmouth College, Hanover, New Hampshire, 2002."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib86",
+        "doi-asserted-by": "crossref",
+        "unstructured": "N. Goldenberg and A. Wool, Accurate modeling of Modbus/TCP for intrusion detection in SCADA systems, International Journal of Critical Infrastructure Protection, vol. 6(2), pp. 63–75, 2013.",
+        "DOI": "10.1016/j.ijcip.2013.05.001"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib87",
+        "doi-asserted-by": "crossref",
+        "unstructured": "D. Hadiosmanovic, D. Bolzoni and P. Hartel, A log mining approach for process monitoring in SCADA, International Journal of Information Security, vol. 11(4), pp. 231–251, 2012.",
+        "DOI": "10.1007/s10207-012-0163-8"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib88",
+        "doi-asserted-by": "crossref",
+        "unstructured": "A. Hahn, B. Kregel, M. Govindarasu, J. Fitzpatrick, R. Adnan, S. Sridhar and M. Higdon, Development of the PowerCyber SCADA security testbed, Proceedings of the Sixth Annual Workshop on Cyber Security and Information Intelligence Research, article no. 21, 2010.",
+        "DOI": "10.1145/1852666.1852690"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib89",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Henry, R. Layer and D. Zaret, Coupled Petri nets for computer network risk analysis, International Journal of Critical Infrastructure Protection, vol. 3(2), pp. 67–75, 2010.",
+        "DOI": "10.1016/j.ijcip.2010.05.002"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib90",
+        "doi-asserted-by": "crossref",
+        "unstructured": "J. Hieb, J. Graham and J. Guan, An ontology for identifying cyber intrusion induced faults in process control systems, in Critical Infrastructure Protection III, C. Palmer and S. Shenoi (Eds.), Springer, Heidelberg, Germany, pp. 125–138, 2009.",
+        "DOI": "10.1007/978-3-642-04798-5_9"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib91",
+        "unstructured": "L. Ibrahim, E. Harwell, B. Howard, K. Johnson, J. Meeker, M. Virga and C. Wells, The Federal Aviation Administration Integrated Capability Maturity Model (FAA-iCMM) Appraisal Method, Version 2.0, U.S. Federal Aviation Administration, Washington, DC, 2001."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib92",
+        "unstructured": "L. Ibrahim, J. Jarzombek, M. Ashford, R. Bate, P. Croll, M. Horn, L. LaBruyere, C. Wells and members of the Safety and Security Extensions Project Team, Safety and Security Extensions for Integrated Capability Maturity Models, U.S. Federal Aviation Administration, Washington, DC, 2004."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib93",
+        "doi-asserted-by": "crossref",
+        "unstructured": "V. Igure, S. Laughter and R. Williams, Security issues in SCADA networks, Computers and Security, vol. 25(7), pp. 498–506, 2006.",
+        "DOI": "10.1016/j.cose.2006.03.001"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib94",
+        "unstructured": "Institute of Electrical and Electronics Engineers, IEEE Guide for Electric Power Substation Physical and Electronic Security, IEEE 1402-2000, Piscataway, New Jersey, 2000."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib95",
+        "unstructured": "Institute of Electrical and Electronics Engineers, IEEE Standard for Substation Intelligent Electronic Devices (IEDs) Cyber Security Capabilities, IEEE 1686-2007, Piscataway, New Jersey, 2007."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib96",
+        "unstructured": "Institute of Electrical and Electronics Engineers, IEEE Trial Use Standard for Retrofit Cyber Security of Serial SCADA Links and IED Remote Access, IEEE P1689, Piscataway, New Jersey, 2007."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib97",
+        "unstructured": "Institute of Electrical and Electronics Engineers, IEEE Trial-Use Standard for a Cryptographic Protocol for Cyber Security of Substation Serial Links, IEEE 1711-2010, Piscataway, New Jersey, 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib98",
+        "unstructured": "International Electrotechnical Commission, Power Systems Management and Associated Information Exchange – Data and Communications Security, IEC/TS 62351-1 ed1.0, Geneva, Switzerland, 2007."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib99",
+        "unstructured": "International Electrotechnical Commission, Industrial Communication Networks – Network and System Security – Part 1-1: Terminology, Concepts and Models, IEC/TS 62443-1-1 ed1.0, Geneva, Switzerland, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib100",
+        "unstructured": "International Electrotechnical Commission, Industrial Communication Networks – Profiles – Part 3-1: Functional Safety Fieldbuses – Additional Specifications for CPF 1, IEC 61784-3-1 ed2.0, Geneva, Switzerland, 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib101",
+        "unstructured": "International Organization for Standardization, Information Technology – Security Techniques – Code of Practice for Information Security Management, ISO/IEC 27002:2005, Geneva, Switzerland, 2005."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib102",
+        "unstructured": "International Organization for Standardization, Information Technology – Security Techniques – Evaluation Criteria for IT Security – Part 1: Introduction and General Model, ISO/IEC 15408-1:2009, Geneva, Switzerland, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib103",
+        "unstructured": "International Society of Automation, Security for Industrial Automation and Control Systems, Part 2-1: Industrial Automation and Control System Security Management System, ISA-62443-2-1 (99.02.01), Research Triangle Park, North Carolina, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib104",
+        "unstructured": "International Society of Automation, Security for Industrial Automation and Control Systems, Part 3-2: Security Risk Assessment and System Design, ISA-62443-3-2, Research Triangle Park, North Carolina, 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib105",
+        "doi-asserted-by": "crossref",
+        "unstructured": "W. Jansen, Directions in Security Metrics Research, NISTIR 7564, National Institute of Standards and Technology, Gaithersburg, Maryland, 2009.",
+        "DOI": "10.6028/NIST.IR.7564"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib106",
+        "unstructured": "A. Jaquith, Security Metrics: Replacing Fear, Uncertainty and Doubt, Pearson Education, Upper Saddle River, New Jersey, 2007."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib107",
+        "doi-asserted-by": "crossref",
+        "unstructured": "W. Jayawickrama, Managing critical information infrastructure security compliance: A standard based approach using ISO/IEC 17799 and 27001, in On the Move to Meaningful Internet Systems 2006: OTM 2006 Workshops, R. Meersman, Z. Tari and P. Herrero (Eds.), Springer-Verlag, Berlin Heidelberg, Germany, pp. 565–574, 2006.",
+        "DOI": "10.1007/11915034_80"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib108",
+        "doi-asserted-by": "crossref",
+        "unstructured": "J. Jiang and L. Yasakethu, Anomaly detection via one class SVM for protection of SCADA systems, Proceedings of the International Conference on Cyber-Enabled Distributed Computing and Knowledge Discovery, pp. 82–88, 2013.",
+        "DOI": "10.1109/CyberC.2013.22"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib109",
+        "doi-asserted-by": "crossref",
+        "unstructured": "R. Kissel, K. Stine, M. Scholl, H. Rossman, J. Fahlsing and J. Gulick, Security Considerations in the System Development Life Cycle, NIST Special Publication 800-64, Revision 2, National Institute of Standards and Technology, Gaithersburg, Maryland, 2008.",
+        "DOI": "10.6028/NIST.SP.800-64r2"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib110",
+        "unstructured": "W. Knowles, D. Prince and D. Hutchison, Perceptual influences on risk assessments and the challenges for information security and network management, Proceedings of the Thirteenth Annual Post Graduate Symposium on the Convergence of Telecommunications, Networking and Broadcasting, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib111",
+        "doi-asserted-by": "crossref",
+        "unstructured": "W. Knowles, D. Prince, D. Hutchinson, J. Disso and K. Jones, Towards real-time assessment of industrial control systems: A framework for future research, Proceedings of the First International Symposium on ICS and SCADA Cyber Security Research, pp. 106–109, 2013.",
+        "DOI": "10.14236/ewic/ICSCSR2013.13"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib112",
+        "doi-asserted-by": "crossref",
+        "unstructured": "R. Langer, Robust Control System Networks: How to Achieve Reliable Control after Stuxnet, Momentum Press, New York, 2012.",
+        "DOI": "10.5643/9781606503027"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib113",
+        "doi-asserted-by": "crossref",
+        "unstructured": "R. Larkin, J. Lopez, J. Butts and M. Grimaila, Evaluation of security solutions in the SCADA environment, ACM SIGMIS Database, vol. 45(1), pp. 38–53, 2014.",
+        "DOI": "10.1145/2591056.2591060"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib114",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Lee, J. Song, D. Lee, H. Jung and G. Lee, A cyber-security implementation framework for nuclear power plant control systems, in Convergence and Hybrid Information Technology, G. Lee, D. Howard and D. Slezak (Eds.), Springer-Verlag, Berlin Heidelberg, Germany, pp. 190–195, 2011.",
+        "DOI": "10.1007/978-3-642-24106-2_25"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib115",
+        "doi-asserted-by": "crossref",
+        "unstructured": "E. LeMay, M. Ford, K. Keefe, W. Sanders and C. Muehrcke, Model-based security metrics using adversary view security evaluation (ADVISE), Proceedings of the Eighth International Conference on Quantitative Evaluation of Systems, pp. 191–200, 2011.",
+        "DOI": "10.1109/QEST.2011.34"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib116",
+        "doi-asserted-by": "crossref",
+        "unstructured": "G. Li, W. Ju and D. Shi, Functional vulnerability assessment of SCADA networks, Proceedings of the Asia-Pacific Power and Energy Engineering Conference, 2012.",
+        "DOI": "10.1109/APPEEC.2012.6307384"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib117",
+        "doi-asserted-by": "crossref",
+        "unstructured": "H. Lin, A. Slagell, C. Di Martino, Z. Kalbarczyk and R. Iyer, Adapting Bro into SCADA: Building a specification-based intrusion detection system for the DNP3 protocol, Proceedings of the Eighth Annual Workshop on Cyber Security and Information Intelligence Research, article no. 5, 2013.",
+        "DOI": "10.1145/2459976.2459982"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib118",
+        "doi-asserted-by": "crossref",
+        "unstructured": "N. Liu, J. Zhang and X. Wu, Asset analysis of risk assessment for IEC 61850 based power control systems – Part I: Methodology, IEEE Transactions on Power Delivery, vol. 26(2), pp. 869–875, 2011.",
+        "DOI": "10.1109/TPWRD.2010.2090950"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib119",
+        "doi-asserted-by": "crossref",
+        "unstructured": "N. Liu, J. Zhang, H. Zhang and W. Liu, Security assessment for communication networks of power control systems using attack graph and MCDM, IEEE Transactions on Power Delivery, vol. 25(3), pp. 1492–1500, 2010.",
+        "DOI": "10.1109/TPWRD.2009.2033930"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib120",
+        "doi-asserted-by": "crossref",
+        "unstructured": "E. Luiijf, M. Ali and A. Zielstra, Assessing and improving SCADA security in the Dutch drinking water sector, International Journal of Critical Infrastructure Protection, vol. 4(3–4), pp. 124–134, 2011.",
+        "DOI": "10.1016/j.ijcip.2011.08.002"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib121",
+        "unstructured": "T. Macaulay and B. Singer, Cybersecurity for Industrial Control Systems: SCADA, DCS, PLC, HMI and SIS, CRC Press, Boca Raton, Florida, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib122",
+        "doi-asserted-by": "crossref",
+        "unstructured": "A. Mahmood, C. Leckie, J. Hu, Z. Tari and M. Atiquzzaman, Network traffic analysis and SCADA security, in Handbook of Information and Communication Security, P. Stavroulakis and M. Stamp (Eds.), Springer, Berlin, Heidelberg, Germany, pp. 383–405, 2010.",
+        "DOI": "10.1007/978-3-642-04117-4_20"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib123",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Mallouhi, Y. Al-Nashif, D. Cox, T. Chadaga and S. Hariri, A testbed for analyzing security of SCADA control systems, Proceedings of the IEEE Power and Energy Society Conference on Innovative Smart Grid Technologies, 2011.",
+        "DOI": "10.1109/ISGT.2011.5759169"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib124",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Masera, I. Nai Fovino and R. Leszczyna, Security assessment of a turbo-gas power plant, in Critical Infrastructure Protection II, M. Papa and S. Shenoi (Eds.), Springer, Boston, Massachusetts, pp. 31–40, 2008.",
+        "DOI": "10.1007/978-0-387-88523-0_3"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib125",
+        "unstructured": "A. McIntyre, PCS Security Technology Evaluation Tool (P-STET), Institute for Information Infrastructure Protection (I3P), Dartmouth College, Hanover, New Hampshire, 2003."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib126",
+        "unstructured": "A. McIntyre, I3P Task 3 Security Metrics Tools Final Report, Institute for Information Infrastructure Protection (I3P), Dartmouth College, Hanover, New Hampshire, 2007."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib127",
+        "unstructured": "A. McIntyre, B. Becker and R. Halbgewachs, Security Metrics for Process Control Systems, SAND2007-2070P, Sandia National Laboratories, Albuquerque, New Mexico, 2007."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib128",
+        "doi-asserted-by": "crossref",
+        "unstructured": "B. Miller and D. Rowe, A survey of SCADA and critical infrastructure incidents, Proceedings of the First Annual Conference on Research in Information Technology, pp. 51–56, 2012.",
+        "DOI": "10.1145/2380790.2380805"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib129",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Z. Mohajerani, F. Farzan, M. Jafary, Y. Lu, D. Wei, N. Kalenchits, B. Boyer, M. Muller and P. Skare, Cyber-related risk assessment and critical asset identification within the power grid, Proceedings of the IEEE Power and Energy Society Transmission and Distribution Conference and Exposition, 2010.",
+        "DOI": "10.1109/TDC.2010.5484417"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib130",
+        "doi-asserted-by": "crossref",
+        "unstructured": "D. Moore, Application of the API/NPRA SVA methodology to transportation security issues, Journal of Hazardous Materials, vol. 130(1-2), pp. 107–121, 2006.",
+        "DOI": "10.1016/j.jhazmat.2005.07.042"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib131",
+        "doi-asserted-by": "crossref",
+        "unstructured": "T. Morris, A. Srivastava, B. Reaves, W. Gao, K. Pavurapu and R. Reddi, A control system testbed to validate critical infrastructure protection concepts, International Journal of Critical Infrastructure Protection, vol. 4(2), pp. 88–103, 2011.",
+        "DOI": "10.1016/j.ijcip.2011.06.005"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib132",
+        "doi-asserted-by": "crossref",
+        "unstructured": "T. Morris, R. Vaughn and Y. Dandass, A retrofit network intrusion detection system for Modbus RTU and ASCII industrial control systems, Proceedings of the Forty-Fifth Hawaii International Conference on System Sciences, pp. 2338–2345, 2012.",
+        "DOI": "10.1109/HICSS.2012.78"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib133",
+        "doi-asserted-by": "crossref",
+        "unstructured": "I. Nai Fovino, A. Carcano and M. Masera, A secure and survivable architecture for SCADA systems, Proceedings of the Second International Conference on Dependability, pp. 34–39, 2009.",
+        "DOI": "10.1109/DEPEND.2009.11"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib134",
+        "doi-asserted-by": "crossref",
+        "unstructured": "I. Nai Fovino, A. Carcano, M. Masera and A. Trombetta, An experimental investigation of malware attacks on SCADA systems, International Journal of Critical Infrastructure Protection, vol. 2(4), pp. 139–145, 2009.",
+        "DOI": "10.1016/j.ijcip.2009.10.001"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib135",
+        "doi-asserted-by": "crossref",
+        "unstructured": "I. Nai Fovino, A. Coletta, A. Carcano and M. Masera, Critical state based filtering system for securing SCADA network protocols, IEEE Transactions on Industrial Electronics, vol. 59(10), pp. 3943–3950, 2012.",
+        "DOI": "10.1109/TIE.2011.2181132"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib136",
+        "doi-asserted-by": "crossref",
+        "unstructured": "I. Nai Fovino, L. Guidi, M. Masera and A. Stefanini, Cyber security assessment of a power plant, Electric Power Systems Research, vol. 81(2), pp. 518–526, 2011.",
+        "DOI": "10.1016/j.epsr.2010.10.012"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib137",
+        "doi-asserted-by": "crossref",
+        "unstructured": "I. Nai Fovino, M. Masera, L. Guidi and G. Carpi, An experimental platform for assessing SCADA vulnerabilities and countermeasures in power plants, Proceedings of the Third Conference on Human System Interactions, pp. 679–686, 2010.",
+        "DOI": "10.1109/HSI.2010.5514494"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib138",
+        "doi-asserted-by": "crossref",
+        "unstructured": "B. Nartmann, T. Brandstetter and K. Knorr, Cyber security for energy automation systems – New challenges for vendors, Proceedings of the Twentieth International Conference on Electricity Distribution, 2009.",
+        "DOI": "10.1049/cp.2009.0639"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib139",
+        "unstructured": "National Infrastructure Security Coordination Centre, Firewall Deployment for SCADA and Process Control Networks, Good Practice Guide, London, United Kingdom, 2005."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib140",
+        "unstructured": "National Institute of Standards and Technology, Standards for Security Categorization of Federal Information and Information Systems, FIPS PUB 199, Gaithersburg, Maryland, 2004."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib141",
+        "unstructured": "National Institute of Standards and Technology, System Protection Profile – Industrial Control Systems Version 1.0, NISTIR 7176, Gaithersburg, Maryland, 2004."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib142",
+        "unstructured": "National Institute of Standards and Technology, Minimum Security Requirements for Federal Information and Information Systems, FIPS PUB 200, Gaithersburg, Maryland, 2006."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib143",
+        "unstructured": "National Institute of Standards and Technology, Guide for Applying the Risk Management Framework to Federal Information Systems: A Security Life Cycle Approach, NIST Special Publication 800-37, Revision 1, Gaithersburg, Maryland, 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib144",
+        "unstructured": "National Institute of Standards and Technology, Managing Information Security Risk: Organization, Mission and Information System View, NIST Special Publication 800-39, Gaithersburg, Maryland, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib145",
+        "unstructured": "National Institute of Standards and Technology, Guide for Conducting Risk Assessments, NIST Special Publication 800-30, Revision 1, Gaithersburg, Maryland, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib146",
+        "unstructured": "National Institute of Standards and Technology, Personal Identity Verification (PIV) of Federal Employees and Contractors, FIPS PUB 201-2, Gaithersburg, Maryland, 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib147",
+        "unstructured": "National Institute of Standards and Technology, Security and Privacy Controls for Federal Information Systems and Organizations, NIST Special Publication 800-53, Revision 4, Gaithersburg, Maryland, 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib148",
+        "unstructured": "National Institute of Standards and Technology, Comments Received in Response to: Request for Comments on the Preliminary Cybersecurity Framework, Gaithersburg, Maryland (csrc.nist.gov/cyberframework/preliminary_framework_comments.html), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib149",
+        "unstructured": "National Institute of Standards and Technology, Framework for Improving Critical Infrastructure Cybersecurity, Version 1.0, Gaithersburg, Maryland (www.nist.gov/cyberframework/upload/cybersecurity-framework-021214-final.pdf), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib150",
+        "unstructured": "National Institute of Standards and Technology, Industrial Control System Security (ICS), Gaithersburg, Maryland (csrc.nist.gov/groups/SMA/fisma/ics), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib151",
+        "unstructured": "National Security Agency, NSA develops INFOSEC assessment training and rating program, Fort Meade, Maryland (www.nsa.gov/public_info/press_room/2002/infosec_training.shtml), March 14, 2002."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib152",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Negrete-Pincetic, F. Yoshida and G. Gross, Towards quantifying the impacts of cyber attacks in the competitive electricity market environment, Proceedings of the IEEE PowerTech Conference, 2009.",
+        "DOI": "10.1109/PTC.2009.5282237"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib153",
+        "doi-asserted-by": "crossref",
+        "unstructured": "A. Nicholson, S. Webber, S. Dyer, T. Patel and H. Janicke, SCADA security in the light of cyber-warfare, Computers and Security, vol. 31(4), pp. 418–436, 2012.",
+        "DOI": "10.1016/j.cose.2012.02.009"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib154",
+        "unstructured": "North American Electric Reliability Corporation, Critical Infrastructure Protection (CIP) 001-011, Washington, DC, 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib155",
+        "unstructured": "North American Electric Reliability Corporation, Cyber Risk Preparedness Assessment: Table-Top Exercise 2012 Report, Washington, DC, 2013"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib156",
+        "unstructured": "Norwegian Oil and Gas Association, Guideline 104: Information Security Baseline Requirements for Process Control, Safety and Support ICT Systems, Stavanger, Norway, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib157",
+        "unstructured": "Norwegian Oil and Gas Association, Guideline 110: Implementation of Information Security in Process Control, Safety and Support ICT Systems during the Engineering, Procurement and Commissioning Phases, Stavanger, Norway, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib158",
+        "unstructured": "Norwegian Oil and Gas Association, Guideline 123: Classification of Process Control, Safety and Support ICT Systems based on Criticality, Stavanger, Norway, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib159",
+        "unstructured": "B. Obama, Executive Order 13636: Improving Critical Infrastructure Cybersecurity, The White House, Washington, DC, February 12, 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib160",
+        "doi-asserted-by": "crossref",
+        "unstructured": "H. Okhravi and D. Nicol, Application of trusted network technology to industrial control networks, International Journal of Critical Infrastructure Protection, vol. 2(3), pp. 84–94, 2009.",
+        "DOI": "10.1016/j.ijcip.2009.07.001"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib161",
+        "unstructured": "Organization for Security and Cooperation in Europe, Good Practices Guide on Non-Nuclear Critical Energy Infrastructure Protection from Terrorist Attacks Focusing on Threats Emanating from Cyberspace, Vienna, Austria, 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib162",
+        "unstructured": "S. Papa, W. Casper and S. Nair, Availability based risk analysis for SCADA embedded computer systems, Proceedings of the International Conference on Security and Management, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib163",
+        "doi-asserted-by": "crossref",
+        "unstructured": "R. Parks and E. Rogers, Vulnerability assessment for critical infrastructure control systems, IEEE Security and Privacy, vol. 6(6), pp. 37–43, 2008.",
+        "DOI": "10.1109/MSP.2008.160"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib164",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Paulk, B. Curtis, M. Chrissis and C. Weber, Capability Maturity Model for Software, Version 1.1, CMU/SEI-93-TR-024, Software Engineering Institute, Carnegie Mellon University, Pittsburgh, Pennsylvania, 1993.",
+        "DOI": "10.21236/ADA263403"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib165",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Queiroz, A. Mahmood, J. Hu, Z. Tari and X. Yu, Building a SCADA security testbed, Proceedings of the Third International Conference on Network and System Security, pp. 357–364, 2009.",
+        "DOI": "10.1109/NSS.2009.82"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib166",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Queiroz, A. Mahmood and Z. Tari, SCADASim – A framework for building SCADA simulations, IEEE Transactions on Smart Grid, vol. 2(4), pp. 589–597, 2011.",
+        "DOI": "10.1109/TSG.2011.2162432"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib167",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Queiroz, A. Mahmood and Z. Tari, A probabilistic model to predict the survivability of SCADA systems, IEEE Transactions on Industrial Informatics, vol. 9(4), pp. 1975–1985, 2013.",
+        "DOI": "10.1109/TII.2012.2231419"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib168",
+        "doi-asserted-by": "crossref",
+        "unstructured": "S. Quinn, M. Souppaya, M. Cook and K. Scarfone, National Checklist Program for IT Products – Guidelines for Checklist Users and Developers, NIST Special Publication 800-70, Revision 2, National Institute of Standards and Technology, Gaithersburg, Maryland, 2011.",
+        "DOI": "10.6028/NIST.SP.800-70r2"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib169",
+        "doi-asserted-by": "crossref",
+        "unstructured": "P. Ralston, J. Graham and J. Hieb, Cyber security risk assessment for SCADA and DCS networks, ISA Transactions, vol. 46(4), pp. 583–594, 2007.",
+        "DOI": "10.1016/j.isatra.2007.04.003"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib170",
+        "doi-asserted-by": "crossref",
+        "unstructured": "B. Reaves and T. Morris, An open virtual testbed for industrial control system security research, International Journal of Information Security, vol. 11(4), pp. 215–229, 2012.",
+        "DOI": "10.1007/s10207-012-0164-7"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib171",
+        "doi-asserted-by": "crossref",
+        "unstructured": "S. Rinaldi, J. Peerenboom and T. Kelly, Identifying, understanding and analyzing critical infrastructure interdependencies, IEEE Control Systems, vol. 21(6), pp. 11–25, 2001.",
+        "DOI": "10.1109/37.969131"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib172",
+        "unstructured": "O. Rysavy, J. Rab and M. Sveda, Improving security in SCADA systems through firewall policy analysis, Proceedings of the Federated Conference on Computer Science and Information Systems, pp. 1435–1440, 2013."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib173",
+        "doi-asserted-by": "crossref",
+        "unstructured": "J. Santos, Y. Haimes and C. Lian, A framework for linking cybersecurity metrics to the modeling of macroeconomic interdependencies, Risk Analysis, vol. 27(5), pp. 1283–1297, 2007.",
+        "DOI": "10.1111/j.1539-6924.2007.00957.x"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib174",
+        "doi-asserted-by": "crossref",
+        "unstructured": "K. Scarfone and P. Hoffman, Guidelines on Firewalls and Firewall Policy, NIST Special Publication 800-41, Revision 1, National Institute of Standards and Technology, Gaithersburg, Maryland, 2009.",
+        "DOI": "10.6028/NIST.SP.800-41r1"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib175",
+        "doi-asserted-by": "crossref",
+        "unstructured": "F. Schuster and A. Paul, A distributed intrusion detection system for industrial automation networks, Proceedings of the Seventeenth IEEE International Conference on Emerging Technologies and Factory Automation, 2012.",
+        "DOI": "10.1109/ETFA.2012.6489703"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib176",
+        "doi-asserted-by": "crossref",
+        "unstructured": "R. Shyamasundar, Security and protection of SCADA: A bigdata algorithmic approach, Proceedings of the Sixth International Conference on Security of Information and Networks, pp. 20–27, 2013.",
+        "DOI": "10.1145/2523514.2523595"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib177",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Siponen and R. Willison, Information security management standards: Problems and solutions, Information and Management, vol. 46(5), pp. 267–270, 2009.",
+        "DOI": "10.1016/j.im.2008.12.007"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib178",
+        "doi-asserted-by": "crossref",
+        "unstructured": "J. Slay and E. Sitnikova, The development of a generic framework for the forensic analysis of SCADA and process control systems, in Forensics in Telecommunications, Information and Multimedia, M. Sorell (Ed.), Springer, Berlin Heidelberg, Germany, pp. 77–82, 2009.",
+        "DOI": "10.1007/978-3-642-02312-5_9"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib179",
+        "unstructured": "Software Engineering Institute, Capability Maturity Model Integration (CMMI), Version 1.3, CMU/SEI-2010-TR-033, Carnegie Mellon University, Pittsburgh, Pennsylvania, 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib180",
+        "doi-asserted-by": "crossref",
+        "unstructured": "T. Sommestad, G. Ericsson and J. Nordlander, SCADA system cyber security – A comparison of standards, Proceedings of the IEEE Power and Energy Society General Meeting, 2010.",
+        "DOI": "10.1109/PES.2010.5590215"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib181",
+        "doi-asserted-by": "crossref",
+        "unstructured": "A. Srivastava and J. Gupta, New methodologies for security risk assessment of oil and gas industry, Process Safety and Environmental Protection, vol. 88(6), pp. 407–412, 2010.",
+        "DOI": "10.1016/j.psep.2010.06.004"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib182",
+        "doi-asserted-by": "crossref",
+        "unstructured": "J. Sterbenz, D. Hutchison, E. Cetinkaya, A. Jabbar, J. Rohrer, M. Scholler and P. Smith, Resilience and survivability in communication networks: Strategies, principles and survey of disciplines, Computer Networks, vol. 54(8), pp. 1245–1265, 2010.",
+        "DOI": "10.1016/j.comnet.2010.03.005"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib183",
+        "doi-asserted-by": "crossref",
+        "unstructured": "K. Stine, R. Kissel, W. Barker, J. Fahlsing and J. Gullick, Volume I: Guide for Mapping Types of Information and Information Systems to Security Categories, NIST Special Publication 800-60, Revision 1, National Institute of Standards and Technology, Gaithersburg, Maryland, 2008.",
+        "DOI": "10.6028/NIST.SP.800-60r1v2"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib184",
+        "unstructured": "M. Stoddard, R. Carlson, Y. Haimes, D. Bodeau, C. Lian, J. Santos, C. Glantz and J. Shaw, Process Control System Security Metrics – State of Practice, Institute for Information Infrastructure Protection (I3P), Dartmouth College, Hanover, New Hampshire, 2005."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib185",
+        "unstructured": "K. Stouffer, J. Falco and K. Scarfone, Guide to Industrial Control Systems (ICS) Security, NIST Special Publication 800-82, National Institute of Standards and Technology, Gaithersburg, Maryland, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib186",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Swanson, J. Hash and P. Bowen, Guide for Developing Security Plans for Federal Information Systems, NIST Special Publication 800-18, Revision 1, National Institute of Standards and Technology, Gaithersburg, Maryland, 2006.",
+        "DOI": "10.6028/NIST.SP.800-18r1"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib187",
+        "unstructured": "Swedish Emergency Management Agency, Guide to Increased Security in Process Control Systems for Critical Societal Functions, Stockholm, Sweden, 2008."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib188",
+        "unstructured": "Technical Support Working Group, Securing Your SCADA and Industrial Control Systems, Department of Defense, Washington, DC, 2005."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib189",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Ten, C. Liu and M. Govindarasu, Vulnerability assessment of cybersecurity for SCADA systems using attack trees, Proceedings of the IEEE Power and Energy Society General Meeting, 2007.",
+        "DOI": "10.1109/PES.2007.385876"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib190",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Ten, C. Liu and G. Manimaran, Vulnerability assessment of cybersecurity for SCADA systems, IEEE Transactions on Power Systems, vol. 23(4), pp. 1836–1846, 2008.",
+        "DOI": "10.1109/TPWRS.2008.2002298"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib191",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Theoharidou, P. Kotzanikolaou and D. Gritzalis, A multi-layer criticality assessment methodology based on interdependencies, Computers and Security, vol. 29(6), pp. 643–658, 2010.",
+        "DOI": "10.1016/j.cose.2010.02.003"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib192",
+        "unstructured": "Tripwire, Update NERC Survey Data, Portland, Oregon (www.tripwire.com/company/research/update-nerc-survey-data), 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib193",
+        "unstructured": "Trusted Computing Group, IF-MAP Metadata for ICS Security, Specification Version 1.0, Revision 39, Beaverton, Oregon, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib194",
+        "unstructured": "U.S. Department of Defense, Information Assurance (IA), Department of Defense Directive 8500.1, Washington, DC, 2002."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib195",
+        "unstructured": "U.S. Department of Defense, Information Assurance (IA) Implementation, Department of Defense Directive 8500.2, Washington, DC, 2003."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib196",
+        "unstructured": "U.S. Department of Defense, Risk Management Framework (RMF) for DoD Information Technology (IT), Department of Defense Instruction 8510.01, Washington, DC, 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib197",
+        "unstructured": "U.S. Department of Energy, 21 Steps to Improve Cyber Security for SCADA Systems, Washington, DC, 2002."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib198",
+        "unstructured": "U.S. Department of Energy, Energy Infrastructure Risk Management Checklists for Small and Medium Sized Energy Facilities, Washington, DC, 2002."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib199",
+        "unstructured": "U.S. Department of Energy, Electricity Subsector Cybersecurity Capability Maturity Model (ES-C2M2), Version 1.0, Washington, DC, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib200",
+        "unstructured": "U.S. Department of Energy, Electricity Subsector Cybersecurity Risk Management Process, DOE/OE-0003, Washington, DC, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib201",
+        "unstructured": "U.S. Department of Energy, Oil and Natural Gas Subsector Cyber Security Capability Maturity Model (ONG-C2M2), Version 1.1, Washington, DC, 2014."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib202",
+        "unstructured": "U.S. Department of Homeland Security, Chemical Facility Anti-Terrorism Standards Interim Final Rule, DHS-2006-0073, Washington, DC, 2006."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib203",
+        "unstructured": "U.S. Department of Homeland Security, CSAT Security Vulnerability Assessment: Questions, Version 1.0, Washington, DC, 2008."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib204",
+        "unstructured": "U.S. Department of Homeland Security, Recommended Practice for Patch Management of Control Systems, Washington, DC, 2008."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib205",
+        "unstructured": "U.S. Department of Homeland Security, CSAT Site Security Plan: Instructions, Version 1.0, Washington, DC, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib206",
+        "unstructured": "U.S. Department of Homeland Security, CSAT Top-Screen: Questions, Version 2.8, Washington, DC, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib207",
+        "unstructured": "U.S. Department of Homeland Security, Cyber Security Procurement Language for Control Systems, Washington, DC, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib208",
+        "unstructured": "U.S. Department of Homeland Security, Primer Control Systems Cyber Security Framework and Technical Metrics, Washington, DC, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib209",
+        "unstructured": "U.S. Department of Homeland Security, Recommended Practice: Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies, Washington, DC, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib210",
+        "unstructured": "U.S. Department of Homeland Security, Risk-Based Performance Standards Guidance, Chemical Facility Anti-Terrorism Standards, Washington, DC, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib211",
+        "unstructured": "U.S. Department of Homeland Security, CSAT Top-Screen Survey Application: User Guide, Version 1.99, Washington, DC, 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib212",
+        "unstructured": "U.S. Department of Homeland Security, Catalog of Control Systems Security: Recommendations for Standards Developers, Washington, DC, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib213",
+        "unstructured": "U.S. Department of Homeland Security, CSAT Security Vulnerability Assessment Application: Instructions, Version 2.1, Washington, DC, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib214",
+        "unstructured": "U.S. Department of Homeland Security, Cyber Security Evaluation Tool: Performing a Self Assessment, Washington, DC, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib215",
+        "unstructured": "U.S. Department of Homeland Security, ICS-CERT Year in Review 2012, Washington, DC, 2012."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib216",
+        "unstructured": "U.S. Department of Homeland Security and Centre for the Protection of National Infrastructure, Configuring and Managing Remote Access for Industrial Control Systems, Washington, DC and London, United Kingdom, 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib217",
+        "unstructured": "U.S. Department of Homeland Security and Centre for the Protection of National Infrastructure, Cyber Security Assessments of Industrial Control Systems, Washington, DC and London, United Kingdom, 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib218",
+        "unstructured": "U.S. Environmental Protection Agency, VSAT – Risk Assessment Tool for Water Sector Utilities, Washington, DC (water.epa.gov/infrastructure/watersecurity/techtools/upload/vsatfactsheet06282011-2.pdf), 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib219",
+        "unstructured": "U.S. Nuclear Regulatory Commission, Cyber Security Programs for Nuclear Facilities, Regulatory Guide 5.71, Washington, DC, 2010."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib220",
+        "unstructured": "U.S. Transportation Security Administration, Pipeline Security Guidelines, Washington, DC, 2011."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib221",
+        "doi-asserted-by": "crossref",
+        "unstructured": "P. Verissimo, N. Neves and M. Correia, The CRUTIAL reference critical information infrastructure architecture: A blueprint, International Journal of System of Systems Engineering, vol. 1(1/2), pp. 78–95, 2008.",
+        "DOI": "10.1504/IJSSE.2008.018132"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib222",
+        "unstructured": "VGB PowerTech, IT Security for Generating Plants, Essen, Germany, 2006."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib223",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Wang, L. Fang and Y. Dai, A simulation environment for SCADA security analysis and assessment, Proceedings of the International Conference on Measuring Technology and Mechatronics Automation, vol. 1, pp. 342–347, 2010.",
+        "DOI": "10.1109/ICMTMA.2010.603"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib224",
+        "doi-asserted-by": "crossref",
+        "unstructured": "W. Wang and Z. Lu, Cyber security in the smart grid: Survey and challenges, Computer Networks, vol. 57(5), pp. 1371–1344, 2013.",
+        "DOI": "10.1016/j.comnet.2012.12.017"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib225",
+        "unstructured": "J. Watters, S. Morrissey, D. Bodeau and S. Powers, The Risk-to-Mission Assessment Process (RiskMAP): A Sensitivity Analysis and an Extension to Treat Confidentiality Issues, Institute for Information Infrastructure Protection (I3P), Dartmouth College, Hanover, New Hampshire, 2009."
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib226",
+        "doi-asserted-by": "crossref",
+        "unstructured": "G. Weaver, C. Cheh, E. Rogers, W. Sanders and D. Gammel, Toward a cyber-physical topology language: Applications to NERC CIP audit, Proceedings of the First ACM workshop on Smart Energy Grid Security, pp. 93–104, 2013.",
+        "DOI": "10.1145/2516930.2516934"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib227",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Wilson, D. de Zafra, S. Pitcher, J. Tressler and J. Ippolito, Information Technology Security Training Requirements: A Role- and Performance-Based Model, NIST Special Publication 800-16, National Institute of Standards and Technology, Gaithersburg, Maryland, 1998.",
+        "DOI": "10.6028/NIST.SP.800-16"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib228",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Wilson and J. Hash, Building an Information Technology Security Awareness and Training Program, NIST Special Publication 800-50, National Institute of Standards and Technology, Gaithersburg, Maryland, 2003.",
+        "DOI": "10.6028/NIST.SP.800-50"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib229",
+        "doi-asserted-by": "crossref",
+        "unstructured": "J. Wu and K. Kobara, Comparison of tools and simulators for control system security studies, Proceedings of the Tenth IEEE International Conference on Industrial Informatics, pp. 45–50, 2012.",
+        "DOI": "10.1109/INDIN.2012.6301135"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib230",
+        "doi-asserted-by": "crossref",
+        "unstructured": "H. Yakkali and N. Subramanian, Efficient design of SCADA systems using minimum spanning trees and the NFR Framework, Proceedings of the Forty-Second Southeastern Symposium on System Theory, pp. 346–351, 2010.",
+        "DOI": "10.1109/SSST.2010.5442806"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib231",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Y. Yang, K. McLaughlin, T. Littler, S. Sezer, B. Pranggono and H. Wang, Intrusion detection system for IEC 60870-5-104 based SCADA networks, Proceedings of the IEEE Power and Energy Society General Meeting, 2013.",
+        "DOI": "10.1109/PESMG.2013.6672100"
+      },
+      {
+        "key": "10.1016/j.ijcip.2015.02.002_bib232",
+        "unstructured": "B. Zhu and S. Sastry, SCADA-specific intrusion detection/prevention systems: A survey and taxonomy, Proceedings of the First Workshop on Secure Control Systems, 2010."
+      }
+    ],
+    "container-title": [
+      "International Journal of Critical Infrastructure Protection"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1874548215000207?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1874548215000207?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          30
+        ]
+      ],
+      "date-time": "2020-08-30T08:35:41Z",
+      "timestamp": 1598776541000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1874548215000207"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          6
+        ]
+      ]
+    },
+    "references-count": 232,
+    "alternative-id": [
+      "S1874548215000207"
+    ],
+    "URL": "https://doi.org/10.1016/j.ijcip.2015.02.002",
+    "relation": {},
+    "ISSN": [
+      "1874-5482"
+    ],
+    "issn-type": [
+      {
+        "value": "1874-5482",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          6
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "A survey of cyber security management in industrial control systems",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "International Journal of Critical Infrastructure Protection",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.ijcip.2015.02.002",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "Copyright © 2015 Published by Elsevier B.V.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  }
+}

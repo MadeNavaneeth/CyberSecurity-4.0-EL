@@ -1,0 +1,59 @@
+{
+  "axis_scores": {
+    "scientific_depth": {
+      "score": 56,
+      "justification": "The scoring model is fully specified and its scope is stated, but the paper provides no validation that the ranking is meaningful: no expert comparison, no incident outcomes, no alternative weighting. The method is a weighted checklist whose defence is transparency rather than validity, and Section IV does not reconcile its multiplicative 5x5 score with the risk-matrix critique the paper cites."
+    },
+    "technical_execution": {
+      "score": 62,
+      "justification": "The implementation is concrete (three services, migrations, JSONB provenance, pure scoring functions, transactional writes) and tests are reported. But the evaluation leaves the suggestion path under-exercised: 70 of 90 entries bypass it, the override path is never used, and latency is measured on one host with no concurrency."
+    },
+    "logical_flow": {
+      "score": 74,
+      "justification": "Sections follow the mandated order and connect to one another, and the evaluation moves from coverage to auditability to latency. Some result paragraphs mix findings with test counts and anomaly discussion, and the reader is left to infer which claim each figure supports."
+    },
+    "writing_clarity": {
+      "score": 72,
+      "justification": "The prose is precise and terms are defined before use, but it is dense: eight em dashes and roughly sixteen semicolons per thousand words, with several result sentences carrying three findings. The role of the threat library and the mapping from eleven device types to seven classes are not explicit."
+    },
+    "evidence_presentation": {
+      "score": 57,
+      "justification": "Four figures and three tables are all referenced and discussed, with sample sizes and caveats in the captions. However, the central auditability claim is reported as 20 of 90 entries without separating schema capability from seeding practice, and no result carries uncertainty or a comparative baseline."
+    },
+    "academic_style": {
+      "score": 76,
+      "justification": "The tone is formal and non-promotional, and the paper reports adverse evidence plainly. A few hedges ('in the sense in which we call it open') and repeated references to 'required' classes weaken precision."
+    }
+  },
+  "overall_score": 64.5,
+  "decision_band": "Major Revision",
+  "decision": "Borderline",
+  "strengths": [
+    "The paper bounds its claims to transparency, coverage, and reproducibility and does not claim accuracy or superiority.",
+    "The scoring path is fully specified: seven indicators, explicit weights, a base table, two bonuses, and a stored factor map that permits hand recomputation.",
+    "The implementation description is credible and reproducible: three containerised services, automatic migrations, pure scoring functions, and transactional provenance writes.",
+    "Related work is well organised across OT assessment methods, ICS standards, and transparent versus learned scoring.",
+    "The evaluation reports adverse evidence, including partial maps and zero overrides, rather than hiding it."
+  ],
+  "weaknesses": [
+    "The paper argues that 5x5 risk matrices have poor resolution and can order risks inconsistently, then multiplies ordinal L and I into a 5x5 score without stating what inference the product supports; the abstract's 'no composite index' claim is in tension with Eq. 5.",
+    "The auditability claim rests on 20 of 90 entries, but the paper does not report the denominator that matters: whether all entries that used the suggestion endpoint carry maps, as distinct from the 70 direct-seeded rows.",
+    "The role of the threat library is ambiguous: Section III-B describes ATT&CK-seeded records and Section V reports linkage on 30 entries, but no equation uses threat data.",
+    "'The ceiling is reached routinely' is a frequency claim with no supporting measurement; the log shows only that clamping was exercised on synthetic assets.",
+    "The inventory is said to contain eleven device types realising seven classes, but engineering workstations and actuators are left unassigned and Table I maps only the network group.",
+    "The prose is punctuation-heavy (eight em dashes, about sixteen semicolons per thousand words), several result sentences carry three findings, and the frontend test count interrupts the latency argument.",
+    "The phrase 'which is the sense in which we call it open' hedges a claim the paper does not need, since no repository or licence is asserted.",
+    "No comparative baseline, expert elicitation, sensitivity analysis, or incident-outcome comparison is reported, so ranking quality is not tested (not addressable by presentation revision)."
+  ],
+  "questions": [
+    "What decision is a reader meant to make from S=L times I, given that the paper disclaims interval-scale meaning and says it uses no composite index?",
+    "On how many entries was recomputability actually observed, and what is the denominator for entries that passed through the suggestion endpoint?",
+    "Does threat intelligence affect the likelihood score, or is threat linkage record-only?",
+    "How do the eleven device types map to the seven targeted asset classes?"
+  ],
+  "da": {
+    "designated": true,
+    "critical": true,
+    "finding": "The method criticizes risk matrices and disclaims composite indices, then multiplies two ordinal dimensions into a 5x5 score and ranks with it. Either the paper states the narrow inference the product supports and why the pair remains the record, or the core soundness claim is contradicted by its own equation."
+  }
+}

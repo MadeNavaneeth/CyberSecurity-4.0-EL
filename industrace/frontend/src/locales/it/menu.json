@@ -1,0 +1,49 @@
+{
+  "navigation": {
+    "dashboard": "Panoramica",
+    "assets": "Dispositivi",
+    "assetReviews": "Review Asset",
+    "securityZones": "Security Zones",
+    "conduits": "Conduits",
+    "compliance": "Compliance ISA/IEC 62443",
+    "assettypes": "Tipi di Dispositivi",
+    "assetstatuses": "Stati di Dispositivi",
+    "sites": "Siti",
+    "areas": "Aree",
+    "locations": "Posizioni",
+    "suppliers": "Fornitori",
+    "manufacturers": "Produttori",
+    "contacts": "Contatti",
+    "users": "Utenti",
+    "roles": "Ruoli",
+    "notifications": "Notifiche",
+    "ssoConfig": "Configurazione SSO",
+    "networkMap": "Mappa di Rete",
+    "networkProbes": "Sonde di rete",
+    "discoveredDevices": "Dispositivi scoperti",
+    "profile": "Profilo",
+    "pcap": "PCAP",
+    "auditLogs": "Registro di audit",
+    "vulnerabilities": "Vulnerabilità",
+    "riskRegister": "Registro dei rischi",
+    "setup": "Setup",
+    "settings": "Impostazioni",
+    "logout": "Esci",
+    "utility": "Utility",
+    "menu": "Menu",
+    "mainNavigation": "Navigazione principale",
+    "moreTools": "Altri strumenti",
+    "language": "Lingua"
+  },
+  "section": {
+    "management": "Gestione",
+    "registry": "Inventario",
+    "utility": "Utility",
+    "isa62443": "ISA/IEC 62443"
+  },
+  "appearance": {
+    "label": "Aspetto",
+    "light": "Chiaro",
+    "dark": "Scuro"
+  }
+}

@@ -1,0 +1,870 @@
+{
+  "total_papers": 23,
+  "cutoff_date": "2026-12-20",
+  "indices_checked": [
+    "semantic_scholar",
+    "crossref",
+    "openalex",
+    "official_page"
+  ],
+  "indices_unavailable": [],
+  "summary": {
+    "high": 23,
+    "medium": 0,
+    "low": 0,
+    "conflict": 0
+  },
+  "verification_batches": [
+    {
+      "batch": "A",
+      "n": 15,
+      "method": "Semantic Scholar DOI endpoint + Crossref DOI + OpenAlex DOI",
+      "outcome": "all title ratios 100 against S2 and Crossref; no year or DOI conflicts"
+    },
+    {
+      "batch": "B",
+      "n": 3,
+      "method": "Crossref DOI + OpenAlex DOI (Semantic Scholar DOI endpoint returned HTTP 429 for two; no S2 record for NIST CSWP 29)",
+      "outcome": "all three corroborated by two independent indices"
+    },
+    {
+      "batch": "C",
+      "n": 5,
+      "method": "Official publisher/catalogue page (no DOI: ISO, IEC, MITRE, CISA)",
+      "outcome": "title, edition/date and publisher confirmed on the issuing organisation's page or an authorised catalogue"
+    }
+  ],
+  "waivers": [
+    {
+      "bibtex_key": "knowles2015survey",
+      "issue": "Abstract elided by publisher in S2/Crossref/OpenAlex",
+      "decision": "keep; DOI, title, venue and year verified in all three indices"
+    },
+    {
+      "bibtex_key": "abdo2018safety",
+      "issue": "Abstract elided by publisher in S2/Crossref/OpenAlex",
+      "decision": "keep; DOI, title, venue and year verified in all three indices"
+    },
+    {
+      "bibtex_key": "liu2023seag",
+      "issue": "S2 DOI endpoint rate-limited (HTTP 429)",
+      "decision": "keep; Crossref and OpenAlex independently corroborate title, venue, year and DOI"
+    },
+    {
+      "bibtex_key": "capuano2022explainable",
+      "issue": "S2 DOI endpoint rate-limited (HTTP 429)",
+      "decision": "keep; Crossref and OpenAlex independently corroborate title, venue, year and DOI"
+    },
+    {
+      "bibtex_key": "nist2024csf",
+      "issue": "No Semantic Scholar record at the NIST CSWP 29 DOI",
+      "decision": "keep; Crossref and OpenAlex records plus the NIST publication page agree"
+    },
+    {
+      "bibtex_key": "iso2018iso31000",
+      "issue": "Normative document, no DOI",
+      "decision": "keep; verified on ANSI Webstore catalogue record"
+    },
+    {
+      "bibtex_key": "iso2022iso27005",
+      "issue": "Normative document, no DOI",
+      "decision": "keep; verified on ANSI Webstore catalogue record"
+    },
+    {
+      "bibtex_key": "iec2009ts62443",
+      "issue": "Normative document, no DOI",
+      "decision": "keep; verified on IEC Webstore record (edition 1.0, 2009-07-30)"
+    },
+    {
+      "bibtex_key": "mitre2020attackics",
+      "issue": "Living web knowledge base, no DOI",
+      "decision": "keep; verified on the official ATT&CK ICS matrix page"
+    },
+    {
+      "bibtex_key": "cisa2021kev",
+      "issue": "Living web catalogue, no DOI",
+      "decision": "keep; verified on the official CISA KEV page and BOD 22-01 notice"
+    }
+  ],
+  "dropped_candidates": [
+    {
+      "title": "A Complete Guide to the Common Vulnerability Scoring System Version 2.0",
+      "authors": "P. Mell, K. Scarfone, S. Romanosky",
+      "reason": "The guide itself has no DOI; replaced with NISTIR 7435, a DOI-verified NIST report by the same authors that specifies CVSS."
+    },
+    {
+      "title": "Explainable Artificial Intelligence and Cybersecurity: A Systematic Literature Review",
+      "authors": "C. Mendes, T. Nogueira",
+      "reason": "arXiv preprint (2303.01259); replaced with the peer-reviewed IEEE Access survey by Capuano et al. (2022)."
+    },
+    {
+      "title": "Managing Information Security Risks: The OCTAVE Approach",
+      "authors": "C. Alberts, A. Dorofee",
+      "reason": "Verified book record, but dropped to stay within the 24-reference venue cap; SEAG covers the graph-based family more directly."
+    },
+    {
+      "title": "Cybersecurity risk assessment in OT systems using attack graphs",
+      "authors": "S. Unger, E. Arzoglou, M. Heinrich, D. Scheuermann",
+      "reason": "Verified (IJIS 2026), but the 2026 issue date is very close to the cutoff; SEAG (2023) was preferred as a settled graph-based example."
+    },
+    {
+      "title": "A Survey on Explainable Artificial Intelligence for Cybersecurity",
+      "authors": "G. Rjoub, J. Bentahar, O. Abdel Wahab, R. Mizouni",
+      "reason": "Verified alternative; the Capuano et al. survey was preferred because it is cybersecurity-wide and published earlier."
+    }
+  ],
+  "flagged": [],
+  "per_paper": [
+    {
+      "bibtex_key": "knowles2015survey",
+      "title": "A Survey of Cyber Security Management in Industrial Control Systems",
+      "year": 2015,
+      "doi": "10.1016/j.ijcip.2015.02.002",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "khalil2024threat",
+      "title": "Threat Modeling of Industrial Control Systems: A Systematic Literature Review",
+      "year": 2024,
+      "doi": "10.1016/j.cose.2023.103543",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "abdo2018safety",
+      "title": "A Safety/Security Risk Analysis Approach of Industrial Control Systems: A Cyber Bowtie---Combining New Version of Attack Tree with Bowtie Analysis",
+      "year": 2018,
+      "doi": "10.1016/j.cose.2017.09.004",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "brancati2025cybersecurity",
+      "title": "A Cybersecurity Risk Assessment Methodology for Industrial Automation Control Systems",
+      "year": 2025,
+      "doi": "10.1007/s10207-025-00990-9",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "leander2019applicability",
+      "title": "Applicability of the IEC 62443 Standard in Industry 4.0/IIoT",
+      "year": 2019,
+      "doi": "10.1145/3339252.3341481",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "cindric2025mapping",
+      "title": "Mapping of Industrial IoT to IEC 62443 Standards",
+      "year": 2025,
+      "doi": "10.3390/s25030728",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "cox2008whats",
+      "title": "What's Wrong with Risk Matrices?",
+      "year": 2008,
+      "doi": "10.1111/j.1539-6924.2008.01030.x",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "hubbard2010problems",
+      "title": "Problems with Scoring Methods and Ordinal Scales in Risk Assessment",
+      "year": 2010,
+      "doi": "10.1147/jrd.2010.2042914",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "jacobs2021exploit",
+      "title": "Exploit Prediction Scoring System (EPSS)",
+      "year": 2021,
+      "doi": "10.1145/3436242",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "cheng2012aggregating",
+      "title": "Aggregating CVSS Base Scores for Semantics-Rich Network Security Metrics",
+      "year": 2012,
+      "doi": "10.1109/srds.2012.4",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "abdymanapov2021fuzzy",
+      "title": "Fuzzy Expert System of Information Security Risk Assessment on the Example of Analysis Learning Management Systems",
+      "year": 2021,
+      "doi": "10.1109/access.2021.3129488",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "bilgin2020vulnerability",
+      "title": "Vulnerability Prediction From Source Code Using Machine Learning",
+      "year": 2020,
+      "doi": "10.1109/access.2020.3016774",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "nist2023sp80082",
+      "title": "Guide to Operational Technology (OT) Security",
+      "year": 2023,
+      "doi": "10.6028/nist.sp.800-82r3",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 57,
+          "note": "OpenAlex record carries an older/alternate title; Crossref and S2 agree with the pool title."
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "nist2024csf",
+      "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "year": 2024,
+      "doi": "10.6028/nist.cswp.29",
+      "confidence": "high",
+      "indices_found": [
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": false,
+          "title_ratio": null
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "nist2012sp80030",
+      "title": "Guide for Conducting Risk Assessments",
+      "year": 2012,
+      "doi": "10.6028/nist.sp.800-30r1",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "mell2007common",
+      "title": "The Common Vulnerability Scoring System (CVSS) and Its Applicability to Federal Agency Systems",
+      "year": 2007,
+      "doi": "10.6028/nist.ir.7435",
+      "confidence": "high",
+      "indices_found": [
+        "semantic_scholar",
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "liu2023seag",
+      "title": "SEAG: A Novel Dynamic Security Risk Assessment Method for Industrial Control Systems with Consideration of Social Engineering",
+      "year": 2023,
+      "doi": "10.1016/j.jprocont.2023.103131",
+      "confidence": "high",
+      "indices_found": [
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": false,
+          "title_ratio": null,
+          "note": "HTTP 429 on DOI endpoint"
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup rate-limited (HTTP 429); Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "capuano2022explainable",
+      "title": "Explainable Artificial Intelligence in Cybersecurity: A Survey",
+      "year": 2022,
+      "doi": "10.1109/ACCESS.2022.3204171",
+      "confidence": "high",
+      "indices_found": [
+        "crossref",
+        "openalex"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": false,
+          "title_ratio": null,
+          "note": "HTTP 429 on DOI endpoint"
+        },
+        "crossref": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "openalex": {
+          "found": true,
+          "title_ratio": 100
+        },
+        "official_page": {
+          "found": false,
+          "title_ratio": null
+        }
+      },
+      "notes": [
+        "S2 DOI lookup rate-limited (HTTP 429); Crossref DOI lookup; OpenAlex DOI lookup"
+      ]
+    },
+    {
+      "bibtex_key": "iso2018iso31000",
+      "title": "ISO 31000:2018 Risk Management---Guidelines",
+      "year": 2018,
+      "doi": null,
+      "confidence": "high",
+      "indices_found": [
+        "official_page"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": false,
+          "title_ratio": null
+        },
+        "crossref": {
+          "found": false,
+          "title_ratio": null
+        },
+        "openalex": {
+          "found": false,
+          "title_ratio": null
+        },
+        "official_page": {
+          "found": true,
+          "title_ratio": 100
+        }
+      },
+      "notes": [
+        "No DOI; verified against ANSI Webstore catalogue record (title, edition, year)."
+      ]
+    },
+    {
+      "bibtex_key": "iso2022iso27005",
+      "title": "ISO/IEC 27005:2022 Information Security, Cybersecurity and Privacy Protection---Guidance on Managing Information Security Risks",
+      "year": 2022,
+      "doi": null,
+      "confidence": "high",
+      "indices_found": [
+        "official_page"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": false,
+          "title_ratio": null
+        },
+        "crossref": {
+          "found": false,
+          "title_ratio": null
+        },
+        "openalex": {
+          "found": false,
+          "title_ratio": null
+        },
+        "official_page": {
+          "found": true,
+          "title_ratio": 100
+        }
+      },
+      "notes": [
+        "No DOI; verified against ANSI Webstore catalogue record (title, edition, year)."
+      ]
+    },
+    {
+      "bibtex_key": "iec2009ts62443",
+      "title": "IEC TS 62443-1-1:2009---Industrial Communication Networks---Network and System Security---Part 1-1: Terminology, Concepts and Models",
+      "year": 2009,
+      "doi": null,
+      "confidence": "high",
+      "indices_found": [
+        "official_page"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": false,
+          "title_ratio": null
+        },
+        "crossref": {
+          "found": false,
+          "title_ratio": null
+        },
+        "openalex": {
+          "found": false,
+          "title_ratio": null
+        },
+        "official_page": {
+          "found": true,
+          "title_ratio": 100
+        }
+      },
+      "notes": [
+        "No DOI; verified against IEC Webstore record (title, edition, publication date)."
+      ]
+    },
+    {
+      "bibtex_key": "mitre2020attackics",
+      "title": "MITRE ATT&CK for Industrial Control Systems",
+      "year": 2020,
+      "doi": null,
+      "confidence": "high",
+      "indices_found": [
+        "official_page"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": false,
+          "title_ratio": null
+        },
+        "crossref": {
+          "found": false,
+          "title_ratio": null
+        },
+        "openalex": {
+          "found": false,
+          "title_ratio": null
+        },
+        "official_page": {
+          "found": true,
+          "title_ratio": 36,
+          "note": "The page title is a generic matrix header; the page body and URL confirm the ATT&CK ICS matrix."
+        }
+      },
+      "notes": [
+        "Web knowledge base; verified against the official ATT&CK ICS matrix page."
+      ]
+    },
+    {
+      "bibtex_key": "cisa2021kev",
+      "title": "Known Exploited Vulnerabilities Catalog",
+      "year": 2021,
+      "doi": null,
+      "confidence": "high",
+      "indices_found": [
+        "official_page"
+      ],
+      "per_index": {
+        "semantic_scholar": {
+          "found": false,
+          "title_ratio": null
+        },
+        "crossref": {
+          "found": false,
+          "title_ratio": null
+        },
+        "openalex": {
+          "found": false,
+          "title_ratio": null
+        },
+        "official_page": {
+          "found": true,
+          "title_ratio": 94
+        }
+      },
+      "notes": [
+        "Web catalog; verified against the official CISA KEV page."
+      ]
+    }
+  ],
+  "summary_notes": "18 entries are corroborated by at least one scholarly index (Semantic Scholar, Crossref, or OpenAlex); the 5 normative/web documents are corroborated by the issuing organisation's official page or an authorised catalogue. No title, DOI, or year conflicts were found."
+}

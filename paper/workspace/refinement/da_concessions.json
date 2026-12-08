@@ -1,0 +1,38 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "findings": [
+        {
+          "id": "F1",
+          "severity": "critical",
+          "attack": "The method criticizes risk matrices and disclaims composite indices, then multiplies two ordinal dimensions into a 5x5 score and ranks with it. Either the paper states the narrow inference the product supports and why the pair remains the record, or the core soundness claim is contradicted by its own equation.",
+          "rebuttal_score": 4,
+          "conceded": true,
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "findings": [
+        {
+          "id": "F2",
+          "severity": "major",
+          "attack": "The clamp at five compresses the top of the likelihood scale. The paper reports eight entries at L=5 but does not say whether the score separates them or whether the factor map preserves the difference.",
+          "rebuttal_score": 4,
+          "conceded": false,
+          "resolved": true
+        },
+        {
+          "id": "F3",
+          "severity": "minor",
+          "attack": "The evaluation remains one synthetic register with no analyst use of the override path; the audit workflow is implemented but not empirically exercised.",
+          "rebuttal_score": 2,
+          "conceded": false,
+          "resolved": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "paperId": "20010bc49ea45f09dc74dc0a986a18aaebaaa7e0",
+  "externalIds": {
+    "MAG": "2754030209",
+    "DBLP": "journals/compsec/AbdoKFM18",
+    "DOI": "10.1016/J.COSE.2017.09.004",
+    "CorpusId": 42706354
+  },
+  "title": "A safety/security risk analysis approach of Industrial Control Systems: A cyber bowtie - combining new version of attack tree with bowtie analysis",
+  "venue": "Computers & security",
+  "year": 2018,
+  "openAccessPdf": {
+    "url": "https://hal.archives-ouvertes.fr/hal-01521762/file/elsarticle-template-harv.pdf",
+    "status": "GREEN",
+    "license": "other-oa",
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.COSE.2017.09.004?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.COSE.2017.09.004, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": null,
+  "journal": {
+    "name": "Comput. Secur.",
+    "pages": "175-195",
+    "volume": "72"
+  },
+  "authors": [
+    {
+      "authorId": "145770671",
+      "name": "H. Abdo"
+    },
+    {
+      "authorId": "143660780",
+      "name": "M. Kaouk"
+    },
+    {
+      "authorId": "1792534",
+      "name": "J. Flaus"
+    },
+    {
+      "authorId": "67007619",
+      "name": "F. Massé"
+    }
+  ],
+  "abstract": null
+}

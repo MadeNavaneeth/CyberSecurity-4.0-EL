@@ -1,0 +1,29 @@
+{
+  "paperId": "e8bae1da2f9392ccdd0f95583e43e491bc187dc1",
+  "externalIds": {
+    "MAG": "2794421626",
+    "DOI": "10.6028/NIST.SP.800-30R1",
+    "CorpusId": 169766706
+  },
+  "title": "Guide for Conducting Risk Assessments",
+  "venue": "",
+  "year": 2012,
+  "openAccessPdf": {
+    "url": "https://doi.org/10.6028/nist.sp.800-30r1",
+    "status": "GOLD",
+    "license": "public-domain",
+    "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.6028/NIST.SP.800-30R1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.6028/NIST.SP.800-30R1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2012-09-17",
+  "journal": {
+    "name": "",
+    "volume": ""
+  },
+  "authors": [
+    {
+      "authorId": "118732073",
+      "name": "Joint Task Force Transformation Initiative"
+    }
+  ],
+  "abstract": null
+}

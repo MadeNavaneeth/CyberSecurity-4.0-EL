@@ -1,0 +1,201 @@
+{
+  "cutoff_date": "2026-12-20",
+  "candidates": [
+    {
+      "id": "c01",
+      "cluster": "intro",
+      "title_hint": "A survey of cyber security management in industrial control systems",
+      "doi": "10.1016/j.ijcip.2015.02.002",
+      "year_hint": 2015,
+      "venue_hint": "International Journal of Critical Infrastructure Protection"
+    },
+    {
+      "id": "c02",
+      "cluster": "rw2.1",
+      "title_hint": "Threat modeling of industrial control systems: A systematic literature review",
+      "doi": "10.1016/j.cose.2023.103543",
+      "year_hint": 2024,
+      "venue_hint": "Computers & Security"
+    },
+    {
+      "id": "c03",
+      "cluster": "rw2.1",
+      "title_hint": "A safety/security risk analysis approach of Industrial Control Systems: A cyber bowtie - combining new version of attack tree with bowtie analysis",
+      "doi": "10.1016/j.cose.2017.09.004",
+      "year_hint": 2018,
+      "venue_hint": "Computers & Security"
+    },
+    {
+      "id": "c04",
+      "cluster": "rw2.1",
+      "title_hint": "A cybersecurity risk assessment methodology for industrial automation control systems",
+      "doi": "10.1007/s10207-025-00990-9",
+      "year_hint": 2025,
+      "venue_hint": "International Journal of Information Security"
+    },
+    {
+      "id": "c05",
+      "cluster": "rw2.2",
+      "title_hint": "Applicability of the IEC 62443 standard in Industry 4.0 / IIoT",
+      "doi": "10.1145/3339252.3341481",
+      "year_hint": 2019,
+      "venue_hint": "ARES 2019"
+    },
+    {
+      "id": "c06",
+      "cluster": "rw2.2",
+      "title_hint": "Mapping of Industrial IoT to IEC 62443 Standards",
+      "doi": "10.3390/s25030728",
+      "year_hint": 2025,
+      "venue_hint": "Sensors"
+    },
+    {
+      "id": "c07",
+      "cluster": "intro",
+      "title_hint": "What's Wrong with Risk Matrices?",
+      "doi": "10.1111/j.1539-6924.2008.01030.x",
+      "year_hint": 2008,
+      "venue_hint": "Risk Analysis"
+    },
+    {
+      "id": "c08",
+      "cluster": "intro",
+      "title_hint": "Problems with scoring methods and ordinal scales in risk assessment",
+      "doi": "10.1147/jrd.2010.2042914",
+      "year_hint": 2010,
+      "venue_hint": "IBM Journal of Research and Development"
+    },
+    {
+      "id": "c09",
+      "cluster": "rw2.3",
+      "title_hint": "Exploit Prediction Scoring System (EPSS)",
+      "doi": "10.1145/3436242",
+      "year_hint": 2021,
+      "venue_hint": "Digital Threats: Research and Practice"
+    },
+    {
+      "id": "c10",
+      "cluster": "rw2.3",
+      "title_hint": "Aggregating CVSS Base Scores for Semantics-Rich Network Security Metrics",
+      "doi": "10.1109/srds.2012.4",
+      "year_hint": 2012,
+      "venue_hint": "IEEE SRDS"
+    },
+    {
+      "id": "c11",
+      "cluster": "rw2.3",
+      "title_hint": "Fuzzy Expert System of Information Security Risk Assessment on the Example of Analysis Learning Management Systems",
+      "doi": "10.1109/access.2021.3129488",
+      "year_hint": 2021,
+      "venue_hint": "IEEE Access"
+    },
+    {
+      "id": "c12",
+      "cluster": "rw2.3",
+      "title_hint": "Vulnerability Prediction From Source Code Using Machine Learning",
+      "doi": "10.1109/access.2020.3016774",
+      "year_hint": 2020,
+      "venue_hint": "IEEE Access"
+    },
+    {
+      "id": "c13",
+      "cluster": "rw2.2",
+      "title_hint": "Guide to Operational Technology (OT) Security",
+      "doi": "10.6028/nist.sp.800-82r3",
+      "year_hint": 2023,
+      "venue_hint": "NIST Special Publication 800-82 Rev. 3",
+      "doc_type": "standard"
+    },
+    {
+      "id": "c14",
+      "cluster": "rw2.2",
+      "title_hint": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "doi": "10.6028/nist.cswp.29",
+      "year_hint": 2024,
+      "venue_hint": "NIST Cybersecurity White Paper CSWP 29",
+      "doc_type": "standard"
+    },
+    {
+      "id": "c15",
+      "cluster": "rw2.2",
+      "title_hint": "Guide for Conducting Risk Assessments",
+      "doi": "10.6028/nist.sp.800-30r1",
+      "year_hint": 2012,
+      "venue_hint": "NIST Special Publication 800-30 Rev. 1",
+      "doc_type": "standard"
+    },
+    {
+      "id": "c16",
+      "cluster": "rw2.3",
+      "title_hint": "A Complete Guide to the Common Vulnerability Scoring System Version 2.0",
+      "doi": "10.6028/nist.ir.7435",
+      "year_hint": 2007,
+      "venue_hint": "NIST Interagency Report 7435",
+      "doc_type": "standard"
+    },
+    {
+      "id": "c17",
+      "cluster": "rw2.3",
+      "title_hint": "Explainable Artificial Intelligence and Cybersecurity: A Systematic Literature Review",
+      "arxiv": "2303.01259",
+      "year_hint": 2023,
+      "venue_hint": "arXiv"
+    }
+  ],
+  "no_doi": [
+    {
+      "id": "s01",
+      "cluster": "intro",
+      "title_hint": "ISO 31000:2018 Risk management - Guidelines",
+      "publisher": "ISO",
+      "year_hint": 2018,
+      "doc_type": "standard",
+      "url": "https://www.iso.org/standard/65694.html"
+    },
+    {
+      "id": "s02",
+      "cluster": "rw2.2",
+      "title_hint": "ISO/IEC 27005:2022 Information security, cybersecurity and privacy protection - Guidance on managing information security risks",
+      "publisher": "ISO/IEC",
+      "year_hint": 2022,
+      "doc_type": "standard",
+      "url": "https://www.iso.org/standard/80585.html"
+    },
+    {
+      "id": "s03",
+      "cluster": "intro",
+      "title_hint": "IEC 62443-1-1 Security for industrial automation and control systems - Part 1-1: Terminology, concepts and models",
+      "publisher": "IEC",
+      "year_hint": 2007,
+      "doc_type": "standard",
+      "url": "https://webstore.iec.ch/en/publication/7029"
+    },
+    {
+      "id": "s04",
+      "cluster": "rw2.1",
+      "title_hint": "Managing Information Security Risks: The OCTAVE Approach",
+      "publisher": "Addison-Wesley",
+      "year_hint": 2003,
+      "doc_type": "book",
+      "url": "https://www.oreilly.com/library/view/managing-information-security/0321118863/"
+    },
+    {
+      "id": "s05",
+      "cluster": "rw2.1",
+      "title_hint": "MITRE ATT&CK for Industrial Control Systems",
+      "publisher": "MITRE",
+      "year_hint": 2020,
+      "doc_type": "web",
+      "url": "https://attack.mitre.org/resources/ics/"
+    },
+    {
+      "id": "s06",
+      "cluster": "rw2.3",
+      "title_hint": "CISA Known Exploited Vulnerabilities Catalog",
+      "publisher": "CISA",
+      "year_hint": 2021,
+      "doc_type": "web",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+    "title": "Sites",
+    "createSite": "Create site",
+    "editSite": "Edit site",
+    "messages": {
+        "fetchError": "Error loading sites",
+        "created": "Site created successfully",
+        "createError": "Error creating site",
+        "updated": "Site updated successfully",
+        "updateError": "Error updating site",
+        "deleted": "Site deleted successfully",
+        "deleteError": "Error deleting site",
+        "bulkUpdated": "Sites updated successfully",
+        "bulkUpdateError": "Error updating sites",
+        "restored": "Site restored successfully",
+        "restoreError": "Error restoring site",
+        "hardDeleted": "Site permanently deleted successfully",
+        "hardDeleteError": "Error permanently deleting site",
+        "trashEmptied": "Trash emptied successfully",
+        "emptyTrashError": "Error emptying trash",
+        "filterTree": "Filter site hierarchy",
+        "filterByParent": "Filter by parent site",
+        "noParent": "No parent site",
+        "fetchLocationsError": "Error loading locations",
+        "locationCreated": "Location created successfully",
+        "locationUpdated": "Location updated successfully",
+        "updateLocationError": "Error updating location",
+        "importNotImplemented": "Import functionality is not available yet"
+    },
+    "fields": {
+        "parent": "Parent site",
+        "reviewIntervalMonths": "Review interval (months)",
+        "reviewIntervalMonthsHint": "Leave blank to use the workspace’s default interval."
+    },
+    "siteImport": {
+        "title": "Import Sites",
+        "downloadTemplate": "Download Template",
+        "importantInfo": "Important Information",
+        "nameRequired": "Name is required",
+        "codeRequired": "Code is required",
+        "tipText": "Use parent_code to link a site to an existing parent site by code.",
+        "toCreate": "To Create",
+        "toUpdate": "To Update",
+        "errors": "Errors",
+        "row": "Row",
+        "confirm": "Confirm",
+        "readError": "Error reading file",
+        "differences": "Differences"
+    },
+    "strings": {
+        "select": "Select",
+        "info": "Information"
+    }
+}
+

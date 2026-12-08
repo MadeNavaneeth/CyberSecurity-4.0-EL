@@ -1,0 +1,47 @@
+{
+  "paperId": "2912f34cd9b09bdfc737c4569d3cefaa0903a920",
+  "externalIds": {
+    "MAG": "1990067238",
+    "DBLP": "journals/ijcip/KnowlesPHDJ15",
+    "DOI": "10.1016/j.ijcip.2015.02.002",
+    "CorpusId": 5467582
+  },
+  "title": "A survey of cyber security management in industrial control systems",
+  "venue": "Int. J. Crit. Infrastructure Prot.",
+  "year": 2015,
+  "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null,
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ijcip.2015.02.002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ijcip.2015.02.002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2015-06-01",
+  "journal": {
+    "name": "Int. J. Crit. Infrastructure Prot.",
+    "pages": "52-80",
+    "volume": "9"
+  },
+  "authors": [
+    {
+      "authorId": "143880327",
+      "name": "William Knowles"
+    },
+    {
+      "authorId": "50378574",
+      "name": "Daniel Prince"
+    },
+    {
+      "authorId": "145491590",
+      "name": "D. Hutchison"
+    },
+    {
+      "authorId": "2558828",
+      "name": "J. Disso"
+    },
+    {
+      "authorId": "145006935",
+      "name": "Kevin D. Jones"
+    }
+  ],
+  "abstract": null
+}

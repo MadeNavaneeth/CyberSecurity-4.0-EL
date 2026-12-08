@@ -1,0 +1,1133 @@
+{
+  "id": "https://openalex.org/W2967263059",
+  "doi": "https://doi.org/10.1145/3436242",
+  "title": "Exploit Prediction Scoring System (EPSS)",
+  "display_name": "Exploit Prediction Scoring System (EPSS)",
+  "alternate_titles": [],
+  "publication_year": 2021,
+  "publication_date": "2021-07-09",
+  "publication_date_precision": "day",
+  "ids": {
+    "openalex": "https://openalex.org/W2967263059",
+    "doi": "https://doi.org/10.1145/3436242",
+    "mag": "2967263059",
+    "arxiv": "https://arxiv.org/abs/1908.04856"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.1145/3436242",
+    "doi": "https://doi.org/10.1145/3436242",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3436242",
+    "pdf_url": null,
+    "source": {
+      "id": "https://openalex.org/S4210235901",
+      "display_name": "Digital Threats Research and Practice",
+      "issn_l": "2576-5337",
+      "issn": [
+        "2576-5337",
+        "2692-1626"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+        "cwts-core",
+        "dongbi-c",
+        "norway-1",
+        "poland-20",
+        "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+        "Association for Computing Machinery"
+      ],
+      "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Digital Threats: Research and Practice",
+    "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W2967263059"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+    "arxiv",
+    "crossref",
+    "datacite"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://doi.org/10.1145/3436242",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5056206534",
+        "display_name": "Jay Jacobs",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Jay Jacobs",
+      "raw_affiliation_strings": [
+        "Cyentia Institute",
+        "Cyentia"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Cyentia Institute",
+          "institution_ids": []
+        },
+        {
+          "raw_affiliation_string": "Cyentia",
+          "institution_ids": []
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5002725626",
+        "display_name": "Sasha Romanosky",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I1309849503",
+          "display_name": "RAND Corporation",
+          "ror": "https://ror.org/00f2z7n96",
+          "country_code": "US",
+          "type": "nonprofit",
+          "lineage": [
+            "https://openalex.org/I1309849503"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Sasha Romanosky",
+      "raw_affiliation_strings": [
+        "RAND",
+        "[Rand Corporation]"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "RAND",
+          "institution_ids": [
+            "https://openalex.org/I1309849503"
+          ]
+        },
+        {
+          "raw_affiliation_string": "[Rand Corporation]",
+          "institution_ids": [
+            "https://openalex.org/I1309849503"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": null,
+        "display_name": "Benjamin Edwards",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Benjamin Edwards",
+      "raw_affiliation_strings": [
+        "Cyentia Institute",
+        "Cyentia"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Cyentia Institute",
+          "institution_ids": []
+        },
+        {
+          "raw_affiliation_string": "Cyentia",
+          "institution_ids": []
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5048924093",
+        "display_name": "Idris Adjerid",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-2786-1244",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-2786-1244"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I859038795",
+          "display_name": "Virginia Tech",
+          "ror": "https://ror.org/02smfhw86",
+          "country_code": "US",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I859038795"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Idris Adjerid",
+      "raw_affiliation_strings": [
+        "Virginia Tech"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Virginia Tech",
+          "institution_ids": [
+            "https://openalex.org/I859038795"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5028882513",
+        "display_name": "Michael Roytman",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Michael Roytman",
+      "raw_affiliation_strings": [
+        "Kenna Security"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Kenna Security",
+          "institution_ids": []
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 10.5561,
+  "has_fulltext": true,
+  "cited_by_count": 340,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+    "value": 0.98681023,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+    "min": 99,
+    "max": 100
+  },
+  "biblio": {
+    "volume": "2",
+    "issue": "3",
+    "first_page": "1",
+    "last_page": "17"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T12479",
+    "display_name": "Web Application Security Vulnerabilities",
+    "score": 0.6416000127792358,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T12479",
+      "display_name": "Web Application Security Vulnerabilities",
+      "score": 0.6416000127792358,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10734",
+      "display_name": "Information and Cyber Security",
+      "score": 0.3359000086784363,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10400",
+      "display_name": "Network Security and Intrusion Detection",
+      "score": 0.007499999832361937,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1705",
+        "display_name": "Computer Networks and Communications"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/vulnerability-prioritization",
+      "display_name": "vulnerability prioritization",
+      "score": 0.9150000214576721
+    },
+    {
+      "id": "https://openalex.org/keywords/vulnerability-management",
+      "display_name": "vulnerability management",
+      "score": 0.8650000095367432
+    },
+    {
+      "id": "https://openalex.org/keywords/vulnerability-remediation",
+      "display_name": "vulnerability remediation",
+      "score": 0.6460000276565552
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C165696696",
+      "wikidata": "https://www.wikidata.org/wiki/Q11287",
+      "display_name": "Exploit",
+      "level": 2,
+      "score": 0.9382834434509277
+    },
+    {
+      "id": "https://openalex.org/C95713431",
+      "wikidata": "https://www.wikidata.org/wiki/Q631425",
+      "display_name": "Vulnerability (computing)",
+      "level": 2,
+      "score": 0.7700654864311218
+    },
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7038105726242065
+    },
+    {
+      "id": "https://openalex.org/C172776598",
+      "wikidata": "https://www.wikidata.org/wiki/Q7943570",
+      "display_name": "Vulnerability management",
+      "level": 4,
+      "score": 0.6472718715667725
+    },
+    {
+      "id": "https://openalex.org/C112930515",
+      "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+      "display_name": "Risk analysis (engineering)",
+      "level": 1,
+      "score": 0.5682644248008728
+    },
+    {
+      "id": "https://openalex.org/C2777615720",
+      "wikidata": "https://www.wikidata.org/wiki/Q11888847",
+      "display_name": "Prioritization",
+      "level": 2,
+      "score": 0.5548080205917358
+    },
+    {
+      "id": "https://openalex.org/C167063184",
+      "wikidata": "https://www.wikidata.org/wiki/Q1400839",
+      "display_name": "Vulnerability assessment",
+      "level": 3,
+      "score": 0.49301788210868835
+    },
+    {
+      "id": "https://openalex.org/C2777904410",
+      "wikidata": "https://www.wikidata.org/wiki/Q7397",
+      "display_name": "Software",
+      "level": 2,
+      "score": 0.4502420723438263
+    },
+    {
+      "id": "https://openalex.org/C38652104",
+      "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+      "display_name": "Computer security",
+      "level": 1,
+      "score": 0.4436938762664795
+    },
+    {
+      "id": "https://openalex.org/C2522767166",
+      "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+      "display_name": "Data science",
+      "level": 1,
+      "score": 0.40980586409568787
+    },
+    {
+      "id": "https://openalex.org/C144133560",
+      "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+      "display_name": "Business",
+      "level": 0,
+      "score": 0.1782279908657074
+    },
+    {
+      "id": "https://openalex.org/C195094911",
+      "wikidata": "https://www.wikidata.org/wiki/Q14167904",
+      "display_name": "Process management",
+      "level": 1,
+      "score": 0.14263832569122314
+    },
+    {
+      "id": "https://openalex.org/C199360897",
+      "wikidata": "https://www.wikidata.org/wiki/Q9143",
+      "display_name": "Programming language",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C542102704",
+      "wikidata": "https://www.wikidata.org/wiki/Q183257",
+      "display_name": "Psychotherapist",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C137176749",
+      "wikidata": "https://www.wikidata.org/wiki/Q4105337",
+      "display_name": "Psychological resilience",
+      "level": 2,
+      "score": 0.0
+    }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+    {
+      "id": "doi:10.1145/3436242",
+      "doi": "https://doi.org/10.1145/3436242",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3436242",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4210235901",
+        "display_name": "Digital Threats Research and Practice",
+        "issn_l": "2576-5337",
+        "issn": [
+          "2576-5337",
+          "2692-1626"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "cwts-core",
+          "dongbi-c",
+          "norway-1",
+          "poland-20",
+          "russia-white-list-2"
+        ],
+        "host_organization": "https://openalex.org/P4310319798",
+        "host_organization_name": "Association for Computing Machinery",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319798"
+        ],
+        "host_organization_lineage_names": [
+          "Association for Computing Machinery"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Digital Threats: Research and Practice",
+      "raw_type": "journal-article"
+    },
+    {
+      "id": "pmh:oai:arXiv.org:1908.04856",
+      "doi": "https://doi.org/10.48550/arxiv.1908.04856",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/1908.04856",
+      "pdf_url": "https://arxiv.org/pdf/1908.04856",
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "is_suspected_hijacked": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I4402554005",
+        "host_organization_name": "arXiv",
+        "host_organization_lineage": [
+          "https://openalex.org/I4402554005"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+    },
+    {
+      "id": "mag:3150345186",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://autopapers.ssrn.com/sol3/papers.cfm?abstract_id=3749558",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4210172589",
+        "display_name": "SSRN Electronic Journal",
+        "issn_l": "1556-5068",
+        "issn": [
+          "1556-5068"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "is_suspected_hijacked": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I1318003438",
+        "host_organization_name": "RELX Group (Netherlands)",
+        "host_organization_lineage": [
+          "https://openalex.org/I1318003438"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "SSRN Electronic Journal",
+      "raw_type": null
+    }
+  ],
+  "best_oa_location": {
+    "id": "doi:10.1145/3436242",
+    "doi": "https://doi.org/10.1145/3436242",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3436242",
+    "pdf_url": null,
+    "source": {
+      "id": "https://openalex.org/S4210235901",
+      "display_name": "Digital Threats Research and Practice",
+      "issn_l": "2576-5337",
+      "issn": [
+        "2576-5337",
+        "2692-1626"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+        "cwts-core",
+        "dongbi-c",
+        "norway-1",
+        "poland-20",
+        "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+        "Association for Computing Machinery"
+      ],
+      "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Digital Threats: Research and Practice",
+    "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2967263059.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2967263059.grobid-xml"
+  },
+  "referenced_works_count": 33,
+  "referenced_works": [
+    "https://openalex.org/W150078352",
+    "https://openalex.org/W814282759",
+    "https://openalex.org/W1707806712",
+    "https://openalex.org/W1961345416",
+    "https://openalex.org/W1971733255",
+    "https://openalex.org/W2015536388",
+    "https://openalex.org/W2047028564",
+    "https://openalex.org/W2051990174",
+    "https://openalex.org/W2075894130",
+    "https://openalex.org/W2109914336",
+    "https://openalex.org/W2117405938",
+    "https://openalex.org/W2120210991",
+    "https://openalex.org/W2122825543",
+    "https://openalex.org/W2133286915",
+    "https://openalex.org/W2146855196",
+    "https://openalex.org/W2162373348",
+    "https://openalex.org/W2165597437",
+    "https://openalex.org/W2166892042",
+    "https://openalex.org/W2177864412",
+    "https://openalex.org/W2177986285",
+    "https://openalex.org/W2241929320",
+    "https://openalex.org/W2402739313",
+    "https://openalex.org/W2594475271",
+    "https://openalex.org/W2727650337",
+    "https://openalex.org/W2738975713",
+    "https://openalex.org/W2774398706",
+    "https://openalex.org/W2889280832",
+    "https://openalex.org/W2964358525",
+    "https://openalex.org/W3121705224",
+    "https://openalex.org/W3123365097",
+    "https://openalex.org/W3125633690",
+    "https://openalex.org/W4234698323",
+    "https://openalex.org/W4302784197"
+  ],
+  "related_works": [
+    "https://openalex.org/W4385412300",
+    "https://openalex.org/W2965876165",
+    "https://openalex.org/W7222848768",
+    "https://openalex.org/W7128294756",
+    "https://openalex.org/W7132982899",
+    "https://openalex.org/W7166810938",
+    "https://openalex.org/W4407841450",
+    "https://openalex.org/W7161486896",
+    "https://openalex.org/W4396944851"
+  ],
+  "abstract_inverted_index": {
+    "Despite": [
+      0
+    ],
+    "the": [
+      1,
+      11,
+      14,
+      29,
+      51,
+      56,
+      59,
+      63,
+      72,
+      83,
+      92,
+      95,
+      133,
+      154
+    ],
+    "large": [
+      2
+    ],
+    "investments": [
+      3
+    ],
+    "in": [
+      4,
+      58,
+      91
+    ],
+    "information": [
+      5,
+      15
+    ],
+    "security": [
+      6,
+      16
+    ],
+    "technologies": [
+      7
+    ],
+    "and": [
+      8,
+      47,
+      145
+    ],
+    "research": [
+      9
+    ],
+    "over": [
+      10
+    ],
+    "past": [
+      12
+    ],
+    "decades,": [
+      13
+    ],
+    "industry": [
+      17
+    ],
+    "is": [
+      18,
+      55,
+      135
+    ],
+    "still": [
+      19
+    ],
+    "immature": [
+      20
+    ],
+    "when": [
+      21
+    ],
+    "it": [
+      22,
+      139
+    ],
+    "comes": [
+      23
+    ],
+    "to": [
+      24,
+      67,
+      108,
+      112
+    ],
+    "vulnerability": [
+      25,
+      35,
+      79,
+      87
+    ],
+    "management.": [
+      26
+    ],
+    "In": [
+      27
+    ],
+    "particular,": [
+      28
+    ],
+    "prioritization": [
+      30,
+      54
+    ],
+    "of": [
+      31,
+      43,
+      61,
+      130
+    ],
+    "remediation": [
+      32
+    ],
+    "efforts": [
+      33
+    ],
+    "within": [
+      34,
+      94
+    ],
+    "management": [
+      36
+    ],
+    "programs": [
+      37
+    ],
+    "predominantly": [
+      38
+    ],
+    "relies": [
+      39
+    ],
+    "on": [
+      40
+    ],
+    "a": [
+      41,
+      86
+    ],
+    "mixture": [
+      42
+    ],
+    "subjective": [
+      44
+    ],
+    "expert": [
+      45
+    ],
+    "opinion": [
+      46
+    ],
+    "severity": [
+      48
+    ],
+    "scores.": [
+      49
+    ],
+    "Compounding": [
+      50
+    ],
+    "need": [
+      52
+    ],
+    "for": [
+      53,
+      77
+    ],
+    "increase": [
+      57
+    ],
+    "number": [
+      60
+    ],
+    "vulnerabilities": [
+      62
+    ],
+    "average": [
+      64
+    ],
+    "enterprise": [
+      65
+    ],
+    "has": [
+      66,
+      105
+    ],
+    "remediate.": [
+      68
+    ],
+    "This": [
+      69,
+      102
+    ],
+    "article": [
+      70
+    ],
+    "describes": [
+      71
+    ],
+    "first": [
+      73,
+      96
+    ],
+    "open,": [
+      74
+    ],
+    "data-driven": [
+      75
+    ],
+    "framework": [
+      76
+    ],
+    "assessing": [
+      78
+    ],
+    "threat,": [
+      80
+    ],
+    "that": [
+      81,
+      85,
+      138
+    ],
+    "is,": [
+      82
+    ],
+    "probability": [
+      84
+    ],
+    "will": [
+      88
+    ],
+    "be": [
+      89,
+      109,
+      113,
+      141
+    ],
+    "exploited": [
+      90
+    ],
+    "wild": [
+      93
+    ],
+    "12": [
+      97
+    ],
+    "months": [
+      98
+    ],
+    "after": [
+      99
+    ],
+    "public": [
+      100
+    ],
+    "disclosure.": [
+      101
+    ],
+    "scoring": [
+      103
+    ],
+    "system": [
+      104,
+      153
+    ],
+    "been": [
+      106
+    ],
+    "designed": [
+      107
+    ],
+    "simple": [
+      110
+    ],
+    "enough": [
+      111,
+      137
+    ],
+    "implemented": [
+      114
+    ],
+    "by": [
+      115
+    ],
+    "practitioners": [
+      116
+    ],
+    "without": [
+      117
+    ],
+    "specialized": [
+      118
+    ],
+    "tools": [
+      119
+    ],
+    "or": [
+      120
+    ],
+    "software": [
+      121
+    ],
+    "yet": [
+      122
+    ],
+    "provides": [
+      123
+    ],
+    "accurate": [
+      124
+    ],
+    "estimates": [
+      125
+    ],
+    "(ROC": [
+      126
+    ],
+    "AUC": [
+      127
+    ],
+    "=": [
+      128
+    ],
+    "0.838)": [
+      129
+    ],
+    "exploitation.": [
+      131
+    ],
+    "Moreover,": [
+      132
+    ],
+    "implementation": [
+      134
+    ],
+    "flexible": [
+      136
+    ],
+    "can": [
+      140
+    ],
+    "updated": [
+      142
+    ],
+    "as": [
+      143
+    ],
+    "more,": [
+      144
+    ],
+    "better,": [
+      146
+    ],
+    "data": [
+      147
+    ],
+    "becomes": [
+      148
+    ],
+    "available.": [
+      149
+    ],
+    "We": [
+      150
+    ],
+    "call": [
+      151
+    ],
+    "this": [
+      152
+    ],
+    "Exploit": [
+      155
+    ],
+    "Prediction": [
+      156
+    ],
+    "Scoring": [
+      157
+    ],
+    "System": [
+      158
+    ],
+    "(EPSS).": [
+      159
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2967263059",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 202
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 54
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 35
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 22
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 18
+    },
+    {
+      "year": 2021,
+      "cited_by_count": 7
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 2
+    }
+  ],
+  "updated_date": "2026-12-07T08:38:52.554165",
+  "created_date": "2019-08-22T00:00:00"
+}

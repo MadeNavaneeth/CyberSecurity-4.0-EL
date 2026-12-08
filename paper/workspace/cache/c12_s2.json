@@ -1,0 +1,51 @@
+{
+  "paperId": "f2e5702330e52b730378ca1e7f1a041fc4f81c07",
+  "externalIds": {
+    "MAG": "3049398420",
+    "DBLP": "journals/access/BilginESTCK20",
+    "DOI": "10.1109/ACCESS.2020.3016774",
+    "CorpusId": 221279939
+  },
+  "title": "Vulnerability Prediction From Source Code Using Machine Learning",
+  "venue": "IEEE Access",
+  "year": 2020,
+  "openAccessPdf": {
+    "url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09167194.pdf",
+    "status": "GOLD",
+    "license": "CCBY",
+    "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACCESS.2020.3016774?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACCESS.2020.3016774, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": null,
+  "journal": {
+    "name": "IEEE Access",
+    "pages": "150672-150684",
+    "volume": "8"
+  },
+  "authors": [
+    {
+      "authorId": "2984475",
+      "name": "Zeki Bilgin"
+    },
+    {
+      "authorId": "2554504632",
+      "name": "Mehmet Akif Ersoy"
+    },
+    {
+      "authorId": "37273378",
+      "name": "Elif Ustundag Soykan"
+    },
+    {
+      "authorId": "31767353",
+      "name": "E. Tomur"
+    },
+    {
+      "authorId": "2103981403",
+      "name": "Pinar Çomak"
+    },
+    {
+      "authorId": "1904044692",
+      "name": "Leyli Karaçay"
+    }
+  ],
+  "abstract": "As the role of information and communication technologies gradually increases in our lives, software security becomes a major issue to provide protection against malicious attempts and to avoid ending up with noncompensable damages to the system. With the advent of data-driven techniques, there is now a growing interest in how to leverage machine learning (ML) as a software assurance method to build trustworthy software systems. In this study, we examine how to predict software vulnerabilities from source code by employing ML prior to their release. To this end, we develop a source code representation method that enables us to perform intelligent analysis on the Abstract Syntax Tree (AST) form of source code and then investigate whether ML can distinguish vulnerable and nonvulnerable code fragments. To make a comprehensive performance evaluation, we use a public dataset that contains a large amount of function-level real source code parts mined from open-source projects and carefully labeled according to the type of vulnerability if they have any.We show the effectiveness of our proposed method for vulnerability prediction from source code by carrying out exhaustive and realistic experiments under different regimes in comparison with state-of-art methods."
+}

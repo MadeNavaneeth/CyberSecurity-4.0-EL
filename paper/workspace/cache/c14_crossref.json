@@ -1,0 +1,172 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "institution": [
+      {
+        "id": [
+          {
+            "id": "https://ror.org/0440c3437",
+            "id-type": "ROR",
+            "asserted-by": "publisher"
+          },
+          {
+            "id": "https://www.isni.org/0000000406479411",
+            "id-type": "ISNI",
+            "asserted-by": "publisher"
+          }
+        ],
+        "name": "National Institute of Standards and Technology",
+        "department": [
+          "Information Technology Laboratory"
+        ]
+      }
+    ],
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T12:49:58Z",
+      "timestamp": 1796734198797,
+      "version": "4.11.3"
+    },
+    "publisher-location": "Gaithersburg, MD",
+    "reference-count": 0,
+    "publisher": "National Institute of Standards and Technology",
+    "funder": [
+      {
+        "DOI": "10.13039/100007764",
+        "name": "Information Technology Laboratory",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100007764",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "nvlpubs.nist.gov"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "abstract": "<jats:p>The NIST Cybersecurity Framework (CSF) 2.0 provides guidance to industry, government agencies, and other organizations to manage cybersecurity risks. It offers a taxonomy of high-level cybersecurity outcomes that can be used by any organization — regardless of its size, sector, or maturity — to better understand, assess, prioritize, and communicate its cybersecurity efforts. The CSF does not prescribe how outcomes should be achieved. Rather, it links to resources that provide additional guidance on practices and controls that could be used to achieve those outcomes. This document explains CSF 2.0 and its components and describes some of the many ways that it can be used.</jats:p>",
+    "DOI": "10.6028/nist.cswp.29",
+    "type": "report",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          4
+        ]
+      ],
+      "date-time": "2023-08-04T17:47:51Z",
+      "timestamp": 1691171271000
+    },
+    "update-policy": "https://doi.org/10.6028/nist-techpubs.crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 338,
+    "title": [
+      "The NIST Cybersecurity Framework (CSF) 2.0"
+    ],
+    "prefix": "10.6028",
+    "author": [
+      {
+        "name": "National Institute of Standards and Technology",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "4068",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          26
+        ]
+      ]
+    },
+    "container-title": [],
+    "original-title": [],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2024-10-11T14:53:29Z",
+      "timestamp": 1728658409000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          26
+        ]
+      ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.6028/nist.cswp.29",
+    "relation": {},
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          26
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+        "URL": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+        "order": 0,
+        "name": "licensing",
+        "label": "Licensing Information",
+        "group": {
+          "name": "copyright_licensing",
+          "label": "Copyright, Fair Use, and Licensing"
+        }
+      },
+      {
+        "order": 0,
+        "name": "publication_history",
+        "label": "Approved by NIST Editorial Review Board on 2024-01-30",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  }
+}

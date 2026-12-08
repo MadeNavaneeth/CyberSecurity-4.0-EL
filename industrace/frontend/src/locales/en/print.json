@@ -1,0 +1,17 @@
+{
+    "title": "Print",
+    "dialogTitle": "Print Options",
+    "confirmPrint": "Confirm device print",
+    "print": "Print",
+    "templates": {
+        "loadError": "Error loading templates",
+        "notFound": "Print template not found",
+        "tenantSpecific": "Tenant Specific",
+        "global": "Global"
+    },
+    "generation": {
+        "success": "Print generated successfully",
+        "error": "Error generating print"
+    }
+}
+

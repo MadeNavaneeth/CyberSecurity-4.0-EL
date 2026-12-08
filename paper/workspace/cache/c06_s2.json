@@ -1,0 +1,38 @@
+{
+  "paperId": "d516c7c49aa11e1d67bff413299561e2f06fc451",
+  "externalIds": {
+    "PubMedCentral": "11820253",
+    "DOI": "10.3390/s25030728",
+    "CorpusId": 275970681,
+    "PubMed": "39943366"
+  },
+  "title": "Mapping of Industrial IoT to IEC 62443 Standards",
+  "venue": "Italian National Conference on Sensors",
+  "year": 2025,
+  "openAccessPdf": {
+    "url": "https://www.mdpi.com/1424-8220/25/3/728/pdf?version=1737794290",
+    "status": "GOLD",
+    "license": "CCBY",
+    "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11820253, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2025-01-25",
+  "journal": {
+    "name": "Sensors (Basel, Switzerland)",
+    "volume": "25"
+  },
+  "authors": [
+    {
+      "authorId": "83511267",
+      "name": "I. Cindrić"
+    },
+    {
+      "authorId": "2193879",
+      "name": "M. Jurčević"
+    },
+    {
+      "authorId": "2230645225",
+      "name": "T. Hadjina"
+    }
+  ],
+  "abstract": "The increasing adoption of the Industrial Internet of Things (IIoT) has led to significant improvements in operational efficiency but has also brought new challenges for cybersecurity. To address these challenges, a number of standards have been introduced over the years. One of the best-known series of standards for this purpose is ISA/IEC 62443. This paper examines the applicability of the ISA/IEC 62443 series of standards, traditionally used for securing industrial automation and control systems, to the IIoT environment. For each requirement described in the ISA/IEC 62443 standards, relevant research on that subject is reviewed and presented in a table-like manner. Based on this table, areas for future research are identified, including system hardening, asset inventory, safety instrumented system isolation, risk assessment methodologies, change management systems, data storage security, and incident response procedures. The focus on future improvement is performed for the area of system hardening, for which research and guidelines already exist but not for the specific area of IIoT environments."
+}

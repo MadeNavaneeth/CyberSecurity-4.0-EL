@@ -1,0 +1,24 @@
+{
+  "supported": [
+    {
+      "claim": "Latency}    Fig.~  reports the read path: summary 16.1~ms at the median and 19.5~ms at the 95th percentile (min 13.9, max 20.0); matrix fastest at 8.5 and 10.7~ms; list slowest at 30.8 and 42.6~ms. Th",
+      "value": "20.0",
+      "context": "Latency}    Fig.~  reports the read path: summary 16.1~ms at the median and 19.5~ms at the 95th percentile (min 13.9, max 20.0); matrix fastest at 8.5 and 10.7~ms; list slowest at 30.8 and 42.6~ms. The ordering follows the work each endpoint does",
+      "evidence_snippet": "ndpoint minimum latency (ms) | 13.9 | | Summary endpoint maximum latency (ms) | 20.0 | | Matrix endpoint median latency (ms) | 8.5 | | Matrix endpoint p95 latency ("
+    },
+    {
+      "claim": "the three read endpoints over 30 sequential loopback requests each: summary 16.1 and 19.5~ms (min 13.9, max 20.0), matrix 8.5 and 10.7~ms, list 30.8 and 42.6~ms. Measured on one Windows~11 host with 9",
+      "value": "8.5",
+      "context": "the three read endpoints over 30 sequential loopback requests each: summary 16.1 and 19.5~ms (min 13.9, max 20.0), matrix 8.5 and 10.7~ms, list 30.8 and 42.6~ms. Measured on one Windows~11 host with 90 entries and no concurrent load, so they cha",
+      "evidence_snippet": "endpoint maximum latency (ms) | 20.0 | | Matrix endpoint median latency (ms) | 8.5 | | Matrix endpoint p95 latency (ms) | 10.7 | | List endpoint median latency (m"
+    }
+  ],
+  "unsupported": [],
+  "uncertain": [],
+  "summary": {
+    "total": 2,
+    "supported": 2,
+    "unsupported": 0,
+    "uncertain": 0
+  }
+}

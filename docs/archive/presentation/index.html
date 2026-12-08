@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industrial Asset Risk Register — CyberSecurity 4.0 EL</title>
+<style>
+:root {
+  --navy: #0f2c4c; --steel: #3d5a80; --ink: #1a1a1a; --paper: #fbfaf7;
+  --red: #c0392b; --orange: #d35400; --amber: #b7950b; --green: #1e8449; --grey: #6b7280;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: #eceae4; color: var(--ink); font-family: Georgia, serif; overflow: hidden; }
+.deck { position: relative; height: 100vh; }
+.slide { position: absolute; inset: 0; display: none; padding: 4.5vh 7vw 6vh; background: var(--paper);
+  flex-direction: column; justify-content: center; border: none; }
+.slide.active { display: flex; }
+.kicker { font-family: Helvetica, Arial, sans-serif; font-size: 0.72rem; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--steel); margin-bottom: 1.2rem; }
+h1, h2, h3 { font-family: Helvetica, Arial, sans-serif; color: var(--navy); line-height: 1.15; }
+h1 { font-size: 2.6rem; max-width: 24ch; }
+h2 { font-size: 1.75rem; margin-bottom: 1.1rem; }
+h3 { font-size: 1.05rem; color: var(--steel); }
+p, li { font-size: 1.02rem; line-height: 1.45; }
+ul { margin-left: 1.4rem; } li { margin: 0.35rem 0; }
+small { color: var(--grey); font-size: 0.78rem; font-family: Helvetica, sans-serif; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; align-items: center; }
+.card { background: #fff; border: 1px solid #d8d4c8; border-left: 4px solid var(--steel); padding: 1rem 1.2rem; border-radius: 6px; }
+.card.red { border-left-color: var(--red); } .card.green { border-left-color: var(--green); } .card.amber { border-left-color: var(--amber); }
+.big { font-family: Helvetica, sans-serif; font-size: 3.1rem; color: var(--navy); line-height: 1; }
+.statrow { display: flex; gap: 1rem; } .stat { flex: 1; text-align: center; background:#fff; border:1px solid #d8d4c8; border-radius:6px; padding: 0.8rem 0.4rem; }
+.stat .n { font-family: Helvetica, sans-serif; font-size: 2rem; font-weight: 700; color: var(--navy); }
+.stat .l { font-size: 0.68rem; font-family: Helvetica, sans-serif; color: var(--grey); text-transform: uppercase; letter-spacing: 0.08em; }
+table.matrix { border-collapse: collapse; margin: 0.5rem auto; font-family: Helvetica, sans-serif; font-size: 0.75rem; }
+table.matrix th, table.matrix td { width: 3.4rem; height: 2.6rem; text-align: center; border: 2px solid var(--paper); color: #fff; font-weight: 700; }
+table.matrix thead th, table.matrix .y { background: var(--navy); color: #fff; border-color: var(--navy); }
+.m1 { background: #1e8449; } .m2 { background: #27ae60; } .m3 { background: #b7950b; } .m4 { background: #d35400; } .m5 { background: #c0392b; }
+.caption { font-size: 0.75rem; color: var(--grey); margin-top: 0.5rem; text-align: center; }
+.mono { font-family: Consolas, monospace; font-size: 0.78rem; background: #f0efe9; padding: 0.6rem 0.8rem; border-radius: 4px; white-space: pre-wrap; }
+.quote { font-style: italic; font-size: 1.15rem; color: var(--steel); border-left: 4px solid var(--navy); padding-left: 1rem; }
+.footer { position: absolute; bottom: 1.4rem; left: 7vw; right: 7vw; display: flex; justify-content: space-between;
+  font-family: Helvetica, sans-serif; font-size: 0.68rem; color: var(--grey); border-top: 1px solid #ddd; padding-top: 0.5rem; }
+.notes { display: none; }
+.nav { position: fixed; bottom: 0.5rem; right: 0.8rem; font-family: Helvetica, sans-serif; font-size: 0.7rem; color: #999; z-index: 10; }
+@media print { @page { size: A4 landscape; margin: 0; }
+  body { overflow: visible; background: none; }
+  .slide { display: flex !important; position: static; width: 100vw; height: 100vh; page-break-after: always; }
+  .nav { display: none; } }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+<section class="slide active">
+  <div class="kicker">CyberSecurity 4.0 EL · Topic 4 · Difficulty I</div>
+  <h1>Industrial Asset Risk Register</h1>
+  <p class="quote" style="margin-top:1.5rem">An explainable likelihood × impact risk-assessment system and register dashboard for PLCs, RTUs, HMIs, IEDs, servers, sensors and network devices — built as an additive module on open-source OT asset management.</p>
+  <div class="footer"><span>EL Team</span><span>November 2026</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">The assignment</div>
+  <div class="quote">“Create an automated risk-assessment system for PLCs, RTUs, HMIs, IEDs, servers, sensors, and network devices in an industrial environment. Prioritize risks based on likelihood and impact.”</div>
+  <p style="margin-top:1.5rem">Deliverable: <strong>Risk-register application / dashboard</strong></p>
+  <ul style="margin-top:1rem">
+    <li>R1 — all seven named asset classes</li>
+    <li>R2 — automated (not manual) assessment</li>
+    <li>R3 — prioritization by likelihood × impact</li>
+    <li>R4 — a persistent register + dashboard</li>
+    <li>R5 — real OT context (Purdue levels, IEC 62443)</li>
+  </ul>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>2 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Why industrial is different</div>
+  <div class="grid">
+    <div>
+      <h2>IT thinking fails OT</h2>
+      <ul>
+        <li>Safety-relevant processes — an error can stop a plant, not just a service</li>
+        <li>Purdue levels 0–4, zones &amp; conduits, SL-T / SL-A gaps</li>
+        <li>Decade-old equipment, long patch cycles, uptime over confidentiality</li>
+      </ul>
+    </div>
+    <div class="card green">
+      <h3>What the field standard says</h3>
+      <p><strong>IEC 62443-3-2</strong>: risk is a <strong>likelihood × impact</strong> assessment compared against a <em>tolerable/target</em> risk. <strong>NIST SP 800-30</strong>: same shape — magnitude × likelihood → treatment: mitigate / accept / transfer / avoid.</p>
+    </div>
+  </div>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>3 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">What 2024–2026 research says</div>
+  <h2>Methodology is settled. Tooling isn’t.</h2>
+  <div class="grid">
+    <div class="card"><h3>Quantification is research-grade</h3><p>Fuzzy-TOPSIS + SEIR risk propagation validated on the SWaT testbed (IEEE TII 2025); attack graphs (IEEE TIFS 2026); GNN + Bayesian attack graphs (Computer Networks 2025). Rigorous, expensive, unauditable in a change board.</p></div>
+    <div class="card"><h3>Tooling is fragmented</h3><p>A 2024 review of ICS cyber-risk identification tools finds fragmentation; system-level vs component-level identification (2024); asset identification remains the hard substrate (2024).</p></div>
+  </div>
+  <div class="card" style="margin-top:1rem;border-left-color:var(--amber)"><strong>The gap:</strong> no open-source, deployable, IEC 62443-aligned <em>likelihood × impact</em> register exists on top of a real OT asset platform.</div>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>4 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">The gap</div>
+  <div class="quote">“Industrial CMDBs give you an automatic composite 0–10 score — good for a sorting badge, bad for a register. Academic models give you L×I rigor — validated on testbeds — but no deployable application. The empty middle is an explainable, auditable likelihood × impact register.”</div>
+  <div class="statrow" style="margin-top:1.6rem">
+    <div class="stat"><div class="n">0</div><div class="l">open &amp; deployable OT L×I registers found</div></div>
+    <div class="stat"><div class="n">37</div><div class="l">references reviewed (2024–2026)</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">candidate repos evaluated, 1 adopted (AGPL)</div></div>
+  </div>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>5 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">What we built</div>
+  <h2>Industrace (open-source OT CMDB) + our Risk Register module</h2>
+  <ul>
+    <li><strong>Pinned:</strong> Industrace v2.3.3 — sites/areas/locations, assets, Purdue levels, CVEs, IEC 62443 zones, automatic composite risk scoring, audit trail, Docker deploy — <em>never modified core</em> (verified: tech stack reproducible via --no-cache rebuild)</li>
+    <li><strong>Ours (additive):</strong> likelihood × impact model, register tables, rule engine, REST API, Vue views, 5×5 heatmap, CSV export, <strong>bulk governance</strong>, <strong>print-ready audit view</strong></li>
+    <li><strong>Research-grounded extras:</strong> OT dependency <strong>blast radius</strong> · <strong>continuous reassessment</strong> (current vs suggested with factor deltas)</li>
+    <li><strong>Cohere-designed masthead</strong> — the module looks like an editorial product, not an internal IT tool (docs/design/design-system.md)</li>
+    <li><strong>Both models, side by side:</strong> their 0–10 composite for sorting; our L×I register for decisions</li>
+    <li>License hygiene: AGPL-3.0 attribution retained; <code>NOTICE</code>; demo-use only</li>
+  </ul>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>6 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Architecture</div>
+  <div class="mono">┌─ OUR LAYER (additive) ────────────────────────────────┐
+│ risk_entries · threat_library · risk_history           │
+│ /api/risk-register  (CRUD · suggest · summary · matrix)│
+│ Vue3: Register table · 5×5 heatmap · detail drawer     │
+├─ BASE: Industrace v2.3.3 (pinned, untouched core) ─────┤
+│ FastAPI · SQLAlchemy · PostgreSQL · Vue 3 · Docker     │
+│ assets · interfaces · CVEs · zones · d. business rolls │
+└─────────────────────────────────────────────────────────┘</div>
+  <p class="caption">Everything additive; diff vs upstream = 3 new tables, new routes, new page.</p>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>7 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Data model</div>
+  <h2>Three tables</h2>
+  <div class="grid">
+    <div class="card"><h3>threat_library</h3><p>22 ATT&amp;CK-for-ICS techniques (T0831 Modbus write, T0855 rogue command, T0862 supply chain, T0816 DoS…)</p></div>
+    <div class="card"><h3>risk_entries</h3><p>asset_id · threat_id · <strong>likelihood 1–5</strong> · <strong>impact 1–5</strong> · inherent = L×I · controls · residual L/I · treatment · owner · status · due_date · <code>l_inputs</code>/<code>i_inputs</code></p></div>
+  </div>
+  <div class="card amber" style="margin-top:1rem"><h3>risk_history</h3><p>Immutable before/after snapshot on every write — who, what, when. Override wins; override is logged.</p></div>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>8 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Likelihood — explainable by construction</div>
+  <div class="mono">base 1
++2  KEV-active critical/high CVE on the asset
++1  max CVSS v4 ≥ 8.0   (+1 more if ≥ 9.0)
++1  remote access enabled
++1  remote_access_type == unattended
++1  exposed (DMZ / ≥5 external connections)
++1  IEC 62443 SL-A below SL-T (gap ≥ 1 level)
+──────────────────────────
+clamp 1..5, every factor stored in l_inputs</div>
+  <p class="caption">Deterministic, documented, reviewable. No ML at the core.</p>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>9 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Impact — class-aware</div>
+  <div class="mono">asset class base:
+  SIS / safety PLC 5 · PLC / RTU / IED 4
+  HMI / engineering / SCADA / historian / EWS 4
+  switch / router / firewall / OT-DMZ 3
+  sensor / indicator 2
++1  business_criticality high|critical
++1  Purdue level 0 / 1 / 2 (process-adjacent)
+──────────────────────────
+clamp 1..5, every factor stored in i_inputs</div>
+  <p class="caption">A safety-instrumented PLC and a temperature sensor are not the same animal — the rules say so.</p>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>10 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Human in the loop, not decorative</div>
+  <h2>Rules propose · humans dispose · the machine remembers</h2>
+  <ul>
+    <li>Suggest button fills L/I with the factor breakdown rendered as “Why this suggestion”</li>
+    <li>One click to accept; any value can be overridden — <code>overridden_by</code> is stored and auditable</li>
+    <li>Residual risk tracked after controls (segmentation −1 L, read-only mode −1 L, MFA −1 L)</li>
+    <li>Precedent: FRAPE (JISA 2025) — explainable prioritization accepted in the profession; change boards don’t vote on black boxes</li>
+  </ul>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>11 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Live demo — Main Production Plant</div>
+  <div class="grid">
+    <div>
+      <h2>Six minutes, one story</h2>
+      <ol>
+        <li>Header: <strong>38 open · 24 critical · mean 9.9 → 4.9</strong></li>
+        <li>Heatmap → toggle Inherent/Residual → <strong>click 5×5 cell → table narrows</strong></li>
+        <li>Sort by score → Critical band → “Modify Parameter — SCADA Server”</li>
+        <li>Drawer → “Why” factors → History → edit → re-appears</li>
+        <li>New entry → S7-1500 → <strong>Suggest</strong> → override impact → save</li>
+        <li>Export CSV in Excel — auditors read it today</li>
+      </ol>
+    </div>
+    <div>
+      <table class="matrix" aria-label="Inherent risk matrix">
+        <thead><tr><th class="y">L \ I</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead>
+        <tbody>
+          <tr><th class="y">1</th><td class="m1">1</td><td class="m1">1</td><td class="m1">0</td><td class="m1">1</td><td class="m3">8</td></tr>
+          <tr><th class="y">2</th><td class="m1">0</td><td class="m1">4</td><td class="m3">2</td><td class="m3">2</td><td class="m4">11</td></tr>
+          <tr><th class="y">3</th><td class="m1">1</td><td class="m3">2</td><td class="m3">4</td><td class="m4">7</td><td class="m5">4</td></tr>
+          <tr><th class="y">4</th><td class="m1">0</td><td class="m3">2</td><td class="m4">6</td><td class="m5">8</td><td class="m5">5</td></tr>
+          <tr><th class="y">5</th><td class="m1">3</td><td class="m1">0</td><td class="m5">1</td><td class="m5">1</td><td class="m5">2</td></tr>
+        </tbody>
+      </table>
+      <p class="caption">Inherent matrix as returned by the live API (re-captured 2026-11-12; counts non-closed entries: 76 = 90 − 14)</p>
+    </div>
+  </div>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>12 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Results — honest numbers</div>
+  <div class="statrow">
+    <div class="stat"><div class="n">41</div><div class="l">seeded assets, all 7 classes</div></div>
+    <div class="stat"><div class="n">90</div><div class="l">risk entries</div></div>
+    <div class="stat"><div class="n">12/12</div><div class="l">backend rule tests</div></div>
+    <div class="stat"><div class="n">46/46</div><div class="l">frontend tests</div></div>
+    <div class="stat"><div class="n">26</div><div class="l">OT dependency edges seeded</div></div>
+    </div>
+  <div class="grid" style="margin-top:1.2rem">
+    <div class="card"><h3>API smoke</h3><p>list 200 · create 201 · patch 200 · delete 204 · post-delete 404 · matrix 200 · summary 200 · suggest 200 · CSV 200 (91 lines)</p></div>
+    <div class="card"><h3>Before → After</h3><p>Industrace alone: 0–10 composite, no register semantics. With module: L×I register; mean inherent <strong>9.91</strong> → residual <strong>4.90</strong> (derived ≈51% drop after controls)</p></div>
+  </div>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>13 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Limitations — stated, not glossed</div>
+  <ul>
+    <li>Synthetic, hand-authored seed — compelling demo ≠ operational fit; no field trial</li>
+    <li>KEV signal is seed-derived (no live feed in-build); advisory staleness is documented</li>
+    <li>No inter-rater agreement study; treatment-effectiveness not measured</li>
+    <li>Matrix shows non-closed entries only; cell-click now matches exactly (`status=non_closed` fix, 8=8)</li>
+    <li>Print output verified mechanically, not visually (one Ctrl+P pass pending)</li>
+    <li>Cohere fonts fall back to Inter/Space Grotesk (proprietary typefaces not bundled)</li>
+    <li>Citation book: all 37 DOIs resolve; venue/peer-review read-through is the pre-submission task</li>
+    <li>Single-tenant lab; not production-certified; screenshots pending local capture</li>
+  </ul>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>14 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Future work</div>
+  <ul>
+    <li>Live KEV / NVD / vendor advisory refresh; STIX/TAXII ingestion</li>
+    <li>Treatment-effectiveness tracking: does residual actually fall where we treat?</li>
+    <li>Quantification tier: fuzzy-TOPSIS / SEIR on a real testbed (SWaT) — methodology upgrade path, behind the same register UI</li>
+    <li>IEC 62443 SL ↔ CVSS harmonisation (v3 vs v4); zone-level rollups</li>
+    <li>Inter-rater reliability study of the rule engine vs human assessors</li>
+    <li>PDF register export via the print kit; scheduled review reminders (Industrace has the plumbing)</li>
+  </ul>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>15 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Closing</div>
+  <h2>The empty middle, occupied</h2>
+  <div class="quote">An open-source, deployable, IEC 62443-aligned likelihood × impact register for industrial assets — explainable by construction, auditable by log, honest about its limits.</div>
+  <p style="margin-top:2rem"><strong>Questions?</strong></p>
+  <small style="margin-top:1rem">github.com/industrace/industrace (upstream) · branch <code>risk-register</code> · NOTICE shipped · REPORT.md / .docx / .pdf in docs/archive/report/ · Backup: matrix &amp; summary JSON verbatim in docs/verification.md</small>
+  <div class="footer"><span>Industrial Asset Risk Register</span><span>16 / 16</span></div>
+</section>
+
+</div>
+<div class="nav">← → navigate · P print</div>
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+let i = slides.findIndex(s => s.classList.contains('active'));
+function show(n) { i = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach((s, j) => s.classList.toggle('active', j === i)); }
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') show(i + 1);
+  else if (e.key === 'ArrowLeft' || e.key === 'PageUp') show(i - 1);
+  else if (e.key === 'Home') show(0);
+  else if (e.key === 'End') show(slides.length - 1);
+  else if (e.key.toLowerCase() === 'p') window.print();
+});
+document.addEventListener('click', e => { if (e.target.closest('.nav')) return;
+  show(i + 1); });
+</script>
+</body>
+</html>

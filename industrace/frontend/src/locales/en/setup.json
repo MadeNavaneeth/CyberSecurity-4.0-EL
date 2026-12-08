@@ -1,0 +1,188 @@
+{
+  "title": "Setup",
+  "checking": "Checking...",
+  "fields": {
+    "smtp": {
+      "host": "Host SMTP",
+      "port": "Porta",
+      "username": "Username",
+      "password": "Password",
+      "fromEmail": "From Email",
+      "useTls": "Use TLS"
+    },
+    "syslog": {
+      "host": "Syslog server",
+      "port": "Port",
+      "protocol": "Protocol",
+      "facility": "Facility (0-23)",
+      "enabled": "Enable forwarding"
+    }
+  },
+  "strings": {
+    "description": "Configure the system settings for your tenant",
+    "sso": {
+      "title": "SSO Configuration",
+      "description": "Configure Single Sign-On authentication for the tenant"
+    },
+    "users": {
+      "title": "User Management",
+      "description": "Manage system users and their permissions"
+    },
+    "roles": {
+      "title": "Role Management",
+      "description": "Configure user roles and permissions"
+    },
+    "notifications": {
+      "title": "Notification Management",
+      "description": "Configure system notifications and sending queue"
+    },
+    "smtp": {
+      "title": "SMTP Configuration",
+      "description": "Configure the email server settings",
+      "testConnection": "Test Connection",
+      "saveSettings": "Save Settings"
+    },
+    "printTemplates": {
+      "title": "Print Templates",
+      "description": "Manage print templates for devices",
+      "initDescription": "Initialize default templates",
+      "initDefaults": "Initialize Default",
+      "defaultTemplatesInfo": "Default print templates include:",
+      "defaultTemplatesList": [
+        "Complete Asset Sheet",
+        "Compact Asset Summary"
+      ],
+      "defaultTemplate1": "Complete Asset Sheet",
+      "defaultTemplate2": "Compact Asset Summary",
+      "templatesInitialized": "Default templates initialized successfully",
+      "templatesAlreadyExist": "Templates already exist for this tenant",
+      "templatesInitError": "Error initializing templates"
+    },
+    "printedKit": {
+      "title": "Printed Kit",
+      "description": "Manage the printed kit for devices",
+      "generate": "Generate Printed Kit",
+      "generating": "Generating...",
+      "success": "Printed Kit generated successfully",
+      "error": "Error generating Printed Kit",
+      "options": {
+        "includeAssets": "Include asset sheets",
+        "includeSites": "Include site information",
+        "includeContacts": "Include contacts",
+        "includeSuppliers": "Include suppliers"
+      },
+      "info": {
+        "title": "Printed Kit - Complete Documentation",
+        "description": "Generate a complete printable documentation that includes:",
+        "items": [
+          "General tenant information",
+          "List of sites and areas",
+          "Complete asset sheets",
+          "Contacts and suppliers"
+        ],
+        "item1": "General tenant information",
+        "item2": "List of sites and areas",
+        "item3": "Complete asset sheets",
+        "item4": "Contacts and suppliers",
+        "item5": "Critical assets overview"
+      },
+      "generationOptions": "Generation options:"
+    },
+    "vulnerabilityFeeds": {
+      "title": "Vulnerability Feeds",
+      "description": "Configure vulnerability feeds (remote and local) for automatic matching"
+    },
+    "externalLog": {
+      "title": "External Log (Syslog)",
+      "description": "Forward audit log events to an external syslog server",
+      "testConnection": "Test connection",
+      "saveSettings": "Save settings",
+      "info": "All activity recorded in the audit log is also sent to the configured syslog server."
+    },
+    "features": {
+      "title": "Optional modules",
+      "description": "Enable or disable product modules for this tenant",
+      "help": "Disabled modules are hidden from the menu and simplified in the UI. Data is kept in the database.",
+      "iec62443": "ISA/IEC 62443 compliance",
+      "iec62443Hint": "Security zones, conduits, SR assessments, evidence and related dashboard widgets.",
+      "save": "Save modules",
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    }
+  },
+  "messages": {
+    "smtpSaved": "SMTP configuration saved successfully",
+    "smtpTestSuccess": "SMTP connection tested successfully",
+    "templatesInitialized": "Default templates initialized successfully",
+    "templatesAlreadyExist": "Templates already exist for this tenant",
+    "smtpSaveError": "Error saving SMTP configuration",
+    "smtpTestError": "Error testing SMTP connection",
+    "syslogSaved": "Syslog configuration saved successfully",
+    "syslogTestSuccess": "Test message sent to syslog server",
+    "syslogSaveError": "Error saving syslog configuration",
+    "syslogTestError": "Error sending test message to syslog server",
+    "templatesInitError": "Error initializing templates",
+    "featuresSaved": "Module settings saved. Reload the page if menu items do not update.",
+    "featuresSaveError": "Error saving module settings"
+  },
+  "welcome": "Welcome to Industrace",
+  "description": "Set up your organization and administrator account to get started.",
+  "back": "Back",
+  "next": "Next",
+  "refresh": "Refresh",
+  "install": "Install",
+  "goToLogin": "Go to login",
+  "systemCheck": {
+    "title": "System check",
+    "description": "Verifying that the environment is ready for installation.",
+    "database": "Database connection",
+    "freshInstall": "Fresh installation"
+  },
+  "organization": {
+    "title": "Organization",
+    "description": "Basic details for your organization.",
+    "name": "Organization name",
+    "namePlaceholder": "e.g. Acme Manufacturing",
+    "slug": "Slug",
+    "slugPlaceholder": "e.g. acme-manufacturing",
+    "language": "Language",
+    "languagePlaceholder": "Select a language"
+  },
+  "admin": {
+    "title": "Administrator account",
+    "description": "The first administrator can sign in and create other users.",
+    "name": "Full name",
+    "namePlaceholder": "e.g. Jane Doe",
+    "email": "Email",
+    "emailPlaceholder": "admin@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "At least 8 characters"
+  },
+  "review": {
+    "title": "Review",
+    "description": "Check the details before installing.",
+    "organization": "Organization",
+    "admin": "Administrator"
+  },
+  "steps": {
+    "systemCheck": "System check",
+    "organization": "Organization",
+    "admin": "Administrator",
+    "review": "Review",
+    "complete": "Complete"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidEmail": "Enter a valid email address",
+    "invalidSlug": "Use lowercase letters, numbers and hyphens only",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "installationFailed": "Installation failed. Check the details and try again."
+  },
+  "success": {
+    "title": "Installation complete",
+    "description": "Your Industrace instance is ready.",
+    "credentials": "Sign-in credentials",
+    "warning": "Change the administrator password after the first sign-in.",
+    "installed": "Installed successfully"
+  }
+}

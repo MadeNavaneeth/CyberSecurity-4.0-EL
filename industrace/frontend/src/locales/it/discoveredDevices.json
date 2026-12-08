@@ -1,0 +1,60 @@
+{
+  "title": "Dispositivi scoperti",
+  "filters": {
+    "status": "Stato",
+    "probe": "Sonda",
+    "site": "Sito",
+    "searchPlaceholder": "MAC, IP, hostname, vendor..."
+  },
+  "columns": {
+    "mac": "MAC",
+    "ip": "IP",
+    "hostname": "Hostname",
+    "vendor": "Vendor",
+    "probe": "Sonda",
+    "site": "Sito",
+    "status": "Stato",
+    "match": "Confronto asset",
+    "lastSeen": "Ultima vista",
+    "actions": "Azioni"
+  },
+  "status": {
+    "discovered": "Scoperto",
+    "matched": "Matchato",
+    "imported": "Importato",
+    "assigned": "Assegnato",
+    "ignored": "Ignorato",
+    "conflict": "Conflitto"
+  },
+  "match": {
+    "mac": "Match MAC",
+    "ip": "Match IP",
+    "new": "Nuovo"
+  },
+  "actions": {
+    "onboard": "Onboard rapido come nuovo asset",
+    "assign": "Assegna ad asset esistente",
+    "assignTooltip": "Associa asset già censito",
+    "onboardTooltip": "Onboard rapido come nuovo asset",
+    "ignore": "Ignora",
+    "clear": "Svuota elenco",
+    "clearAllLabel": "tutte le sonde",
+    "clearConfirm": "Confermi la rimozione dei dispositivi scoperti per {target}?"
+  },
+  "onboard": {
+    "title": "Onboarding asset",
+    "assetName": "Nome asset",
+    "tagOptional": "Tag (opzionale)",
+    "hint": "Verranno copiati automaticamente MAC/IP/protocolli dal dispositivo scoperto.",
+    "defaultName": "Scoperto {value}"
+  },
+  "messages": {
+    "onboarded": "Dispositivo importato come asset",
+    "updated": "Dispositivo aggiornato",
+    "assigned": "Dispositivo associato ad asset esistente",
+    "assetCreated": "Asset creato da dispositivo scoperto",
+    "loadError": "Errore caricamento dispositivi",
+    "cleared": "Dispositivi scoperti rimossi",
+    "clearError": "Errore durante la rimozione dei dispositivi scoperti"
+  }
+}

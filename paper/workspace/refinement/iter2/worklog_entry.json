@@ -1,0 +1,37 @@
+{
+  "addressed_weaknesses": [
+    "Section IV-A was a one-sentence subsection: the clamp boundary evidence (18 rule-level and 6 additional tests) now sits with the definition it supports.",
+    "The eight entries at likelihood five are now interpreted: the clamp ties them on L, so only impact can separate their scores.",
+    "The weights are now stated to encode an evidence hierarchy rather than estimated effect sizes, which makes the ordinal reading of S explicit.",
+    "The setup and auditability paragraphs were tightened, and the conclusion now states a short priority list rather than repeating the abstract and a six-item wish list.",
+    "The redundant sentence 'Inherent and residual values coexist' was removed; the preceding sentence already establishes the coexistence."
+  ],
+  "integrated_answers": [
+    "Q1 (what happens at L=5): answered in Section V-B; the clamp ties the eight entries on likelihood and only impact can separate their scores.",
+    "Q2 (weight semantics): answered in Section IV-B; the weights are an evidence hierarchy, not estimated effect sizes.",
+    "Q3 (why the test evidence was separated from the clamp): fixed by moving the test result into Section IV-A."
+  ],
+  "actions_taken": [
+    "Moved the 18+6 scoring-test result from Section V-B to Section IV-A and shortened it.",
+    "Added one sentence in Section IV-B on the weight semantics.",
+    "Added one sentence in Section V-B interpreting the eight L=5 entries.",
+    "Tightened Sections V-A, V-C, VI-B, VI-C, and the conclusion.",
+    "Removed one redundant sentence in Section III-A.",
+    "Kept the mandatory Discussion and Limitations section unchanged in substance."
+  ],
+  "skipped_reviewer_requests": [
+    "New baseline or expert elicitation: not in experimental_log.md; skipped.",
+    "Sensitivity analysis over weights: not in experimental_log.md; the existing limitation remains.",
+    "Analyst exercise of the override path: a new study; skipped."
+  ],
+  "safety": {
+    "new_citations": 0,
+    "new_numbers": 0,
+    "figures": 4,
+    "tables": 3,
+    "pages": 6,
+    "intro_related_unchanged": true,
+    "limitations_section_kept": true,
+    "note": "No new numbers were introduced; the L=5 count of eight is from experimental_log.md. The 'raw sums differ' claim from the first draft of this revision was removed because the log does not support it."
+  }
+}

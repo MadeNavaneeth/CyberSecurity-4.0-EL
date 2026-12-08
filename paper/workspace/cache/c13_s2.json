@@ -1,0 +1,25 @@
+{
+  "paperId": "7dbba9a49efe1e716d9112181564efa046faa81a",
+  "externalIds": {
+    "DOI": "10.6028/nist.sp.800-82r3",
+    "CorpusId": 262189849
+  },
+  "title": "Guide to Operational Technology (OT) Security",
+  "venue": "",
+  "year": 2023,
+  "openAccessPdf": {
+    "url": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "status": "GOLD",
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.6028/nist.sp.800-82r3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.6028/nist.sp.800-82r3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": null,
+  "journal": null,
+  "authors": [
+    {
+      "authorId": "2945775",
+      "name": "K. Stouffer"
+    }
+  ],
+  "abstract": "<jats:p />"
+}

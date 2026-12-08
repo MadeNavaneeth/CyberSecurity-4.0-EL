@@ -1,0 +1,35 @@
+{
+  "paperId": "49c5557a74eea6598516ebdd09d5719c656be00d",
+  "externalIds": {
+    "MAG": "2085571891",
+    "DBLP": "journals/ibmrd/HubbardE10",
+    "DOI": "10.1147/JRD.2010.2042914",
+    "CorpusId": 7493935
+  },
+  "title": "Problems with scoring methods and ordinal scales in risk assessment",
+  "venue": "IBM Journal of Research and Development",
+  "year": 2010,
+  "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null,
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1147/JRD.2010.2042914?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1147/JRD.2010.2042914, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2010-05-01",
+  "journal": {
+    "name": "IBM J. Res. Dev.",
+    "pages": "2",
+    "volume": "54"
+  },
+  "authors": [
+    {
+      "authorId": "39039772",
+      "name": "Douglas Hubbard"
+    },
+    {
+      "authorId": "150074939",
+      "name": "Dylan Evans"
+    }
+  ],
+  "abstract": null
+}

@@ -1,0 +1,50 @@
+{
+  "axis_scores": {
+    "scientific_depth": {
+      "score": 59,
+      "justification": "The method is now explicit about what the product does and does not mean: it combines two stored dimensions rather than aggregating the seven indicators into one index, and the matrix critique is answered in the method rather than only in the limitations. The remaining gap is validation: no expert comparison or outcome evidence tests ranking quality."
+    },
+    "technical_execution": {
+      "score": 64,
+      "justification": "The implementation remains concrete, and the auditability analysis is sharper: the paper now separates the 20 suggestion-path entries from the 70 direct-seeded rows and states what each denominator supports. The suggestion path is still exercised on only 20 entries, the override path is never used, and latency remains one host with no concurrency."
+    },
+    "logical_flow": {
+      "score": 75,
+      "justification": "The evaluation now moves cleanly from setup and coverage to auditability and latency, and the frontend test evidence sits with the deployment description instead of interrupting the latency result. The anomaly and the scoring tests still share a paragraph in Section V-B, which slightly blurs the transition."
+    },
+    "writing_clarity": {
+      "score": 75,
+      "justification": "The threat library's role, the eleven-type to seven-class mapping, and the unattended-mode condition are now explicit, and the prose is less punctuation-heavy (two em dashes remain). Some result sentences are still dense, and Section IV-A is a single-sentence subsection whose clamp claim is not tied to the test evidence."
+    },
+    "evidence_presentation": {
+      "score": 60,
+      "justification": "The central auditability result is materially better presented: all 20 suggestion-path entries carry both maps, while the 70 direct-seeded rows are the gap, and the six impact-one entries are tied to the direct seed. Figures and tables remain well integrated, but no result carries uncertainty or a baseline."
+    },
+    "academic_style": {
+      "score": 78,
+      "justification": "The tone is formal and precise, the unnecessary 'open' hedge is gone, and claims stay bounded. A few long lists and the residual 'targeted' repetition keep it short of polished."
+    }
+  },
+  "overall_score": 66.9,
+  "decision_band": "Minor Revision",
+  "decision": "Borderline",
+  "strengths": [
+    "The method now states the narrow inference the multiplicative score supports and keeps L and I separately stored, which resolves the tension with the cited risk-matrix critique.",
+    "The auditability result is reported with the right denominator: all 20 suggestion-path entries carry both maps, and the 70 direct-seeded rows are identified as the gap.",
+    "Threat linkage is explicitly traceability rather than a scoring input, removing an ambiguity about what the likelihood score measures.",
+    "The inventory now explains how eleven device types relate to the seven targeted classes.",
+    "The prose is tighter and less punctuation-heavy while retaining every honest limitation."
+  ],
+  "weaknesses": [
+    "No comparative baseline, expert elicitation, sensitivity analysis, or incident-outcome evidence tests whether the ranking is useful; this remains the largest gap and cannot be closed by presentation revision.",
+    "Section IV-A is a one-sentence subsection: it defines the clamp but does not connect it to the test evidence or note that the top of the likelihood scale is compressed.",
+    "The eight entries at likelihood five are not discussed; a reader cannot tell whether clamping creates ties among high-risk assets and whether the factor map still separates them.",
+    "Section V-B mixes the impact-one anomaly with the scoring-test result, so the paragraph ends on test counts rather than on the evidence about the seed.",
+    "The weights are still described only as expert-set; the paper does not say whether they encode an evidence hierarchy or estimated effect sizes, which matters for interpreting the ordinal claim."
+  ],
+  "questions": [
+    "What does the clamp at five do to the top of the likelihood distribution, and how many entries share the maximum?",
+    "Are the unit weights estimates of effect size or an evidence-ordering convention?",
+    "Can the scoring tests be reported where they support the clamp claim rather than after the impact anomaly?"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+    "title": "Aree",
+    "messages": {
+        "fetchError": "Errore nel caricamento delle aree",
+        "created": "Area creata con successo",
+        "createError": "Errore nella creazione dell'area",
+        "updated": "Area aggiornata con successo",
+        "updateError": "Errore nell'aggiornamento dell'area",
+        "deleted": "Area eliminato con successo",
+        "deleteError": "Errore nell'eliminazione dell'area",
+        "bulkUpdated": "Aree aggiornati con successo",
+        "bulkUpdateError": "Errore nell'aggiornamento delle aree",
+        "restored": "Area ripristinato con successo",
+        "restoreError": "Errore nel ripristino dell'area",
+        "hardDeleted": "Area eliminato definitivamente con successo",
+        "hardDeleteError": "Errore nell'eliminazione definitiva dell'area",
+        "trashEmptied": "Cestino svuotato con successo",
+        "emptyTrashError": "Errore nell'svuotamento del cestino"
+    },
+    "fields": {
+        "typology": "Tipologia",
+        "name": "Nome Area"
+    },
+    "strings": {
+        "select": "Seleziona",
+        "info": "Informazioni"
+    }
+}

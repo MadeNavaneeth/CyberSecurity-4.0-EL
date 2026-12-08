@@ -1,0 +1,41 @@
+{
+  "addressed_weaknesses": [
+    "W1 matrix/composite contradiction: Section IV-D now states that S is a product of two dimensions, not an index over the seven indicators, and that L and I stay separate and stored beside S (DA F1).",
+    "W2 auditability denominator: Section V-C now reports that all 20 suggestion-path entries carry both maps and identifies the 70 direct-seeded rows as the gap.",
+    "W3 threat role: Section III-B now states that threat records are retained for traceability and are not entered into Eq. 1.",
+    "W4 unsupported frequency claim: 'reached routinely' removed; the clamp boundary is reported with the test evidence instead.",
+    "W5 inventory mapping: Section III-A now names the seven targeted classes and identifies engineering workstations and actuators as additional types.",
+    "W6 punctuation and test placement: two em dashes remain; the latency list uses commas; the frontend test count moved to Section VI-A.",
+    "W7 'open' hedge removed in Section VI-B."
+  ],
+  "integrated_answers": [
+    "Q1 (what inference S supports): answered in Section IV-D by distinguishing an ordinal summary from a ratio-scale measurement.",
+    "Q2 (suggestion-path denominator): answered in Section V-C; all 20 suggestion-path entries carry both maps.",
+    "Q3 (does threat data enter the score): answered in Sections III-B and V-C; it does not.",
+    "Q4 (eleven types vs seven classes): answered in Section III-A."
+  ],
+  "actions_taken": [
+    "Rewrote the closing paragraph of Section IV-D to reconcile the matrix critique and the composite-index wording.",
+    "Rewrote the auditability paragraph in Section V-C to separate suggestion-path coverage from direct-seeded rows.",
+    "Added the threat-traceability clarification in Section III-B and a cross-reference in Section V-C.",
+    "Clarified the unattended-mode condition and tightened the clamp wording in Section IV.",
+    "Moved the frontend test result to Section VI-A and tightened the latency sentence.",
+    "Removed the unsupported 'routinely' frequency claim and the 'open' hedge.",
+    "Changed 'required classes' to 'targeted classes' in the revised sections and in Table I's caption."
+  ],
+  "skipped_reviewer_requests": [
+    "New baseline or expert elicitation: not in experimental_log.md; skipped per the no-new-experiments rule.",
+    "Sensitivity analysis over weights: not in experimental_log.md; the existing limitation remains.",
+    "Regenerating all 90 entries through the suggestion endpoint: a new experiment; skipped."
+  ],
+  "safety": {
+    "new_citations": 0,
+    "new_numbers": 0,
+    "figures": 4,
+    "tables": 3,
+    "pages": 6,
+    "intro_related_unchanged": true,
+    "limitations_section_kept": true,
+    "note": "The venue mandates a Discussion and Limitations section and the user requires honest limitations; no new defensive limitation statements were added."
+  }
+}

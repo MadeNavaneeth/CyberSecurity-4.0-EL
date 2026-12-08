@@ -1,0 +1,1284 @@
+{
+  "papers": [
+    {
+      "bibtex_key": "knowles2015survey",
+      "title": "A Survey of Cyber Security Management in Industrial Control Systems",
+      "authors": [
+        {
+          "name": "William Knowles"
+        },
+        {
+          "name": "Daniel Prince"
+        },
+        {
+          "name": "David Hutchison"
+        },
+        {
+          "name": "Jules Ferdinand Pagna Disso"
+        },
+        {
+          "name": "Kevin Jones"
+        }
+      ],
+      "year": 2015,
+      "venue": "International Journal of Critical Infrastructure Protection",
+      "abstract": "",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1016/j.ijcip.2015.02.002"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "abstract_note": "Publisher-elided in Semantic Scholar, Crossref, and OpenAlex; verified by DOI, title, venue, and year across all three indices.",
+      "paperId": "2912f34cd9b09bdfc737c4569d3cefaa0903a920",
+      "source_candidate": "c01",
+      "biblio": {
+        "volume": "9",
+        "pages": "52--80"
+      }
+    },
+    {
+      "bibtex_key": "khalil2024threat",
+      "title": "Threat Modeling of Industrial Control Systems: A Systematic Literature Review",
+      "authors": [
+        {
+          "name": "Shaymaa Mamdouh Khalil"
+        },
+        {
+          "name": "Hayretdin Bah\u015fi"
+        },
+        {
+          "name": "Tarmo Kor\u00f5tko"
+        }
+      ],
+      "year": 2024,
+      "venue": "Computers & Security",
+      "abstract": "Threat modeling is the process of identifying and mitigating potential threats to a system. It was originally developed to enhance software security during the design phase but has since been adapted for Industrial Control Systems (ICSs). ICSs are complex and interconnected systems that control critical infrastructure, such as power plants, water treatment facilities, and manufacturing plants. As such, they are major targets for cyberattacks, which may lead to human casualties, severe national security impacts, and financial instability. This systematic literature review explores the existing threat modeling methodologies for ICSs and emphasizes the importance of employing methodical frameworks that cover safety, security, and privacy aspects with clear procedural guidelines. The review reveals that ICSs threat modeling often lacks validation to ensure that the used methodologies are effective in identifying and mitigating threats. This study emphasizes the need to develop and apply better validation metrics in case studies. The main goal of this review is to help cyber security researchers and practitioners in selecting a suitable threat modeling approach that facilitates the creation of ICSs with an acceptable level of security.",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1016/j.cose.2023.103543"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "d2836b8169e0333f6cd1ec680cdb2a7a4097bb4b",
+      "source_candidate": "c02",
+      "biblio": {
+        "volume": "136",
+        "pages": "103543"
+      }
+    },
+    {
+      "bibtex_key": "abdo2018safety",
+      "title": "A Safety/Security Risk Analysis Approach of Industrial Control Systems: A Cyber Bowtie---Combining New Version of Attack Tree with Bowtie Analysis",
+      "authors": [
+        {
+          "name": "H. Abdo"
+        },
+        {
+          "name": "M. Kaouk"
+        },
+        {
+          "name": "J.-M. Flaus"
+        },
+        {
+          "name": "F. Mass\u00e9"
+        }
+      ],
+      "year": 2018,
+      "venue": "Computers & Security",
+      "abstract": "",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1016/j.cose.2017.09.004"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "abstract_note": "Publisher-elided in Semantic Scholar, Crossref, and OpenAlex; verified by DOI, title, venue, and year across all three indices.",
+      "paperId": "20010bc49ea45f09dc74dc0a986a18aaebaaa7e0",
+      "source_candidate": "c03",
+      "biblio": {
+        "volume": "72",
+        "pages": "175--195"
+      }
+    },
+    {
+      "bibtex_key": "brancati2025cybersecurity",
+      "title": "A Cybersecurity Risk Assessment Methodology for Industrial Automation Control Systems",
+      "authors": [
+        {
+          "name": "Francesco Brancati"
+        },
+        {
+          "name": "Diamantea Mongelli"
+        },
+        {
+          "name": "Francesco Mariotti"
+        },
+        {
+          "name": "Paolo Lollini"
+        }
+      ],
+      "year": 2025,
+      "venue": "International Journal of Information Security",
+      "abstract": "Industrial automation control systems (IACS) are employed in current critical infrastructures and industrial plants spanning very different domains, and the transformation process towards Industry 4.0 is further increasing the dependencies on such systems. Since IACS can be exposed to malicious threats that could lead to catastrophic consequences, it is extremely important to assess the cybersecurity risk of these systems, to identify the possible threats, their impact, likelihood, and possible countermeasures. The ISA/IEC 62443 series of standards is suited for the design and security risk analysis of IACS, and has been submitted to the International Standards on Auditing and International Electrotechnical Commission for global adoption as international standards. In this paper, we focus on the zone and conduit requirement 5 (ZCR 5) of the 62443-3-2 part of the standard, which provides the steps for detailed cybersecurity risk assessment of IACS. These steps are fundamental to identify threats related to the system, determine the risk associated with them, and derive appropriate countermeasures. We provide a methodology for conducting a detailed risk assessment of IACS that is compliant with all the steps of the ZCR 5 and integrates the following features: (i) capability to manage the complexity of the assessment process, (ii) capability to select tailored countermeasures for critical assets through the identification of attack paths, (iii) explicit involvement of the asset owner in the key steps of the assessment process, and (iv) tool-supported. We illustrate the methodology by applying it to a case study of a power plant using gas turbines.",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1007/s10207-025-00990-9"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "8d7f16d03fe39f11c3ee26e5438e3257dbb9c80a",
+      "source_candidate": "c04",
+      "biblio": {
+        "volume": "24",
+        "number": "2",
+        "pages": "76"
+      }
+    },
+    {
+      "bibtex_key": "leander2019applicability",
+      "title": "Applicability of the IEC 62443 Standard in Industry 4.0/IIoT",
+      "authors": [
+        {
+          "name": "Bj\u00f6rn Leander"
+        },
+        {
+          "name": "Aida \u010cau\u0161evi\u0107"
+        },
+        {
+          "name": "Hans Hansson"
+        }
+      ],
+      "year": 2019,
+      "venue": "Proceedings of the 14th International Conference on Availability, Reliability and Security (ARES)",
+      "abstract": "Today's industrial automation systems are undergoing a digital transformation that implies a shift towards the Internet of Things (IoT), leading to the Industrial Internet of Things (IIoT) paradigm. Existing Industrial Automated Control Systems (IACS), enriched with a potentially large number of IoT devices are expected to make systems more efficient, flexible, provide intelligence, and ultimately enable autonomous control. In general, the majority of such systems come with high level of criticality that calls for well-established methods and approaches when achieving cybersecurity, preferably prescribed by a standard. IEC 62443 is an industrial standard that provides procedures to manage risks related to cybersecurity threats in IACS. Given the new IIoT paradigm, it is likely that existing standards are not sufficiently aligned with the challenges related to developing and maintaining cybersecurity in such systems. In this paper we review the applicability of the IEC 62443 standard in IIoT contexts and discuss potential challenges the process owners might encounter. Our analysis underlines that some areas within the standard could prove difficult to reach compliance with. In particular, handling of cross zone communication and software updates require additional guidance.",
+      "doc_type": "inproceedings",
+      "externalIds": {
+        "DOI": "10.1145/3339252.3341481"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "fd837dfbc305d6f62e490192455533139b1f72fc",
+      "source_candidate": "c05",
+      "biblio": {
+        "pages": "1--8"
+      }
+    },
+    {
+      "bibtex_key": "cindric2025mapping",
+      "title": "Mapping of Industrial IoT to IEC 62443 Standards",
+      "authors": [
+        {
+          "name": "Ivan Cindri\u0107"
+        },
+        {
+          "name": "Marko Jur\u010devi\u0107"
+        },
+        {
+          "name": "Tamara Hadjina"
+        }
+      ],
+      "year": 2025,
+      "venue": "Sensors",
+      "abstract": "The increasing adoption of the Industrial Internet of Things (IIoT) has led to significant improvements in operational efficiency but has also brought new challenges for cybersecurity. To address these challenges, a number of standards have been introduced over the years. One of the best-known series of standards for this purpose is ISA/IEC 62443. This paper examines the applicability of the ISA/IEC 62443 series of standards, traditionally used for securing industrial automation and control systems, to the IIoT environment. For each requirement described in the ISA/IEC 62443 standards, relevant research on that subject is reviewed and presented in a table-like manner. Based on this table, areas for future research are identified, including system hardening, asset inventory, safety instrumented system isolation, risk assessment methodologies, change management systems, data storage security, and incident response procedures. The focus on future improvement is performed for the area of system hardening, for which research and guidelines already exist but not for the specific area of IIoT environments.",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.3390/s25030728"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "d516c7c49aa11e1d67bff413299561e2f06fc451",
+      "source_candidate": "c06",
+      "biblio": {
+        "volume": "25",
+        "number": "3",
+        "pages": "728"
+      }
+    },
+    {
+      "bibtex_key": "cox2008whats",
+      "title": "What's Wrong with Risk Matrices?",
+      "authors": [
+        {
+          "name": "Louis Anthony Cox"
+        }
+      ],
+      "year": 2008,
+      "venue": "Risk Analysis",
+      "abstract": "Risk matrices-tables mapping \"frequency\" and \"severity\" ratings to corresponding risk priority levels-are popular in applications as diverse as terrorism risk analysis, highway construction project management, office building risk analysis, climate change risk management, and enterprise risk management (ERM). National and international standards (e.g., Military Standard 882C and AS/NZS 4360:1999) have stimulated adoption of risk matrices by many organizations and risk consultants. However, little research rigorously validates their performance in actually improving risk management decisions. This article examines some mathematical properties of risk matrices and shows that they have the following limitations. (a) Poor Resolution. Typical risk matrices can correctly and unambiguously compare only a small fraction (e.g., less than 10%) of randomly selected pairs of hazards. They can assign identical ratings to quantitatively very different risks (\"range compression\"). (b) Errors. Risk matrices can mistakenly assign higher qualitative ratings to quantitatively smaller risks. For risks with negatively correlated frequencies and severities, they can be \"worse than useless,\" leading to worse-than-random decisions. (c) Suboptimal Resource Allocation. Effective allocation of resources to risk-reducing countermeasures cannot be based on the categories provided by risk matrices. (d) Ambiguous Inputs and Outputs. Categorizations of severity cannot be made objectively for uncertain consequences. Inputs to risk matrices (e.g., frequency and severity categorizations) and resulting outputs (i.e., risk ratings) require subjective interpretation, and different users may obtain opposite ratings of the same quantitative risks. These limitations suggest that risk matrices should be used with caution, and only with careful explanations of embedded judgments.",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1111/j.1539-6924.2008.01030.x"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "d6f62d56de026f2425f19ff0edb96c1f05107ce1",
+      "source_candidate": "c07",
+      "biblio": {
+        "volume": "28",
+        "number": "2",
+        "pages": "497--512"
+      }
+    },
+    {
+      "bibtex_key": "hubbard2010problems",
+      "title": "Problems with Scoring Methods and Ordinal Scales in Risk Assessment",
+      "authors": [
+        {
+          "name": "Douglas W. Hubbard"
+        },
+        {
+          "name": "Dylan Evans"
+        }
+      ],
+      "year": 2010,
+      "venue": "IBM Journal of Research and Development",
+      "abstract": "Risk assessment methods based on scoring methods that rate the severity of each risk factor on an ordinal scale are widely used and frequently perceived by users to have value. We argue that this perceived benefit is probably illusory in most cases. We begin by describing a number of common scoring methods currently used to assess risk in a variety of different domains. We then review the literature on the use of ordinal scales in risk analysis, the use of \u201cverbal scales\u201d for eliciting estimates of risks and probabilities, and the extensive research about peculiar human errors when assessing risks. We also supplement this overview with some data of our own. When these diverse kinds of evidence are combined, the case against scoring methods is difficult to deny. In addition to the evidence against the value of scoring methods, there is also a lack of good evidence in their favor. We conclude our overview by reviewing the reasons why risk assessment approaches should describe risk in terms of mathematical probabilities.",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1147/jrd.2010.2042914"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "49c5557a74eea6598516ebdd09d5719c656be00d",
+      "source_candidate": "c08",
+      "biblio": {
+        "volume": "54",
+        "number": "3",
+        "pages": "2:1--2:10"
+      }
+    },
+    {
+      "bibtex_key": "jacobs2021exploit",
+      "title": "Exploit Prediction Scoring System (EPSS)",
+      "authors": [
+        {
+          "name": "Jay Jacobs"
+        },
+        {
+          "name": "Sasha Romanosky"
+        },
+        {
+          "name": "Benjamin Edwards"
+        },
+        {
+          "name": "Idris Adjerid"
+        },
+        {
+          "name": "Michael Roytman"
+        }
+      ],
+      "year": 2021,
+      "venue": "Digital Threats: Research and Practice",
+      "abstract": "Despite the large investments in information security technologies and research over the past decades, the information security industry is still immature when it comes to vulnerability management. In particular, the prioritization of remediation efforts within vulnerability management programs predominantly relies on a mixture of subjective expert opinion and severity scores. Compounding the need for prioritization is the increase in the number of vulnerabilities the average enterprise has to remediate. This article describes the first open, data-driven framework for assessing vulnerability threat, that is, the probability that a vulnerability will be exploited in the wild within the first 12 months after public disclosure. This scoring system has been designed to be simple enough to be implemented by practitioners without specialized tools or software yet provides accurate estimates (ROC AUC = 0.838) of exploitation. Moreover, the implementation is flexible enough that it can be updated as more, and better, data becomes available. We call this system the Exploit Prediction Scoring System (EPSS).",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1145/3436242"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "05fe725f6c0905b819de5b2fedbeaabfca91fb11",
+      "source_candidate": "c09",
+      "biblio": {
+        "volume": "2",
+        "number": "3",
+        "pages": "1--17"
+      }
+    },
+    {
+      "bibtex_key": "cheng2012aggregating",
+      "title": "Aggregating CVSS Base Scores for Semantics-Rich Network Security Metrics",
+      "authors": [
+        {
+          "name": "Pengsu Cheng"
+        },
+        {
+          "name": "Lingyu Wang"
+        },
+        {
+          "name": "Sushil Jajodia"
+        },
+        {
+          "name": "Anoop Singhal"
+        }
+      ],
+      "year": 2012,
+      "venue": "2012 IEEE 31st Symposium on Reliable Distributed Systems",
+      "abstract": "A network security metric is desirable in evaluating the effectiveness of security solutions in distributed systems. Aggregating CVSS scores of individual vulnerabilities provides a practical approach to network security metric. However, existing approaches to aggregating CVSS scores usually cause useful semantics of individual scores to be lost in the aggregated result. In this paper, we address this issue through two novel approaches. First, instead of taking each base score as an input, our approach drills down to the underlying base metric level where dependency relationships have well-defined semantics. Second, our approach interprets and aggregates the base metrics from three different aspects in order to preserve corresponding semantics of the individual scores. Finally, we confirm the advantages of our approaches through simulation.",
+      "doc_type": "inproceedings",
+      "externalIds": {
+        "DOI": "10.1109/srds.2012.4"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "ae3070a106e5dea20c08876dfe69b82c9bb38824",
+      "source_candidate": "c10",
+      "biblio": {
+        "pages": "31--40"
+      }
+    },
+    {
+      "bibtex_key": "abdymanapov2021fuzzy",
+      "title": "Fuzzy Expert System of Information Security Risk Assessment on the Example of Analysis Learning Management Systems",
+      "authors": [
+        {
+          "name": "Sarsengali Abdygalievich Abdymanapov"
+        },
+        {
+          "name": "Madi M. Muratbekov"
+        },
+        {
+          "name": "Serik Altynbek"
+        },
+        {
+          "name": "Alibek Barlybayev"
+        }
+      ],
+      "year": 2021,
+      "venue": "IEEE Access",
+      "abstract": "The rapid development and application of new digital technologies has, on the one hand, opened up new opportunities for more efficient management of technological and business processes. On the other hand, this leads to a significant increase in security threats, increasing the vulnerability of businesses and organisations to cybercriminals. In recent years, the rapid growth of incidents of various kinds has shown that traditional approaches to information security (IS) are insufficient. Consequently, software product information security risk assessment has become an important task for most organisations. Several models have been proposed to help different enterprises deal with the challenges of building information security. This paper proposes a new hierarchical structured model for information security risk assessment using fuzzy logic. A new method for information security risk assessment of software is also described using the example of automated control systems or enterprise resource planning (ERP) systems (using learning management systems as an example). The proposed new risk assessment model has been software implemented using fuzzy logic in the form of 15 fuzzy machines. In a series of experiments, we have scrutinised the information security risk assessment of various software products. The proposed method should solve the problem of flexible risk assessment.",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1109/access.2021.3129488"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "f637d67231012d68b29c3849c733bc97079016d7",
+      "source_candidate": "c11",
+      "biblio": {
+        "volume": "9",
+        "pages": "156556--156565"
+      }
+    },
+    {
+      "bibtex_key": "bilgin2020vulnerability",
+      "title": "Vulnerability Prediction From Source Code Using Machine Learning",
+      "authors": [
+        {
+          "name": "Zeki Bilgin"
+        },
+        {
+          "name": "Mehmet Akif Ersoy"
+        },
+        {
+          "name": "Elif Ustundag Soykan"
+        },
+        {
+          "name": "Emrah Tomur"
+        },
+        {
+          "name": "Pinar Comak"
+        },
+        {
+          "name": "Leyli Karacay"
+        }
+      ],
+      "year": 2020,
+      "venue": "IEEE Access",
+      "abstract": "As the role of information and communication technologies gradually increases in our lives, software security becomes a major issue to provide protection against malicious attempts and to avoid ending up with noncompensable damages to the system. With the advent of data-driven techniques, there is now a growing interest in how to leverage machine learning (ML) as a software assurance method to build trustworthy software systems. In this study, we examine how to predict software vulnerabilities from source code by employing ML prior to their release. To this end, we develop a source code representation method that enables us to perform intelligent analysis on the Abstract Syntax Tree (AST) form of source code and then investigate whether ML can distinguish vulnerable and nonvulnerable code fragments. To make a comprehensive performance evaluation, we use a public dataset that contains a large amount of function-level real source code parts mined from open-source projects and carefully labeled according to the type of vulnerability if they have any.We show the effectiveness of our proposed method for vulnerability prediction from source code by carrying out exhaustive and realistic experiments under different regimes in comparison with state-of-art methods.",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1109/access.2020.3016774"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "f2e5702330e52b730378ca1e7f1a041fc4f81c07",
+      "source_candidate": "c12",
+      "biblio": {
+        "volume": "8",
+        "pages": "150672--150684"
+      }
+    },
+    {
+      "bibtex_key": "nist2023sp80082",
+      "title": "Guide to Operational Technology (OT) Security",
+      "authors": [
+        {
+          "name": "Keith Stouffer"
+        },
+        {
+          "name": "Michael Pease"
+        },
+        {
+          "name": "CheeYee Tang"
+        },
+        {
+          "name": "Timothy Zimmerman"
+        },
+        {
+          "name": "Victoria Pillitteri"
+        },
+        {
+          "name": "Suzanne Lightman"
+        },
+        {
+          "name": "Adam Hahn"
+        },
+        {
+          "name": "Stephanie Saravia"
+        },
+        {
+          "name": "Aslam Sherule"
+        },
+        {
+          "name": "Michael Thompson"
+        }
+      ],
+      "year": 2023,
+      "venue": "NIST Special Publication 800-82 Rev. 3",
+      "abstract": "This publication has been developed by NIST to further its statutory responsibilities under the Federal Information Security Modernization Act (FISMA) of 2014, 44 U.S.C. \u00a7 3541 et seq., Public Law (P.L.) 113-283.NIST is responsible for developing information security standards and guidelines, including minimum requirements for federal information systems, but such standards and guidelines shall not apply to national security systems without the express approval of appropriate federal officials exercising policy authority over such systems. This guideline is consistent with the requirements of the Office of Management and Budget (OMB) Circular A-130, Section 8b(3), Securing Agency Information Systems, as analyzed in Circular A-130, Appendix IV: Analysis of Key Sections. Supplemental information is provided in Circular A-130, Appendix III, Security of Federal Automated Information Resources. Nothing in this publication should be taken to contradict the standards and guidelines made mandatory and binding on federal agencies by the Secretary of Commerce under statutory authority. Nor should these guidelines be interpreted as altering or superseding the existing authorities of the Secretary of Commerce, Director of the OMB, or any other federal official. This publication may be used by nongovernmental organizations on a voluntary basis and is not subject to copyright in the United States.",
+      "doc_type": "techreport",
+      "externalIds": {
+        "DOI": "10.6028/nist.sp.800-82r3"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "7dbba9a49efe1e716d9112181564efa046faa81a",
+      "source_candidate": "c13",
+      "biblio": {
+        "number": "NIST SP 800-82 Rev. 3"
+      }
+    },
+    {
+      "bibtex_key": "nist2024csf",
+      "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "authors": [
+        {
+          "name": "National Institute of Standards and Technology"
+        }
+      ],
+      "year": 2024,
+      "venue": "NIST Cybersecurity White Paper CSWP 29",
+      "abstract": "The NIST Cybersecurity Framework (CSF) 2.0 provides guidance to industry, government agencies, and other organizations to manage cybersecurity risks. It offers a taxonomy of high-level cybersecurity outcomes that can be used by any organization \u2014 regardless of its size, sector, or maturity \u2014 to better understand, assess, prioritize, and communicate its cybersecurity efforts. The CSF does not prescribe how outcomes should be achieved. Rather, it links to resources that provide additional guidance on practices and controls that could be used to achieve those outcomes. This document explains CSF 2.0 and its components and describes some of the many ways that it can be used.",
+      "doc_type": "techreport",
+      "externalIds": {
+        "DOI": "10.6028/nist.cswp.29"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": false,
+            "title_ratio": 0
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": null,
+      "source_candidate": "c14",
+      "biblio": {
+        "number": "NIST CSWP 29"
+      }
+    },
+    {
+      "bibtex_key": "nist2012sp80030",
+      "title": "Guide for Conducting Risk Assessments",
+      "authors": [
+        {
+          "name": "Joint Task Force Transformation Initiative"
+        }
+      ],
+      "year": 2012,
+      "venue": "NIST Special Publication 800-30 Rev. 1",
+      "abstract": "This publication has been developed by NIST to further its statutory responsibilities under the Federal Information Security Management Act (FISMA), Public Law (P.L.) 107-347.NIST is responsible for developing information security standards and guidelines, including minimum requirements for federal information systems, but such standards and guidelines shall not apply to national security systems without the express approval of appropriate federal officials exercising policy authority over such systems. This guideline is consistent with the requirements of the Office of Management and Budget (OMB) Circular A-130, Section 8b(3), Securing Agency Information Systems, as analyzed in Circular A-130, Appendix IV: Analysis of Key Sections. Supplemental information is provided in Circular A-130, Appendix III, Security of Federal Automated Information Resources. Nothing in this publication should be taken to contradict the standards and guidelines made mandatory and binding on federal agencies by the Secretary of Commerce under statutory authority. Nor should these guidelines be interpreted as altering or superseding the existing authorities of the Secretary of Commerce, Director of the OMB, or any other federal official. This publication may be used by nongovernmental organizations on a voluntary basis and is not subject to copyright in the United States. Attribution would, however, be appreciated by NIST.",
+      "doc_type": "techreport",
+      "externalIds": {
+        "DOI": "10.6028/nist.sp.800-30r1"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 100
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "e8bae1da2f9392ccdd0f95583e43e491bc187dc1",
+      "source_candidate": "c15",
+      "biblio": {
+        "number": "NIST SP 800-30 Rev. 1"
+      }
+    },
+    {
+      "bibtex_key": "mell2007common",
+      "title": "The Common Vulnerability Scoring System (CVSS) and Its Applicability to Federal Agency Systems",
+      "authors": [
+        {
+          "name": "Peter Mell"
+        },
+        {
+          "name": "Karen Scarfone"
+        },
+        {
+          "name": "Sasha Romanosky"
+        }
+      ],
+      "year": 2007,
+      "venue": "NIST Interagency Report 7435",
+      "abstract": "The Common Vulnerability Scoring System (CVSS) provides an open framework for communicating the characteristics and impacts of IT vulnerabilities. The National Vulnerability Database (NVD) provides specific CVSS scores for publicly known vulnerabilities. Federal agencies can use the Federal Information Processing Standards (FIPS) 199 security categories with the NVD CVSS scores to obtain impact scores that are tailored to each agency\u2019s environment. CVSS consists of three groups: Base, Temporal and Environmental. Each group produces a numeric score ranging from 0.0 to 10.0, and a vector, a compressed textual representation that reflects the values used to derive the score. The Base group represents the intrinsic qualities of a vulnerability. The Temporal group reflects the characteristics of a vulnerability that change over time. The Environmental group represents the characteristics of a vulnerability that are unique to any user\u2019s environment. CVSS enables IT managers, vulnerability bulletin providers, security vendors, application vendors and researchers to all benefit by adopting this common language of scoring IT vulnerabilities.",
+      "doc_type": "techreport",
+      "externalIds": {
+        "DOI": "10.6028/nist.ir.7435"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "semantic_scholar",
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": true,
+            "title_ratio": 53
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup; Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "paperId": "948283e36c643b746e464a812815c0342f37625e",
+      "source_candidate": "c16",
+      "biblio": {
+        "number": "NISTIR 7435"
+      }
+    },
+    {
+      "bibtex_key": "liu2023seag",
+      "title": "SEAG: A Novel Dynamic Security Risk Assessment Method for Industrial Control Systems with Consideration of Social Engineering",
+      "authors": [
+        {
+          "name": "Kaixiang Liu"
+        },
+        {
+          "name": "Yongfang Xie"
+        },
+        {
+          "name": "Shiwen Xie"
+        },
+        {
+          "name": "Limin Sun"
+        }
+      ],
+      "year": 2023,
+      "venue": "Journal of Process Control",
+      "abstract": "In order to overcome the above problems and consider social engineering, we present SEAG, a dynamic SRA (DSRA) method of ICSs based on attack graph (AG). This method uses the advantages of knowledge graph to effectively organize and merge knowledge, and quickly generates an AG of integrated social engineering attack scenarios for ICSs.",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1016/j.jprocont.2023.103131"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": false,
+            "title_ratio": 0
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup rate-limited (HTTP 429); Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "abstract_note": "Abstract excerpt from the publisher landing page as indexed by web search; S2 DOI endpoint returned HTTP 429 during this run.",
+      "source_candidate": "c18",
+      "biblio": {
+        "volume": "132",
+        "pages": "103131"
+      }
+    },
+    {
+      "bibtex_key": "capuano2022explainable",
+      "title": "Explainable Artificial Intelligence in Cybersecurity: A Survey",
+      "authors": [
+        {
+          "name": "Nicola Capuano"
+        },
+        {
+          "name": "Giuseppe Fenza"
+        },
+        {
+          "name": "Vincenzo Loia"
+        },
+        {
+          "name": "Claudio Stanzione"
+        }
+      ],
+      "year": 2022,
+      "venue": "IEEE Access",
+      "abstract": "Nowadays, Artificial Intelligence (AI) is widely applied in every area of human being's daily life. Despite the AI benefits, its application suffer from the opacity of complex internal mechanisms and doesn't satisfy by design the principles of Explainable Artificial Intelligence (XAI). The lack of transparency further exacerbates the problem in the field of Cybersecurity because entrusting crucial decisions to a system that cannot explain itself presents obvious dangers. There are several methods in the literature capable of providing explainability of AI results. Anyway, the application of XAI in Cybersecurity can be a double-edged sword. It substantially improves the Cybersecurity practices but simultaneously leaves the system vulnerable to adversary attacks. Therefore, there is a need to analyze the state-of-the-art of XAI methods in Cybersecurity to provide a clear vision for future research. This study presents an in-depth examination of the application of XAI in Cybersecurity. It considers more than 300 papers to comprehensively analyze the main Cybersecurity application fields, like Intrusion Detection Systems, Malware detection, Phishing and Spam detection, BotNets detection, Fraud detection, Zero-Day vulnerabilities, Digital Forensics and Crypto-Jacking. Specifically, this study focuses on the explainability methods adopted or proposed in these fields, pointing out promising works and new challenges.",
+      "doc_type": "article",
+      "externalIds": {
+        "DOI": "10.1109/ACCESS.2022.3204171"
+      },
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "crossref",
+          "openalex"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": false,
+            "title_ratio": 0
+          },
+          "crossref": {
+            "found": true
+          },
+          "openalex": {
+            "found": true
+          },
+          "official_page": {
+            "found": false
+          }
+        },
+        "notes": [
+          "S2 DOI lookup rate-limited (HTTP 429); Crossref DOI lookup; OpenAlex DOI lookup"
+        ]
+      },
+      "abstract_note": "S2 DOI endpoint returned HTTP 429 during this run; abstract from OpenAlex.",
+      "source_candidate": "c17b",
+      "biblio": {
+        "volume": "10",
+        "pages": "93575--93600"
+      }
+    },
+    {
+      "bibtex_key": "iso2018iso31000",
+      "title": "ISO 31000:2018 Risk Management---Guidelines",
+      "authors": [
+        {
+          "name": "International Organization for Standardization"
+        }
+      ],
+      "year": 2018,
+      "venue": "ISO Standard",
+      "abstract": "ISO 31000:2018 provides guidelines on managing risk faced by organizations. The application of these guidelines can be customized to any organization and its context. It provides a common approach to managing any type of risk and is not industry or sector specific.",
+      "doc_type": "standard",
+      "externalIds": {},
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "official_page"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": false,
+            "title_ratio": 0
+          },
+          "crossref": {
+            "found": false
+          },
+          "openalex": {
+            "found": false
+          },
+          "official_page": {
+            "found": true
+          }
+        },
+        "notes": [
+          "No DOI; verified against ANSI Webstore catalogue record (title, edition, year)."
+        ]
+      },
+      "abstract_note": "Verified against the ANSI Webstore catalogue record for ISO 31000:2018.",
+      "publisher": "ISO",
+      "standard_number": "ISO 31000:2018",
+      "biblio": {
+        "number": "ISO 31000:2018"
+      }
+    },
+    {
+      "bibtex_key": "iso2022iso27005",
+      "title": "ISO/IEC 27005:2022 Information Security, Cybersecurity and Privacy Protection---Guidance on Managing Information Security Risks",
+      "authors": [
+        {
+          "name": "International Organization for Standardization"
+        },
+        {
+          "name": "International Electrotechnical Commission"
+        }
+      ],
+      "year": 2022,
+      "venue": "ISO/IEC Standard",
+      "abstract": "This document provides guidance to assist organizations to fulfil the requirements of ISO/IEC 27001 concerning actions to address information security risks.",
+      "doc_type": "standard",
+      "externalIds": {},
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "official_page"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": false,
+            "title_ratio": 0
+          },
+          "crossref": {
+            "found": false
+          },
+          "openalex": {
+            "found": false
+          },
+          "official_page": {
+            "found": true
+          }
+        },
+        "notes": [
+          "No DOI; verified against ANSI Webstore catalogue record (title, edition, year)."
+        ]
+      },
+      "abstract_note": "Verified against the ANSI Webstore catalogue record for ISO/IEC 27005:2022.",
+      "publisher": "ISO/IEC",
+      "standard_number": "ISO/IEC 27005:2022",
+      "biblio": {
+        "number": "ISO/IEC 27005:2022"
+      }
+    },
+    {
+      "bibtex_key": "iec2009ts62443",
+      "title": "IEC TS 62443-1-1:2009---Industrial Communication Networks---Network and System Security---Part 1-1: Terminology, Concepts and Models",
+      "authors": [
+        {
+          "name": "International Electrotechnical Commission"
+        }
+      ],
+      "year": 2009,
+      "venue": "IEC Technical Specification",
+      "abstract": "IEC/TS 62443-1-1:2009(E) is a technical specification which defines the terminology, concepts and models for Industrial Automation and Control Systems (IACS) security. It establishes the basis for the remaining standards in the IEC 62443 series.",
+      "doc_type": "standard",
+      "externalIds": {},
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "official_page"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": false,
+            "title_ratio": 0
+          },
+          "crossref": {
+            "found": false
+          },
+          "openalex": {
+            "found": false
+          },
+          "official_page": {
+            "found": true
+          }
+        },
+        "notes": [
+          "No DOI; verified against IEC Webstore record (title, edition, publication date)."
+        ]
+      },
+      "abstract_note": "Verified against the IEC Webstore record (publication date 2009-07-30, edition 1.0).",
+      "publisher": "IEC",
+      "standard_number": "IEC TS 62443-1-1:2009",
+      "biblio": {
+        "number": "IEC TS 62443-1-1:2009"
+      }
+    },
+    {
+      "bibtex_key": "mitre2020attackics",
+      "title": "MITRE ATT&CK for Industrial Control Systems",
+      "authors": [
+        {
+          "name": "MITRE"
+        }
+      ],
+      "year": 2020,
+      "venue": "MITRE ATT&CK Knowledge Base",
+      "abstract": "The ICS matrix of MITRE ATT&CK lists adversary tactics and techniques observed against industrial control systems, organised by tactic and applicable platform.",
+      "doc_type": "web",
+      "externalIds": {},
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "official_page"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": false,
+            "title_ratio": 0
+          },
+          "crossref": {
+            "found": false
+          },
+          "openalex": {
+            "found": false
+          },
+          "official_page": {
+            "found": true
+          }
+        },
+        "notes": [
+          "Web knowledge base; verified against the official ATT&CK ICS matrix page."
+        ]
+      },
+      "abstract_note": "Verified against the ATT&CK ICS matrix page; ATT&CK for ICS was launched in January 2020.",
+      "url": "https://attack.mitre.org/matrices/ics/",
+      "biblio": {
+        "url": "https://attack.mitre.org/matrices/ics/"
+      }
+    },
+    {
+      "bibtex_key": "cisa2021kev",
+      "title": "Known Exploited Vulnerabilities Catalog",
+      "authors": [
+        {
+          "name": "Cybersecurity and Infrastructure Security Agency"
+        }
+      ],
+      "year": 2021,
+      "venue": "CISA Catalog",
+      "abstract": "The Known Exploited Vulnerabilities (KEV) catalog is CISA's authoritative list of vulnerabilities that have been exploited in the wild, maintained to support remediation prioritisation.",
+      "doc_type": "web",
+      "externalIds": {},
+      "cross_verification": {
+        "confidence": "high",
+        "indices_found": [
+          "official_page"
+        ],
+        "doi_conflict": false,
+        "year_conflict": false,
+        "per_index": {
+          "semantic_scholar": {
+            "found": false,
+            "title_ratio": 0
+          },
+          "crossref": {
+            "found": false
+          },
+          "openalex": {
+            "found": false
+          },
+          "official_page": {
+            "found": true
+          }
+        },
+        "notes": [
+          "Web catalog; verified against the official CISA KEV page."
+        ]
+      },
+      "abstract_note": "Verified against the CISA KEV catalog page; the catalog was established under BOD 22-01 in November 2021.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "biblio": {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    }
+  ],
+  "min_cite_paper_count": 20,
+  "n_total": 23,
+  "cutoff_date": "2026-12-20",
+  "notes": "23 entries: 18 scholarly records verified in Semantic Scholar/Crossref/OpenAlex (2 of the 18 only Crossref+OpenAlex because the S2 DOI endpoint returned HTTP 429), and 5 normative or web documents verified against official publisher/catalogue pages."
+}

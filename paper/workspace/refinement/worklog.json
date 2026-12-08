@@ -1,0 +1,363 @@
+{
+  "paper": "drafts/paper.tex",
+  "iteration_cap": 2,
+  "gates": {
+    "gate_a_ai_failure_modes": {
+      "status": "PASS",
+      "checks": {
+        "1_implementation_bug": "PASS - implementation stack in paper matches experimental_log.md (Python 3.11, FastAPI, SQLAlchemy 2, PostgreSQL 15, Alembic, Uvicorn, Vue 3/PrimeVue, three Docker services, Windows 11, loopback). No ML hyperparameters are claimed.",
+        "2_hallucinated_citation": "PASS - 23 cite keys, all present in refs.bib, all with DOI/S2 or official-page verification; no new keys added.",
+        "3_hallucinated_result": "PASS - manual audit of all numeric tokens; every result value appears in experimental_log.md; claim_evidence_report unsupported=0.",
+        "4_shortcut_reliance": "PASS - no component-necessity or ablation claim; the paper states no comparative baseline was run.",
+        "5_bug_reframed": "PASS - no 'surprisingly'/'unexpectedly'.",
+        "6_methodology_fabrication": "PASS - scoring equations are method definitions, consistent with the log's pure-function and clamp description; no run parameters invented.",
+        "7_frame_lock": "PASS - abstract/introduction match the built system and report adverse evidence (20/90 maps, zero overrides)."
+      }
+    },
+    "gate_b_claim_evidence": {
+      "status": "PASS",
+      "unsupported_count": 0,
+      "report": "claim_evidence_report.json",
+      "note": "Detector is narrow (2 claims); a manual numeric audit was also run over all 56 unique numeric tokens."
+    },
+    "gate_c_research_brief": {
+      "status": "READ",
+      "thin_evidence_sections": [
+        "No comparative baseline; cannot claim superiority or accuracy.",
+        "Synthetic developer-authored data; distributions are seed properties.",
+        "Factor maps on 20/90 entries; schema supports all.",
+        "Zero recorded overrides; override path unit-tested only.",
+        "Latency is loopback on one host, 90 entries, no concurrency.",
+        "Weights uncalibrated; no sensitivity analysis.",
+        "Coarse 15-25 critical band; ordinal only.",
+        "Blast radius and reassessment implemented but unevaluated.",
+        "'Open' artefact claim has no repository URL or licence.",
+        "Register is security-sensitive; no auth model."
+      ]
+    }
+  },
+  "iterations": [
+    {
+      "iter": 0,
+      "timestamp": "2026-12-08T20:10:00Z",
+      "decision": "BASELINE",
+      "score": {
+        "overall_score": 64.5,
+        "decision_band": "Major Revision",
+        "axis_scores": {
+          "scientific_depth": 56,
+          "technical_execution": 62,
+          "logical_flow": 74,
+          "writing_clarity": 72,
+          "evidence_presentation": 57,
+          "academic_style": 76
+        }
+      },
+      "notes": "Initial draft; 6 pages; all hard gates pass. DA critical F1 raised on the matrix/composite-index contradiction."
+    },
+    {
+      "iter": 1,
+      "timestamp": "2026-12-08T14:48:31.109726+00:00",
+      "decision": "ACCEPT_IMPROVED",
+      "review": {
+        "axis_scores": {
+          "scientific_depth": {
+            "score": 56,
+            "justification": "The scoring model is fully specified and its scope is stated, but the paper provides no validation that the ranking is meaningful: no expert comparison, no incident outcomes, no alternative weighting. The method is a weighted checklist whose defence is transparency rather than validity, and Section IV does not reconcile its multiplicative 5x5 score with the risk-matrix critique the paper cites."
+          },
+          "technical_execution": {
+            "score": 62,
+            "justification": "The implementation is concrete (three services, migrations, JSONB provenance, pure scoring functions, transactional writes) and tests are reported. But the evaluation leaves the suggestion path under-exercised: 70 of 90 entries bypass it, the override path is never used, and latency is measured on one host with no concurrency."
+          },
+          "logical_flow": {
+            "score": 74,
+            "justification": "Sections follow the mandated order and connect to one another, and the evaluation moves from coverage to auditability to latency. Some result paragraphs mix findings with test counts and anomaly discussion, and the reader is left to infer which claim each figure supports."
+          },
+          "writing_clarity": {
+            "score": 72,
+            "justification": "The prose is precise and terms are defined before use, but it is dense: eight em dashes and roughly sixteen semicolons per thousand words, with several result sentences carrying three findings. The role of the threat library and the mapping from eleven device types to seven classes are not explicit."
+          },
+          "evidence_presentation": {
+            "score": 57,
+            "justification": "Four figures and three tables are all referenced and discussed, with sample sizes and caveats in the captions. However, the central auditability claim is reported as 20 of 90 entries without separating schema capability from seeding practice, and no result carries uncertainty or a comparative baseline."
+          },
+          "academic_style": {
+            "score": 76,
+            "justification": "The tone is formal and non-promotional, and the paper reports adverse evidence plainly. A few hedges ('in the sense in which we call it open') and repeated references to 'required' classes weaken precision."
+          }
+        },
+        "overall_score": 64.5,
+        "decision_band": "Major Revision",
+        "decision": "Borderline",
+        "strengths": [
+          "The paper bounds its claims to transparency, coverage, and reproducibility and does not claim accuracy or superiority.",
+          "The scoring path is fully specified: seven indicators, explicit weights, a base table, two bonuses, and a stored factor map that permits hand recomputation.",
+          "The implementation description is credible and reproducible: three containerised services, automatic migrations, pure scoring functions, and transactional provenance writes.",
+          "Related work is well organised across OT assessment methods, ICS standards, and transparent versus learned scoring.",
+          "The evaluation reports adverse evidence, including partial maps and zero overrides, rather than hiding it."
+        ],
+        "weaknesses": [
+          "The paper argues that 5x5 risk matrices have poor resolution and can order risks inconsistently, then multiplies ordinal L and I into a 5x5 score without stating what inference the product supports; the abstract's 'no composite index' claim is in tension with Eq. 5.",
+          "The auditability claim rests on 20 of 90 entries, but the paper does not report the denominator that matters: whether all entries that used the suggestion endpoint carry maps, as distinct from the 70 direct-seeded rows.",
+          "The role of the threat library is ambiguous: Section III-B describes ATT&CK-seeded records and Section V reports linkage on 30 entries, but no equation uses threat data.",
+          "'The ceiling is reached routinely' is a frequency claim with no supporting measurement; the log shows only that clamping was exercised on synthetic assets.",
+          "The inventory is said to contain eleven device types realising seven classes, but engineering workstations and actuators are left unassigned and Table I maps only the network group.",
+          "The prose is punctuation-heavy (eight em dashes, about sixteen semicolons per thousand words), several result sentences carry three findings, and the frontend test count interrupts the latency argument.",
+          "The phrase 'which is the sense in which we call it open' hedges a claim the paper does not need, since no repository or licence is asserted.",
+          "No comparative baseline, expert elicitation, sensitivity analysis, or incident-outcome comparison is reported, so ranking quality is not tested (not addressable by presentation revision)."
+        ],
+        "questions": [
+          "What decision is a reader meant to make from S=L times I, given that the paper disclaims interval-scale meaning and says it uses no composite index?",
+          "On how many entries was recomputability actually observed, and what is the denominator for entries that passed through the suggestion endpoint?",
+          "Does threat intelligence affect the likelihood score, or is threat linkage record-only?",
+          "How do the eleven device types map to the seven targeted asset classes?"
+        ],
+        "da": {
+          "designated": true,
+          "critical": true,
+          "finding": "The method criticizes risk matrices and disclaims composite indices, then multiplies two ordinal dimensions into a 5x5 score and ranks with it. Either the paper states the narrow inference the product supports and why the pair remains the record, or the core soundness claim is contradicted by its own equation."
+        },
+        "reviewed_draft": "iter0/paper.tex",
+        "reviewed_pages": 6,
+        "recommendation": "Major revision: resolve the matrix/composite contradiction, report the suggestion-path denominator, state the threat library's role, and tighten precision and punctuation. Do not add experiments."
+      },
+      "score": {
+        "axis_scores": {
+          "scientific_depth": {
+            "score": 59,
+            "justification": "The method is now explicit about what the product does and does not mean: it combines two stored dimensions rather than aggregating the seven indicators into one index, and the matrix critique is answered in the method rather than only in the limitations. The remaining gap is validation: no expert comparison or outcome evidence tests ranking quality."
+          },
+          "technical_execution": {
+            "score": 64,
+            "justification": "The implementation remains concrete, and the auditability analysis is sharper: the paper now separates the 20 suggestion-path entries from the 70 direct-seeded rows and states what each denominator supports. The suggestion path is still exercised on only 20 entries, the override path is never used, and latency remains one host with no concurrency."
+          },
+          "logical_flow": {
+            "score": 75,
+            "justification": "The evaluation now moves cleanly from setup and coverage to auditability and latency, and the frontend test evidence sits with the deployment description instead of interrupting the latency result. The anomaly and the scoring tests still share a paragraph in Section V-B, which slightly blurs the transition."
+          },
+          "writing_clarity": {
+            "score": 75,
+            "justification": "The threat library's role, the eleven-type to seven-class mapping, and the unattended-mode condition are now explicit, and the prose is less punctuation-heavy (two em dashes remain). Some result sentences are still dense, and Section IV-A is a single-sentence subsection whose clamp claim is not tied to the test evidence."
+          },
+          "evidence_presentation": {
+            "score": 60,
+            "justification": "The central auditability result is materially better presented: all 20 suggestion-path entries carry both maps, while the 70 direct-seeded rows are the gap, and the six impact-one entries are tied to the direct seed. Figures and tables remain well integrated, but no result carries uncertainty or a baseline."
+          },
+          "academic_style": {
+            "score": 78,
+            "justification": "The tone is formal and precise, the unnecessary 'open' hedge is gone, and claims stay bounded. A few long lists and the residual 'targeted' repetition keep it short of polished."
+          }
+        },
+        "overall_score": 66.9,
+        "decision_band": "Minor Revision",
+        "decision": "Borderline",
+        "strengths": [
+          "The method now states the narrow inference the multiplicative score supports and keeps L and I separately stored, which resolves the tension with the cited risk-matrix critique.",
+          "The auditability result is reported with the right denominator: all 20 suggestion-path entries carry both maps, and the 70 direct-seeded rows are identified as the gap.",
+          "Threat linkage is explicitly traceability rather than a scoring input, removing an ambiguity about what the likelihood score measures.",
+          "The inventory now explains how eleven device types relate to the seven targeted classes.",
+          "The prose is tighter and less punctuation-heavy while retaining every honest limitation."
+        ],
+        "weaknesses": [
+          "No comparative baseline, expert elicitation, sensitivity analysis, or incident-outcome evidence tests whether the ranking is useful; this remains the largest gap and cannot be closed by presentation revision.",
+          "Section IV-A is a one-sentence subsection: it defines the clamp but does not connect it to the test evidence or note that the top of the likelihood scale is compressed.",
+          "The eight entries at likelihood five are not discussed; a reader cannot tell whether clamping creates ties among high-risk assets and whether the factor map still separates them.",
+          "Section V-B mixes the impact-one anomaly with the scoring-test result, so the paragraph ends on test counts rather than on the evidence about the seed.",
+          "The weights are still described only as expert-set; the paper does not say whether they encode an evidence hierarchy or estimated effect sizes, which matters for interpreting the ordinal claim."
+        ],
+        "questions": [
+          "What does the clamp at five do to the top of the likelihood distribution, and how many entries share the maximum?",
+          "Are the unit weights estimates of effect size or an evidence-ordering convention?",
+          "Can the scoring tests be reported where they support the clamp claim rather than after the impact anomaly?"
+        ]
+      },
+      "actions": {
+        "addressed_weaknesses": [
+          "W1 matrix/composite contradiction: Section IV-D now states that S is a product of two dimensions, not an index over the seven indicators, and that L and I stay separate and stored beside S (DA F1).",
+          "W2 auditability denominator: Section V-C now reports that all 20 suggestion-path entries carry both maps and identifies the 70 direct-seeded rows as the gap.",
+          "W3 threat role: Section III-B now states that threat records are retained for traceability and are not entered into Eq. 1.",
+          "W4 unsupported frequency claim: 'reached routinely' removed; the clamp boundary is reported with the test evidence instead.",
+          "W5 inventory mapping: Section III-A now names the seven targeted classes and identifies engineering workstations and actuators as additional types.",
+          "W6 punctuation and test placement: two em dashes remain; the latency list uses commas; the frontend test count moved to Section VI-A.",
+          "W7 'open' hedge removed in Section VI-B."
+        ],
+        "integrated_answers": [
+          "Q1 (what inference S supports): answered in Section IV-D by distinguishing an ordinal summary from a ratio-scale measurement.",
+          "Q2 (suggestion-path denominator): answered in Section V-C; all 20 suggestion-path entries carry both maps.",
+          "Q3 (does threat data enter the score): answered in Sections III-B and V-C; it does not.",
+          "Q4 (eleven types vs seven classes): answered in Section III-A."
+        ],
+        "actions_taken": [
+          "Rewrote the closing paragraph of Section IV-D to reconcile the matrix critique and the composite-index wording.",
+          "Rewrote the auditability paragraph in Section V-C to separate suggestion-path coverage from direct-seeded rows.",
+          "Added the threat-traceability clarification in Section III-B and a cross-reference in Section V-C.",
+          "Clarified the unattended-mode condition and tightened the clamp wording in Section IV.",
+          "Moved the frontend test result to Section VI-A and tightened the latency sentence.",
+          "Removed the unsupported 'routinely' frequency claim and the 'open' hedge.",
+          "Changed 'required classes' to 'targeted classes' in the revised sections and in Table I's caption."
+        ],
+        "skipped_reviewer_requests": [
+          "New baseline or expert elicitation: not in experimental_log.md; skipped per the no-new-experiments rule.",
+          "Sensitivity analysis over weights: not in experimental_log.md; the existing limitation remains.",
+          "Regenerating all 90 entries through the suggestion endpoint: a new experiment; skipped."
+        ],
+        "safety": {
+          "new_citations": 0,
+          "new_numbers": 0,
+          "figures": 4,
+          "tables": 3,
+          "pages": 6,
+          "intro_related_unchanged": true,
+          "limitations_section_kept": true,
+          "note": "The venue mandates a Discussion and Limitations section and the user requires honest limitations; no new defensive limitation statements were added."
+        }
+      }
+    },
+    {
+      "iter": 2,
+      "timestamp": "2026-12-08T14:53:13.653847+00:00",
+      "decision": "ACCEPT_IMPROVED",
+      "review": {
+        "axis_scores": {
+          "scientific_depth": {
+            "score": 59,
+            "justification": "The product is now defined as an ordinal summary over two stored dimensions, and the matrix critique is answered in the method. The remaining gap is validation: no expert comparison or outcome evidence tests ranking quality, and the weights are still described only as expert-set."
+          },
+          "technical_execution": {
+            "score": 64,
+            "justification": "The auditability analysis now separates the 20 suggestion-path entries from the 70 direct-seeded rows, and the frontend tests sit with the deployment description. The suggestion path is still exercised on only 20 entries, the override path is never used, and latency remains one host with no concurrency."
+          },
+          "logical_flow": {
+            "score": 75,
+            "justification": "The evaluation moves cleanly from setup to coverage to auditability to latency. Section IV-A is a one-sentence subsection whose clamp claim is not tied to the test evidence, and Section V-B still ends on test counts after the impact anomaly."
+          },
+          "writing_clarity": {
+            "score": 75,
+            "justification": "The threat role, the class mapping, and the unattended condition are explicit, and only two em dashes remain. Semicolon density is still high, and the weight semantics are not stated."
+          },
+          "evidence_presentation": {
+            "score": 60,
+            "justification": "The auditability result is materially better framed, and every figure and table is referenced and discussed. The eight entries at likelihood five are reported without saying whether clamping ties them, and no result carries uncertainty or a baseline."
+          },
+          "academic_style": {
+            "score": 78,
+            "justification": "The tone is formal, bounded, and free of the earlier 'open' hedge. The conclusion repeats the method recap and a long future-work list."
+          }
+        },
+        "overall_score": 66.9,
+        "decision_band": "Minor Revision",
+        "decision": "Borderline",
+        "strengths": [
+          "The method now states the narrow inference the multiplicative score supports and keeps L and I separately stored.",
+          "The auditability result reports all 20 suggestion-path entries as covered and identifies the 70 direct-seeded rows as the gap.",
+          "Threat linkage is explicitly traceability rather than a scoring input.",
+          "The inventory explains how eleven device types relate to the seven targeted classes.",
+          "The prose is tighter and less punctuation-heavy while retaining every honest limitation."
+        ],
+        "weaknesses": [
+          "Section IV-A is a single sentence: it defines the clamp but never says where it binds, and the test evidence that would support the boundary claim is stranded in Section V-B after the impact anomaly.",
+          "The eight entries at likelihood five are reported but not interpreted: clamping compresses the top of the scale, and the paper does not say whether the factor map still separates those entries.",
+          "The weights are described only as expert-set; the paper does not say whether they are estimated effect sizes or a deliberately ordinal evidence hierarchy, which is needed to read S as ordinal.",
+          "The conclusion repeats the abstract's method recap and lists six future items; it could state a shorter priority list and free space for the clamp and weight analysis.",
+          "Semicolon density remains high (about fifteen per thousand words), and several evaluation sentences still carry three clauses.",
+          "No comparative baseline, expert elicitation, or sensitivity analysis tests ranking quality (not addressable by presentation revision)."
+        ],
+        "questions": [
+          "What happens to the eight entries at likelihood five; does clamping tie them, and does the factor map still separate them?",
+          "Are the unit weights estimates of effect size or an evidence-ordering convention?",
+          "Why is the scoring-test evidence separated from the clamp it validates?"
+        ],
+        "reviewed_draft": "iter1/paper.tex",
+        "reviewed_pages": 6,
+        "recommendation": "Minor revision: move the clamp evidence into Section IV, interpret the likelihood-five entries, state the weight semantics, and tighten the conclusion. Do not add experiments."
+      },
+      "score": {
+        "axis_scores": {
+          "scientific_depth": {
+            "score": 60,
+            "justification": "The method now states that the weights form an evidence hierarchy rather than estimated effect sizes, and the clamp's ordinal role is explicit. The product is still unvalidated against expert judgement or outcomes, which bounds the depth score."
+          },
+          "technical_execution": {
+            "score": 65,
+            "justification": "The clamp boundary is now tied to the 18 rule-level and 6 additional tests in the method section, and the auditability analysis keeps the suggestion-path denominator. The evaluation remains one host, 20 suggestion-path entries, no overrides, and no concurrency."
+          },
+          "logical_flow": {
+            "score": 77,
+            "justification": "Section IV-A now carries the evidence that supports its clamp definition, and Section V-B ends on the impact anomaly rather than on test counts. The evaluation reads in a single line from setup to coverage to auditability to latency."
+          },
+          "writing_clarity": {
+            "score": 76,
+            "justification": "The weight semantics and the likelihood-five behaviour are now explicit, the setup and auditability paragraphs are tighter, and only two em dashes remain. Semicolon density is still above a comfortable level in the result lists."
+          },
+          "evidence_presentation": {
+            "score": 61,
+            "justification": "The eight entries at likelihood five are now interpreted rather than merely counted, and every figure and table remains referenced and discussed. No result carries uncertainty, and the auditability evidence still comes from one synthetic register."
+          },
+          "academic_style": {
+            "score": 79,
+            "justification": "The prose is formal, bounded, and free of the earlier 'open' hedge; the conclusion is shorter and states priorities rather than a long wish list. Some lists remain dense."
+          }
+        },
+        "overall_score": 68.05,
+        "decision_band": "Minor Revision",
+        "decision": "Borderline",
+        "strengths": [
+          "The clamp boundary is now supported where it is defined, and the eight likelihood-five entries are interpreted rather than left as a bare count.",
+          "The weights are explicitly an evidence hierarchy, which makes the ordinal reading of S coherent.",
+          "The auditability result keeps the correct denominator: all 20 suggestion-path entries carry both maps.",
+          "The conclusion states a short priority list instead of repeating the abstract and a six-item wish list.",
+          "All honest limitations remain, including no baseline, synthetic data, 20/90 maps, zero overrides, and narrow latency."
+        ],
+        "weaknesses": [
+          "No comparative baseline, expert elicitation, or sensitivity analysis tests ranking quality; this remains the largest gap and cannot be closed by presentation revision.",
+          "The evaluation still covers one synthetic register on one host, with no concurrency and no analyst use of the override path.",
+          "Semicolon density remains high in the result lists, and some paragraphs still carry three clauses.",
+          "The abstract's 'no composite index' phrasing is reconciled in Section IV-D but remains a phrase a skimming reviewer may question."
+        ],
+        "questions": [
+          "Does the paper's ordinal reading of S survive a reader who treats the 5x5 product as an interval score?",
+          "Can the audit path be exercised by an analyst without changing the presented evidence?"
+        ]
+      },
+      "actions": {
+        "addressed_weaknesses": [
+          "Section IV-A was a one-sentence subsection: the clamp boundary evidence (18 rule-level and 6 additional tests) now sits with the definition it supports.",
+          "The eight entries at likelihood five are now interpreted: the clamp ties them on L, so only impact can separate their scores.",
+          "The weights are now stated to encode an evidence hierarchy rather than estimated effect sizes, which makes the ordinal reading of S explicit.",
+          "The setup and auditability paragraphs were tightened, and the conclusion now states a short priority list rather than repeating the abstract and a six-item wish list.",
+          "The redundant sentence 'Inherent and residual values coexist' was removed; the preceding sentence already establishes the coexistence."
+        ],
+        "integrated_answers": [
+          "Q1 (what happens at L=5): answered in Section V-B; the clamp ties the eight entries on likelihood and only impact can separate their scores.",
+          "Q2 (weight semantics): answered in Section IV-B; the weights are an evidence hierarchy, not estimated effect sizes.",
+          "Q3 (why the test evidence was separated from the clamp): fixed by moving the test result into Section IV-A."
+        ],
+        "actions_taken": [
+          "Moved the 18+6 scoring-test result from Section V-B to Section IV-A and shortened it.",
+          "Added one sentence in Section IV-B on the weight semantics.",
+          "Added one sentence in Section V-B interpreting the eight L=5 entries.",
+          "Tightened Sections V-A, V-C, VI-B, VI-C, and the conclusion.",
+          "Removed one redundant sentence in Section III-A.",
+          "Kept the mandatory Discussion and Limitations section unchanged in substance."
+        ],
+        "skipped_reviewer_requests": [
+          "New baseline or expert elicitation: not in experimental_log.md; skipped.",
+          "Sensitivity analysis over weights: not in experimental_log.md; the existing limitation remains.",
+          "Analyst exercise of the override path: a new study; skipped."
+        ],
+        "safety": {
+          "new_citations": 0,
+          "new_numbers": 0,
+          "figures": 4,
+          "tables": 3,
+          "pages": 6,
+          "intro_related_unchanged": true,
+          "limitations_section_kept": true,
+          "note": "No new numbers were introduced; the L=5 count of eight is from experimental_log.md. The 'raw sums differ' claim from the first draft of this revision was removed because the log does not support it."
+        }
+      }
+    }
+  ],
+  "halted_because": "iteration cap reached (2)",
+  "best_iter": 2
+}

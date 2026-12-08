@@ -1,0 +1,49 @@
+{
+  "navigation": {
+    "dashboard": "Overview",
+    "assets": "Assets",
+    "assetReviews": "Asset Reviews",
+    "securityZones": "Security Zones",
+    "conduits": "Conduits",
+    "compliance": "ISA/IEC 62443 Compliance",
+    "assettypes": "Asset Types",
+    "assetstatuses": "Asset Statuses",
+    "sites": "Sites",
+    "areas": "Areas",
+    "locations": "Locations",
+    "suppliers": "Suppliers",
+    "manufacturers": "Manufacturers",
+    "contacts": "Contacts",
+    "users": "Users",
+    "roles": "Roles",
+    "notifications": "Notifications",
+    "ssoConfig": "SSO Configuration",
+    "networkMap": "Network Map",
+    "networkProbes": "Network Probes",
+    "discoveredDevices": "Discovered Devices",
+    "profile": "Profile",
+    "pcap": "PCAP",
+    "auditLogs": "Audit log",
+    "vulnerabilities": "Vulnerabilities",
+    "riskRegister": "Risk register",
+    "setup": "Setup",
+    "settings": "Settings",
+    "logout": "Sign out",
+    "utility": "Utility",
+    "menu": "Menu",
+    "mainNavigation": "Main navigation",
+    "moreTools": "More tools",
+    "language": "Language"
+  },
+  "section": {
+    "management": "Management",
+    "registry": "Registry",
+    "utility": "Utility",
+    "isa62443": "ISA/IEC 62443"
+  },
+  "appearance": {
+    "label": "Appearance",
+    "light": "Light",
+    "dark": "Dark"
+  }
+}

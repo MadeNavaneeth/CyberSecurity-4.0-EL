@@ -1,0 +1,67 @@
+{
+  "c18": {
+    "status": 200,
+    "title": "SEAG: A novel dynamic security risk assessment method for industrial control systems with consideration of social engineering",
+    "DOI": "10.1016/j.jprocont.2023.103131",
+    "type": "journal-article",
+    "published": [
+      2023,
+      12
+    ],
+    "container": "Journal of Process Control",
+    "authors": [
+      [
+        "Kaixiang",
+        "Liu"
+      ],
+      [
+        "Yongfang",
+        "Xie"
+      ],
+      [
+        "Shiwen",
+        "Xie"
+      ],
+      [
+        "Limin",
+        "Sun"
+      ]
+    ],
+    "page": "103131",
+    "volume": "132",
+    "issue": null,
+    "publisher": "Elsevier BV"
+  },
+  "c17b": {
+    "status": 200,
+    "title": "Explainable Artificial Intelligence in CyberSecurity: A Survey",
+    "DOI": "10.1109/access.2022.3204171",
+    "type": "journal-article",
+    "published": [
+      2022
+    ],
+    "container": "IEEE Access",
+    "authors": [
+      [
+        "Nicola",
+        "Capuano"
+      ],
+      [
+        "Giuseppe",
+        "Fenza"
+      ],
+      [
+        "Vincenzo",
+        "Loia"
+      ],
+      [
+        "Claudio",
+        "Stanzione"
+      ]
+    ],
+    "page": "93575-93600",
+    "volume": "10",
+    "issue": null,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+}

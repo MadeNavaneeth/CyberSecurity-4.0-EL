@@ -1,0 +1,7 @@
+
+# build/test logs
+*.txt
+/cypress/screenshots/
+/cypress/videos/
+/cypress/downloads/
+

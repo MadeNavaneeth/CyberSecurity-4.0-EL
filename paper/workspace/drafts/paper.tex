@@ -1,0 +1,326 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\title{An Explainable Asset-Aware Risk Register for Industrial Control Systems}
+
+\author{\IEEEauthorblockN{Anonymous Authors}
+\IEEEauthorblockA{Anonymous Institution}}
+
+\maketitle
+
+\begin{abstract}
+Operational technology (OT) estates mix controllers, safety systems, workstations, and network devices, and the risk of each depends on plant context that general-purpose information technology registers do not represent. Full IEC 62443 programmes supply governance but yield compliance artefacts rather than a maintained, ranked per-asset register. This paper describes a compact, asset-type-aware scoring layer for OT risk registers that uses neither machine learning nor a composite index. Seven binary likelihood indicators combine maximum CVSS, CISA KEV evidence, remote-access mode, connection count, and the IEC 62443 security-level gap; a base-score table keyed by asset type plus two context bonuses determines impact. Both functions are pure and deterministic, and each suggestion is stored with the factor map that produced it, so a reviewer can recompute a value from the record alone. A containerised implementation is characterised on a seeded dataset of 41 assets and 90 risk entries covering all seven required asset classes. Scores remain in range, due dates are complete on every entry, and median loopback endpoint latency ranges from 8.5 to 30.8 ms. The study runs no comparative baseline; we report its limits, including synthetic data, factor maps on 20 of 90 entries, and no recorded analyst overrides.
+\end{abstract}
+
+\begin{IEEEkeywords}
+industrial control systems, risk register, OT security, likelihood-impact assessment, explainable scoring, IEC 62443
+\end{IEEEkeywords}
+
+\section{Introduction}
+\label{sec:intro}
+
+Water, energy, and manufacturing operators run operational technology (OT) estates that mix programmable logic controllers (PLCs), remote terminal units (RTUs), human-machine interfaces (HMIs), intelligent electronic devices (IEDs), servers, sensors, and network devices. Cyber incidents in such environments are not confined to data loss: surveys of industrial control system (ICS) security document attacks that damaged physical equipment, caused economic loss, and created safety consequences \cite{knowles2015survey}, and reviews of ICS threat modeling describe consequences that include human casualties and severe national-security impacts \cite{khalil2024threat}. Operators must therefore maintain a risk register that covers every asset class, ranks risks by likelihood and impact, and remains defensible during an audit or after an incident.
+
+General-purpose IT risk registers are a poor fit for this task. They treat assets as homogeneous configuration items, whereas OT risk changes with a device's role in the control hierarchy, the safety function it supports, whether it is reachable remotely and in what mode, how many connections it has, and the gap between its assessed and target IEC 62443 security levels \cite{iec2009ts62443,brancati2025cybersecurity}. NIST SP 800-82 makes the operational point explicitly: OT has performance, reliability, and safety constraints that distinguish it from enterprise IT, and its guidance is organized around OT architectures, threats, and risk management rather than around a single severity number \cite{nist2023sp80082}. A register that ignores these properties can rank a safety instrumented system below a workstation.
+
+The alternative is not simply to adopt a full ICS security program. The IEC 62443 series supplies the vocabulary of zones, conduits, and security levels \cite{iec2009ts62443}, and its 3-2 part prescribes a detailed risk assessment process that recent work has operationalized \cite{brancati2025cybersecurity}. Yet the series is a governance framework, not a compact per-asset scoring function; full adoption is a program-level undertaking, and its artifacts are compliance evidence rather than a live ranked register. Lightweight registers sit at the other extreme. They produce a number quickly, but the number is often the end of the story: risk matrices, the most common vehicle for likelihood-impact judgments, have poor resolution and can compress very different risks into the same cell or rank a smaller risk above a larger one \cite{cox2008whats}, while ordinal scoring schemes are widely used but rest on weak evidence and obscure the quantitative judgments they replace \cite{hubbard2010problems}. When a figure is challenged, an organization needs more than a color: it needs the inputs and the rule that produced it.
+
+This paper addresses that auditability gap. We propose a compact, asset-type-aware scoring layer for OT risk registers that operates without machine learning and without a composite index. Its contributions are fourfold. First, a deterministic rule set maps OT asset context---asset class, criticality, Purdue level, remote-access mode, connection count, IEC 62443 security-level gap, maximum CVSS, and CISA KEV evidence---to a likelihood-impact pair on a $5\times5$ scale. Second, the register record stores the exact factor map behind each suggestion it creates, together with inherent and residual scores, treatment, status, due date, owner, and override provenance. Third, a containerized implementation demonstrates the approach on a seeded industrial dataset with 41 assets, 90 risk entries, and all seven required asset classes. Fourth, because each suggestion is a pure function of its inputs, any entry that carries a factor map can be recomputed from the record, so the demonstration does not depend on trusting a model.
+
+The evidence is deliberately bounded. The evaluation uses synthetic DEMO data and no production plant data, and it runs no comparative baseline. We therefore claim transparency, coverage, and reproducibility of the scoring path, not predictive accuracy or superiority over other methods. Section~\ref{sec:model} defines the asset and threat model, Section~\ref{sec:method} formalizes the scoring rules and the derivation record, Section~\ref{sec:impl} describes the implementation, Section~\ref{sec:eval} reports the evaluation, and Section~\ref{sec:discussion} discusses limitations.
+
+\section{Related Work}
+\label{sec:related}
+
+\subsection{OT Risk Assessment Methods}
+\label{sec:rel-ot}
+
+OT risk assessment methods fall into three overlapping families. Matrix-based practice applies likelihood-impact scales inside a standard process: Brancati et al. operationalize the zone-and-conduit risk assessment of IEC 62443-3-2 for an industrial automation system, covering threat identification, impact and likelihood estimation, and countermeasure selection \cite{brancati2025cybersecurity}. Structured hazard methods add causal detail: Abdo et al. combine bow-tie analysis with attack trees to trace safety and security scenarios through initiating causes, barriers, and consequences \cite{abdo2018safety}. Graph-based methods model attacker progression; SEAG builds an attack graph over ICS knowledge and includes social engineering as an attack vector \cite{liu2023seag}. A systematic review of ICS threat modeling finds that methods are plentiful but validation is often missing \cite{khalil2024threat}.
+
+Each family produces a plant-specific study, an expert-elicited ranking, or an attack graph. These families do not, however, define a compact per-asset scoring function over OT context attributes that also persists, for each entry, why a value was suggested. Our rule set keeps the likelihood-impact vocabulary but makes it reusable: every suggestion is a pure function of stored attributes, and its factor map is recorded beside the entry.
+
+\subsection{ICS Compliance Frameworks and Standards}
+\label{sec:rel-standards}
+
+The governance layer answers different questions. IEC 62443 supplies terminology, concepts, and models for IACS security \cite{iec2009ts62443}, and its zones-and-conduits model and security levels structure the detailed risk assessment specified in its 3-2 part \cite{brancati2025cybersecurity}. NIST SP 800-82 gives OT-specific guidance on architectures, threats, and risk management, including an overlay that tailors SP 800-53 baselines to OT \cite{nist2023sp80082}. The NIST Cybersecurity Framework 2.0 defines a taxonomy of high-level outcomes and explicitly does not prescribe how to achieve them \cite{nist2024csf}. ISO/IEC 27005 provides information-security risk-management guidance \cite{iso2022iso27005}, ISO 31000 defines generic principles, a framework, and a process for managing risk \cite{iso2018iso31000}, and NIST SP 800-30 defines a process that combines threat, vulnerability, likelihood, impact, and risk determination \cite{nist2012sp80030}.
+
+The frameworks supply what to assess, how to organize a program, and how to name a treatment; what they leave open is a compact scoring function over asset attributes. Adoption also has costs: Leander et al. find challenges when applying IEC 62443 to Industry 4.0 and IIoT \cite{leander2019applicability}, and Cindri\'{c} et al. identify open areas including asset inventory and risk assessment methodologies \cite{cindric2025mapping}. Our approach consumes the IEC 62443 security-level gap as one factor and keeps the register lightweight, so standards supply the factors while the register produces the ranking.
+
+\subsection{Explainable Rule-Based Scoring versus Learned Risk Models}
+\label{sec:rel-explain}
+
+Transparent scoring has two reference points. CVSS expresses vulnerability severity as a 0--10 score with Base, Temporal, and Environmental groups and a vector recording the values used \cite{mell2007common}. EPSS estimates the probability of exploitation in the wild within 12 months using a data-driven model \cite{jacobs2021exploit}. Both are vulnerability-level metrics; Cheng et al. show that aggregating CVSS base scores can lose the semantics of individual scores \cite{cheng2012aggregating}.
+
+Rule-based systems make their logic explicit. Abdymanapov et al. propose a hierarchical fuzzy expert system for information security risk assessment, applied to learning management systems \cite{abdymanapov2021fuzzy}. Membership functions and rule weights are still parameters that need justification, and the assessment is organization-specific rather than asset-type-aware.
+
+Learned models trade transparency for flexibility. Bilgin et al. predict vulnerable code fragments from source code using machine learning over abstract syntax trees, trained on a large labeled dataset \cite{bilgin2020vulnerability}. Such models can capture feature interactions but need representative training data, and any explanation is reconstructed after the fact; surveys of explainable AI in cybersecurity note that transparency and explanation robustness remain open concerns \cite{capuano2022explainable}. Threat catalogs such as MITRE ATT\&CK for ICS and the CISA KEV list supply technique and exploitation evidence \cite{mitre2020attackics,cisa2021kev}, but they are not scoring functions.
+
+What remains missing is a scorer that is simultaneously asset-type-aware and intrinsic, whose explanation is the derivation rather than a post-hoc approximation. Our scorer fills that role with seven binary likelihood indicators and a base-score table, and it stores the factor map with the entry. The cost is expert-set, uncalibrated weights (Section~\ref{sec:discussion}).
+
+\section{Asset and Threat Model}
+\label{sec:model}
+
+\subsection{Assets and Register Records}
+\label{sec:model-assets}
+
+The unit of analysis is an OT asset $a$ with type $\tau(a)$; criticality $\kappa(a)\in\{\text{low},\dots,\text{critical}\}$; Purdue level $p(a)\in\{0,\dots,5\}$; connectivity degree $n(a)$; remote-reachability and unattended-mode flags $r(a),u(a)\in\{0,1\}$; and security-level gap $g(a)\ge 0$, the difference between target and assessed IEC~62443 levels. Its matched vulnerabilities give a maximum CVSS base score $c(a)\in[0,10]$ and a count of CISA KEV matches $k(a)\ge 0$. Table~\ref{tab:assets} lists the seeded inventory: eleven device types across 41 assets, realising the seven required classes---PLC, RTU, HMI, IED, server, sensor, and network, the last comprising switches, firewalls, and gateways.
+
+An entry stores the inherent pair $(L,I)$ and score $S$; an optional residual pair $(L_r,I_r)$ and score $S_r$; a treatment drawn from mitigate, accept, transfer, and avoid; status, due date, and owner; the factor maps $\mathbf{f}_L,\mathbf{f}_I$ that produced each suggestion, persisted verbatim; and an \texttt{overridden\_by} field naming the analyst who replaced a value. Inherent and residual values coexist.
+
+\subsection{Threat Context}
+\label{sec:model-threats}
+
+The threat library is seeded from MITRE ATT\&CK for ICS techniques \cite{mitre2020attackics}: records are technique-level, not actor-level. Vulnerability evidence is kept in two signals, because they answer different questions: the maximum CVSS base score \cite{mell2007common} describes potential consequence, while CISA KEV membership \cite{cisa2021kev} records whether exploitation has been observed. Both are vulnerability-level, and lifting them to the asset through the matched CVE set is a choice rather than a neutral operation; we take the maximum, at the cost of ignoring chains in which moderate defects compose into a severe path. The security-level gap compares an asset's required level for its zone with its assessed level \cite{iec2009ts62443,nist2023sp80082}, and remote access is split into reachability and mode because an interactive session and an always-on gateway are different exposures.
+
+\subsection{Scope and Assumptions}
+\label{sec:model-scope}
+
+The model covers per-asset likelihood and impact on a bounded ordinal scale and the record that carries them, not attacker capability, zone-and-conduit design, control selection, or the security of the register application itself (Section~\ref{sec:discussion}). Three assumptions bound the claims: factor values are trusted unvalidated; the weights are expert-set constants, not fitted parameters; and the scale is ordinal, so 20 ranks above 15 but is not a third worse.
+
+\begin{table}[!t]
+\centering
+\caption{Seeded asset inventory and the impact base score $b(\tau)$ per device type; 41 assets in total. Switches, firewalls, and gateways constitute the required network class.}
+\label{tab:assets}
+\begin{tabular}{@{}llr@{\hspace{1.2em}}llr@{}}
+\toprule
+Type & $b(\tau)$ & Assets & Type & $b(\tau)$ & Assets \\
+\midrule
+PLC      & 4 & 8 & Sensor   & 2 & 6 \\
+RTU      & 4 & 3 & Switch   & 3 & 3 \\
+IED      & 4 & 3 & Firewall & 3 & 2 \\
+HMI      & 4 & 5 & Gateway  & 3 & 2 \\
+Eng.\ workstation & 4 & 1 & Actuator & 3 & 1 \\
+Server   & 4 & 7 &          &   &   \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Scoring Methodology}
+\label{sec:method}
+
+\subsection{Normalisation}
+\label{sec:method-notation}
+
+Scores are integers on a five-point scale, normalised by $\operatorname{clamp}_{1,5}(x)=\min(\max(x,1),5)$ so that no combination of factors leaves the scale. The ceiling is reached routinely: the raw likelihood sum can reach nine.
+
+\subsection{Likelihood}
+\label{sec:method-likelihood}
+
+For an asset $a$, the suggested likelihood is
+\begin{equation}
+\label{eq:likelihood}
+\begin{aligned}
+L(a)=\operatorname{clamp}_{1,5}\big(&1+2\,\mathbf{1}[k(a)\!\ge\!1]\\
+&+\mathbf{1}[c(a)\!\ge\!8.0]+\mathbf{1}[c(a)\!\ge\!9.0]\\
+&+\mathbf{1}[r(a)\!=\!1]+\mathbf{1}[r(a)u(a)\!=\!1]\\
+&+\mathbf{1}[n(a)\!\ge\!5]+\mathbf{1}[g(a)\!\ge\!1]\big),
+\end{aligned}
+\end{equation}
+where $\mathbf{1}[\cdot]$ returns one when its argument holds. A KEV match contributes two, because confirmed exploitation is stronger evidence than severity. The CVSS thresholds are nested, so a score of 9.5 adds two. Remote reachability adds one and unattended mode one more. Five or more connections add one, and a non-zero security gap adds one. The raw sum lies in $[1,9]$, and the function is monotone non-decreasing in every factor, so adding evidence never lowers a score---which is what makes a value defensible: the analyst can name the indicator that moved it. The persisted form is $L(a)=\operatorname{clamp}_{1,5}\big(1+\mathbf{w}_L^{\top}\mathbf{f}_L(a)\big)$ with $\mathbf{w}_L=(2,1,1,1,1,1,1)$ and $\mathbf{f}_L(a)\in\{0,1\}^7$; Table~\ref{tab:factors} lists the indicators.
+
+\subsection{Impact}
+\label{sec:method-impact}
+
+Impact starts from a device-type base score,
+\begin{equation}
+\label{eq:base}
+b(\tau)=
+\begin{cases}
+5 & \text{safety instrumented system},\\
+4 & \text{PLC, RTU, IED, relay},\\
+4 & \text{HMI, workstation, SCADA, historian, server},\\
+3 & \text{switch, router, firewall, gateway, other},\\
+2 & \text{sensor},
+\end{cases}
+\end{equation}
+and is adjusted by two context bonuses,
+\begin{equation}
+\label{eq:impact}
+\begin{aligned}
+I(a)=\operatorname{clamp}_{1,5}\Big(&b(\tau(a))
++\mathbf{1}[\kappa(a)\!\in\!\{\text{high},\text{critical}\}]\\
+&+\mathbf{1}[p(a)\!\in\!\{0,1,2\}]\Big).
+\end{aligned}
+\end{equation}
+
+The base table encodes physical consequence, which is why a safety instrumented system takes five and a sensor two; the bonuses raise organisationally critical assets and Purdue levels zero to two, where a device acts directly on equipment. The raw value lies in $[2,7]$ and clamps to $[2,5]$, so the suggester can never emit an impact of one---a bound used in Section~\ref{sec:eval}.
+
+\begin{table}[!t]
+\centering
+\caption{Scoring factors. Likelihood indicators combine additively with the weights shown; impact uses the base score of Eq.~\ref{eq:base} plus two bonuses.}
+\label{tab:factors}
+\begin{tabular}{@{}lllr@{}}
+\toprule
+Id & Factor & Condition & Weight \\
+\midrule
+L1 & KEV match       & $k(a)\ge 1$                     & $+2$ \\
+L2 & CVSS high       & $c(a)\ge 8.0$                   & $+1$ \\
+L3 & CVSS critical   & $c(a)\ge 9.0$                   & $+1$ \\
+L4 & Remote access   & $r(a)=1$                        & $+1$ \\
+L5 & Unattended mode & $r(a)u(a)=1$                    & $+1$ \\
+L6 & Connectivity    & $n(a)\ge 5$                     & $+1$ \\
+L7 & Security gap    & $g(a)\ge 1$                     & $+1$ \\
+\midrule
+I1 & Criticality     & $\kappa\in\{$high, critical$\}$ & $+1$ \\
+I2 & Purdue level    & $p(a)\in\{0,1,2\}$              & $+1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Inherent, Residual, and the Derivation Record}
+\label{sec:method-record}
+
+The inherent score multiplies the two dimensions, and a residual position is recorded after treatment:
+\begin{equation}
+\label{eq:inherent}
+S(a)=L(a)\cdot I(a)\in\{1,\dots,25\},\qquad
+S_r(a)=L_r(a)\cdot I_r(a),
+\end{equation}
+where the residual pair is entered by the analyst rather than suggested. Entries are summarised in four bands---low $[1,4]$, medium $[5,9]$, high $[10,14]$, critical $[15,25]$---a presentation device; the pair itself remains the record of account.
+
+The audit object is the evaluation trace. Writing $\mathbf{f}_I(a)$ for the evaluated indicator pair of Eq.~\ref{eq:impact}, each suggestion produces
+\begin{equation}
+\label{eq:record}
+\mathcal{R}(a)=\big\langle a,\ \mathbf{f}_L(a),\ \mathbf{f}_I(a),\ L(a),\ I(a),\ S(a)\big\rangle,
+\end{equation}
+written beside the entry by the caller. Because the weight vectors and the base table are fixed and the indicators are binary, a reviewer holding $\mathcal{R}(a)$ can recompute $L(a)$ and $I(a)$ without the application, the database, or a model: the explanation is the derivation.
+
+\section{System Architecture and Implementation}
+\label{sec:impl}
+
+\subsection{Services and Data Model}
+\label{sec:impl-services}
+
+The stack has three services: a Vue~3 frontend with PrimeVue; a Python~3.11 backend on FastAPI, SQLAlchemy~2, and Uvicorn; and PostgreSQL~15 with Alembic migrations. One compose file starts all three, and the backend applies pending migrations at start-up, so an empty volume reaches a working system without manual steps. Factor maps are stored as JSONB in \texttt{l\_inputs} and \texttt{i\_inputs}, so an entry retains the dictionary that produced its suggestion. Three read endpoints are measured: summary aggregates counts by band, treatment, and status, matrix returns the $5\times5$ grid, and list returns full rows.
+
+\subsection{Scoring, Override, and Reassessment Paths}
+\label{sec:impl-pure}
+
+The scoring module imports no ORM types and opens no connections; each function takes a plain dictionary and returns the score with the map that produced it. Because the map is computed in the same call as the score and written in the same transaction, the two cannot diverge through a later read. The suggestion endpoint is the only path that writes a map. An override keeps the suggested score and map and attributes the replacement through \texttt{overridden\_by}, so an audit can reconstruct a disagreement. A reassessment endpoint re-runs the functions when an asset changes, and a separate module estimates blast radius over the dependency graph as an attribute rather than in the score; both are implemented but not evaluated.
+
+\section{Evaluation}
+\label{sec:eval}
+
+\subsection{Setup}
+\label{sec:eval-setup}
+
+The dataset comes from the application's seed scripts: 41 assets, 90 risk entries, the types of Table~\ref{tab:assets}, and an ATT\&CK-seeded threat library. No production plant data was used and all values are synthetic. The stack ran on one Windows~11 workstation with Docker Desktop, with all latency measured over loopback HTTP. No comparative baseline was run, so each result characterises this artefact rather than its merit relative to another.
+
+\subsection{Coverage and Score Distributions}
+\label{sec:eval-scores}
+
+All seven required classes are present. The register spans the full inherent range---minimum 1, maximum 25, mean 9.69 over 90 entries. Fig.~\ref{fig:bands} shows the bands and the two means. The bands are uneven (15 low, 37 medium, 14 high, 24 critical); the skew toward critical is a property of the seed, which deliberately concentrates on exposed, network-connected controllers, not a prevalence estimate.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_inherent_score_band_distribution.png}
+\caption{Inherent-score distribution over the 90 seeded entries. Left: band counts (low 1--4, 15; medium 5--9, 37; high 10--14, 14; critical 15--25, 24). Right: mean inherent score 9.69 over 90 entries beside mean residual score 4.90 over the 39 entries carrying a residual pair; the residual mean uses the smaller subset and is not a before-and-after comparison.}
+\label{fig:bands}
+\end{figure}
+
+Fig.~\ref{fig:li} gives the marginals: likelihood counts 24, 13, 22, 23, 8 and impact counts 6, 11, 23, 22, 28. Fifty of the 90 impact values sit at four or five, consistent with a base of four for controller-class assets plus a Purdue bonus. The marginals also expose entries the suggester cannot have produced: the minimum base score is two, so an impact of one is unreachable, yet six entries carry it. The 18 rule-level and 6 additional scoring tests pass, including the clamp boundary, exercised with synthetic assets carrying six simultaneous likelihood-increasing factors.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_likelihood_impact_distribution.png}
+\caption{Likelihood and impact distributions over the 90 seeded entries. Likelihood counts are 24, 13, 22, 23 and 8 for values 1 to 5; impact counts are 6, 11, 23, 22 and 28. Fifty of the 90 impact values fall at 4 or 5. The distributions describe the synthetic seed and are not calibrated against observed incident frequency.}
+\label{fig:li}
+\end{figure}
+
+\subsection{Auditability Coverage}
+\label{sec:eval-audit}
+
+Fig.~\ref{fig:audit} reports the auditable fields. Due dates are complete on all 90 entries; a residual pair is present on 39, threat linkage on 30, and stored likelihood and impact maps on 20 each; recorded overrides appear on none. The 20-entry map count is a seeding artefact, not a schema limit: 70 entries were written directly by the demonstration seed extension, while the 20 that passed through the suggestion endpoint carry their maps. Recomputability is therefore a capability demonstrated on 20 entries, not a property observed on 90: audit coverage in a deployment depends on disciplined use of the suggestion endpoint, not on the schema alone. The absence of overrides has the same character: the path is implemented and unit-tested but never exercised, so nothing here measures analyst disagreement.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_auditability_field_coverage.png}
+\caption{Coverage of auditability fields over the 90 seeded entries, as counts and share of register: stored likelihood and impact factor maps 20 each, residual pair 39, threat linkage 30, due date 90, recorded analyst overrides none. The 20-entry map count is a seeding artefact: 70 entries came from the demonstration seed extension rather than the suggestion endpoint, while the schema supports a map for every entry.}
+\label{fig:audit}
+\end{figure}
+
+\subsection{Endpoint Latency}
+\label{sec:eval-latency}
+
+Fig.~\ref{fig:latency} reports the read path: summary 16.1~ms at the median and 19.5~ms at the 95th percentile (min 13.9, max 20.0); matrix fastest at 8.5 and 10.7~ms; list slowest at 30.8 and 42.6~ms. The ordering follows the work each endpoint does. These figures characterise loopback behaviour at 90 entries with no concurrent load: database, backend, and client share a host, so they bound neither throughput nor tail latency. The stack started from an empty volume, applied all migrations, and seeded without manual steps; the 49 frontend tests pass. Table~\ref{tab:register} collects the band and treatment counts; statuses split into 38 open, 18 in progress, 14 closed, 12 mitigated, and 8 accepted.
+
+\begin{table}[!t]
+\centering
+\caption{Register composition over the 90 seeded entries: inherent band and treatment.}
+\label{tab:register}
+\begin{tabular}{@{}lrlr@{}}
+\toprule
+Inherent band & Entries & Treatment & Entries \\
+\midrule
+Low (1--4)        & 15 & Mitigate & 57 \\
+Medium (5--9)     & 37 & Accept   & 15 \\
+High (10--14)     & 14 & Transfer & 11 \\
+Critical (15--25) & 24 & Avoid    &  7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_endpoint_latency_median_p95.png}
+\caption{Median and 95th-percentile HTTP latency for the three read endpoints over 30 sequential loopback requests each: summary 16.1 and 19.5~ms (min 13.9, max 20.0), matrix 8.5 and 10.7~ms, list 30.8 and 42.6~ms. Measured on one Windows~11 host with 90 entries and no concurrent load, so they characterize loopback behaviour, not production scalability.}
+\label{fig:latency}
+\end{figure}
+
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\subsection{What the Evidence Supports}
+\label{sec:disc-supported}
+
+The evidence supports four statements: the rules cover all seven required classes and stay inside the scale, including at the clamp boundary; the schema carries every auditability field the requirements name; the read path answers in tens of milliseconds at this scale; and the stack reaches a seeded state from an empty volume. Nothing here supports an accuracy, superiority, or scalability claim.
+
+\subsection{Threats to Validity}
+\label{sec:disc-validity}
+
+\emph{No baseline} is the largest limitation: the weights cannot be defended as producing a better ordering than an expert's, and a reviewer preferring different weights cannot be answered with data.
+
+\emph{Synthetic data.} Every distribution in Section~\ref{sec:eval} is a property of a seed chosen to concentrate on exposed controllers, not an estimate of prevalence in a real plant.
+
+\emph{Partial maps.} Twenty of 90 entries carry stored maps; the schema supports all of them, but the demonstration does not show a register in which every row is recomputable.
+
+\emph{Zero overrides} in the seed: the override path is unit-tested but never exercised, so analyst agreement, disagreement, and inter-rater reliability remain unmeasured.
+
+\emph{Uncalibrated weights.} The KEV weight, the five unit indicators, and the base table are expert-set; they were not compared with expert judgement, incident outcomes, or an alternative weighting, and no sensitivity analysis was run. An equally defensible table would produce a different ranking.
+
+\emph{Ordinal scale.} Risk matrices have limited resolution and can order risks inconsistently \cite{cox2008whats}, and ordinal schemes rest on judgments rarely made explicit \cite{hubbard2010problems}. The critical band spans 15 to 25, so a $3\times5$ and a $5\times5$ entry share a label; band counts are ordinal summaries.
+
+\emph{Aggregation.} A maximum over CVEs ignores composition, and CVSS aggregation is lossy \cite{cheng2012aggregating}: three chained moderate defects may matter more than one severe defect and never appear in $c(a)$.
+
+\emph{Latency scope.} Loopback, 30 sequential requests, 90 entries, one host, no concurrency: no bound on throughput or tail latency under load.
+
+\emph{Unevaluated features.} Blast radius and reassessment are engineering, not validated contributions.
+
+\emph{Availability.} The stack is reproducible from one compose file, which is the sense in which we call it open; we assert no public repository or licence.
+
+\subsection{The Register as a Sensitive Artefact}
+\label{sec:disc-sensitive}
+
+A register enumerates assets, vulnerabilities, reachability, and failed security levels, so it is itself a prioritised target list. The implementation evaluates no authentication or authorisation model and assumes deployment on a trusted network; we state this as an open gap and a precondition for operational use.
+
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+
+This paper described a compact, asset-type-aware scoring layer that replaces neither risk theory nor governance. Seven binary indicators combine severity, confirmed exploitation, remote-access mode, connectivity, and the security-level gap; a base table and two bonuses determine impact; both functions are pure, and each suggestion persists its factor map. The implementation was characterised on 41 assets and 90 entries covering all seven required classes, with scores inside the scale, complete due dates, and median endpoint latency of 8.5 to 30.8~ms over loopback.
+
+The contribution is transparency and coverage, not accuracy. With no baseline, synthetic data, maps on 20 of 90 entries, no overrides, and uncalibrated weights, the work ahead is a controlled comparison against expert elicitation and an IT register on the same assets, a calibration study with sensitivity analysis, a longitudinal deployment that generates the overrides this study lacks, evaluation of blast-radius propagation, an authentication and authorisation model before real plant data is held, and concurrency benchmarking beyond a single host.
+
+% all floats are placed above the bibliography; no float follows the references
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

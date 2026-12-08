@@ -1,0 +1,37 @@
+{
+  "paperId": "948283e36c643b746e464a812815c0342f37625e",
+  "externalIds": {
+    "MAG": "2730472565",
+    "DOI": "10.6028/NIST.IR.7435",
+    "CorpusId": 9985622
+  },
+  "title": "The Common Vulnerability Scoring System (CVSS) and its Applicability to Federal Agency Systems",
+  "venue": "",
+  "year": 2007,
+  "openAccessPdf": {
+    "url": "https://doi.org/10.6028/nist.ir.7435",
+    "status": "GOLD",
+    "license": "public-domain",
+    "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.6028/NIST.IR.7435?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.6028/NIST.IR.7435, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2007-08-30",
+  "journal": {
+    "name": "",
+    "volume": ""
+  },
+  "authors": [
+    {
+      "authorId": "152956203",
+      "name": "P. Mell"
+    },
+    {
+      "authorId": "2671627",
+      "name": "K. Scarfone"
+    },
+    {
+      "authorId": "2952105",
+      "name": "S. Romanosky"
+    }
+  ],
+  "abstract": "The Common Vulnerability Scoring System (CVSS) provides an open framework for communicating the characteristics and impacts of IT vulnerabilities. The National Vulnerability Database (NVD) provides specific CVSS scores for publicly known vulnerabilities. Federal agencies can use the Federal Information Processing Standards (FIPS) 199 security categories with the NVD CVSS scores to obtain impact scores that are tailored to each agency’s environment. CVSS consists of three groups: Base, Temporal and Environmental. Each group produces a numeric score ranging from 0.0 to 10.0, and a vector, a compressed textual representation that reflects the values used to derive the score. The Base group represents the intrinsic qualities of a vulnerability. The Temporal group reflects the characteristics of a vulnerability that change over time. The Environmental group represents the characteristics of a vulnerability that are unique to any user’s environment. CVSS enables IT managers, vulnerability bulletin providers, security vendors, application vendors and researchers to all benefit by adopting this common language of scoring IT vulnerabilities."
+}

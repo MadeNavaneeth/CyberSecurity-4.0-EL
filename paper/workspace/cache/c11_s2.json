@@ -1,0 +1,42 @@
+{
+  "paperId": "f637d67231012d68b29c3849c733bc97079016d7",
+  "externalIds": {
+    "DBLP": "journals/access/AbdygalievichMA21",
+    "DOI": "10.1109/ACCESS.2021.3129488",
+    "CorpusId": 244446608
+  },
+  "title": "Fuzzy expert system of information security risk assessment on the example of analysis Learning Management Systems",
+  "venue": "IEEE Access",
+  "year": 2021,
+  "openAccessPdf": {
+    "url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09622240.pdf",
+    "status": "GOLD",
+    "license": "CCBY",
+    "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACCESS.2021.3129488?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACCESS.2021.3129488, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": null,
+  "journal": {
+    "name": "IEEE Access",
+    "pages": "1-1",
+    "volume": "PP"
+  },
+  "authors": [
+    {
+      "authorId": "102947789",
+      "name": "S. Abdymanapov"
+    },
+    {
+      "authorId": "103361028",
+      "name": "M. Muratbekov"
+    },
+    {
+      "authorId": "2293642327",
+      "name": "S. Altynbek"
+    },
+    {
+      "authorId": "3390544",
+      "name": "A. Barlybayev"
+    }
+  ],
+  "abstract": "The rapid development and application of new digital technologies has, on the one hand, opened up new opportunities for more efficient management of technological and business processes. On the other hand, this leads to a significant increase in security threats, increasing the vulnerability of businesses and organisations to cybercriminals. In recent years, the rapid growth of incidents of various kinds has shown that traditional approaches to information security (IS) are insufficient. Consequently, software product information security risk assessment has become an important task for most organisations. Several models have been proposed to help different enterprises deal with the challenges of building information security. This paper proposes a new hierarchical structured model for information security risk assessment using fuzzy logic. A new method for information security risk assessment of software is also described using the example of automated control systems or enterprise resource planning (ERP) systems (using learning management systems as an example). The proposed new risk assessment model has been software implemented using fuzzy logic in the form of 15 fuzzy machines. In a series of experiments, we have scrutinised the information security risk assessment of various software products. The proposed method should solve the problem of flexible risk assessment."
+}

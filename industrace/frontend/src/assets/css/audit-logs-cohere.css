@@ -1,0 +1,633 @@
+/* ============================================================
+   Cohere design language — Audit Logs page (/audit-logs)
+   ------------------------------------------------------------
+   Wave G: scoped by the `.cohere-audit` wrapper class on the
+   page root (see AuditLogs.vue). Unscoped by design so it can
+   reach the PrimeVue/BaseDataTable DOM. Every selector is
+   prefixed with `.cohere-audit`, so nothing here leaks into
+   the rest of the app.
+
+   Flat only: no gradients, no drop shadows. Hairlines and
+   surface shifts (canvas / white / stone) do the structural
+   work. Reuses the Wave A tokens from static/cohere-global.css
+   (--near-black, --stone, --hairline, --ink, --muted, --blue,
+   --green, --amber, --red, --cg-display, --cg-mono, --cg-focus …).
+
+   Severity color appears only where a Tag is actually rendered
+   (timeline view + details dialog): create = green, delete = red,
+   login/soft-delete = warning amber, everything else = ink. The
+   table's action column renders raw text (see 5.5).
+   ============================================================ */
+
+/* ---------- 1 · Page frame ---------- */
+.audit-logs-page.cohere-audit {
+  padding: 1.25rem 1.5rem 2.25rem;
+  color: var(--ink);
+}
+
+/* ---------- 2 · Masthead (Wave B/C/E pattern, 2px ink rule) ---------- */
+.cohere-audit .cohere-masthead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 2.5rem;
+  flex-wrap: wrap;
+  padding: 0.5rem 0 1.5rem;
+  border-bottom: 2px solid var(--near-black);
+}
+
+.cohere-audit .cohere-masthead-copy {
+  min-width: 0;
+}
+
+.cohere-audit .cohere-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.9rem;
+  font-family: var(--cg-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+}
+
+.cohere-audit .cohere-kicker-mark {
+  width: 0.55rem;
+  height: 0.55rem;
+  background: var(--coral);
+  flex-shrink: 0;
+}
+
+.cohere-audit .cohere-masthead-title {
+  margin: 0;
+  font-family: var(--cg-display);
+  font-size: clamp(2.4rem, 5.2vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.cohere-audit .cohere-masthead-sub {
+  margin: 0.8rem 0 0;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: var(--muted);
+  max-width: 58ch;
+}
+
+.cohere-audit .cohere-masthead-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  flex-wrap: wrap;
+  padding-bottom: 0.3rem;
+}
+
+/* 2.1 Export — underlined text action; Timeline — outline pill */
+.cohere-audit .cohere-btn-text.p-button {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 0.35rem 0.15rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--muted);
+}
+.cohere-audit .cohere-btn-text.p-button:enabled:hover {
+  background: transparent;
+  color: var(--blue);
+  text-decoration-color: currentColor;
+}
+
+.cohere-audit .cohere-btn-outline.p-button {
+  background: transparent;
+  border: 1px solid var(--near-black);
+  color: var(--ink);
+  border-radius: 9999px;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.cohere-audit .cohere-btn-outline.p-button:enabled:hover {
+  background: var(--stone);
+  border-color: var(--near-black);
+  color: var(--ink);
+}
+
+/* ---------- 3 · Editorial filter bar ----------
+   Flat canvas (no panel), hairline dividers between control
+   groups, mono uppercase mini-labels above each control. */
+.cohere-audit .filters-section {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--hairline);
+  border-radius: 0;
+  padding: 0.35rem 0 1.1rem;
+  margin-bottom: 1.15rem;
+}
+
+.cohere-audit .filters-base {
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  flex-wrap: wrap;
+  row-gap: 0.9rem;
+}
+
+.cohere-audit .cohere-filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+  position: relative;
+  padding: 0 1.1rem;
+}
+.cohere-audit .cohere-filter-field:first-child {
+  padding-left: 0;
+}
+/* Hairline divider between control groups (hidden once wrapped) */
+.cohere-audit .cohere-filter-field + .cohere-filter-field::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.35rem;
+  bottom: 0.35rem;
+  width: 1px;
+  background: var(--hairline);
+}
+
+.cohere-audit .cohere-filter-label {
+  font-family: var(--cg-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Inputs already get white fill + violet focus + 8px radius from
+   Wave A — only sizing is tuned for the editorial bar */
+.cohere-audit .filters-base .p-dropdown {
+  min-width: 150px;
+}
+.cohere-audit .filters-base .p-calendar {
+  min-width: 210px;
+}
+
+/* Filter actions — Search = ink pill (the view's one primary),
+   Clear filters = underlined text action */
+.cohere-audit .filter-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.95rem;
+}
+
+.cohere-audit .cohere-btn-ink.p-button {
+  background: var(--near-black);
+  border: 1px solid var(--near-black);
+  color: #ffffff;
+  border-radius: 9999px;
+  padding: 0.52rem 1.2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.cohere-audit .cohere-btn-ink.p-button:enabled:hover {
+  background: var(--cohere-black);
+  border-color: var(--cohere-black);
+  color: #ffffff;
+}
+
+.cohere-audit .cohere-clear.p-button {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 0.35rem 0.15rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--muted);
+}
+.cohere-audit .cohere-clear.p-button:enabled:hover {
+  background: transparent;
+  color: var(--blue);
+  text-decoration-color: currentColor;
+}
+
+/* ---------- 4 · Timeline view (editorial ledger rows) ---------- */
+.cohere-audit .timeline-view {
+  margin-bottom: 1.5rem;
+}
+
+.cohere-audit .timeline-view .timeline-heading {
+  margin: 0 0 1rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--hairline);
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.cohere-audit .timeline-container {
+  position: relative;
+  padding-left: 2.25rem;
+}
+
+.cohere-audit .timeline-container::before {
+  content: '';
+  position: absolute;
+  left: 0.78rem;
+  top: 0.25rem;
+  bottom: 0.25rem;
+  width: 1px;
+  background: var(--hairline);
+}
+
+.cohere-audit .timeline-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 0;
+}
+
+/* Flat near-black marker — color semantics live in the Tag */
+.cohere-audit .timeline-marker {
+  position: absolute;
+  left: -2.25rem;
+  top: 0.85rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 9999px;
+  background: var(--near-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 0.68rem;
+}
+
+.cohere-audit .timeline-content {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--hairline);
+  border-radius: 0;
+  padding: 0.8rem 0.25rem 0.9rem 0.75rem;
+  margin-left: 0;
+}
+
+.cohere-audit .timeline-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.4rem;
+}
+
+.cohere-audit .timeline-time {
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
+.cohere-audit .timeline-user {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.cohere-audit .timeline-description {
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #3f3f46;
+}
+
+.cohere-audit .timeline-entity {
+  margin-top: 0.35rem;
+}
+
+/* ---------- 5 · Research table ----------
+   (thead mono uppercase + 2px ink rule, tbody hairlines,
+    hover #f1f5ff, no zebra — all handled by Wave A) */
+
+/* 5.1 Wide tables scroll inside their own wrapper on small screens */
+.cohere-audit .p-datatable-wrapper {
+  overflow-x: auto;
+}
+
+/* 5.2 Header cell row — quiet, no gridline noise (Wave A + this page) */
+.cohere-audit .p-datatable .p-datatable-header {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--hairline);
+  border-radius: 0;
+  padding: 0.5rem 0.25rem 0.75rem;
+}
+/* Column-selector / search chrome stays quiet ghost */
+.cohere-audit .p-datatable .p-datatable-header .p-button {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--muted);
+  box-shadow: none;
+  border-radius: 8px;
+}
+.cohere-audit .p-datatable .p-datatable-header .p-button:enabled:hover {
+  background: var(--stone);
+  border-color: var(--hairline);
+  color: var(--ink);
+}
+
+/* 5.3 Timestamp — muted mono, right-aligned (col class on Column).
+   NOTE: the #body-timestamp slot is never forwarded by
+   BaseDataTable for this field, so the raw ISO value renders;
+   style the cell itself, not an inner span. */
+.cohere-audit td.audit-col-time,
+.cohere-audit th.audit-col-time {
+  text-align: right;
+}
+.cohere-audit th.audit-col-time .p-column-header-content {
+  justify-content: flex-end;
+}
+.cohere-audit .p-datatable td.audit-col-time {
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* 5.4 Actor — ink */
+.cohere-audit .p-datatable td.audit-col-user {
+  color: var(--ink);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* 5.5 Action + Entity — mono uppercase.
+   NOTE: the #body-action / #body-entity slots are not forwarded
+   by BaseDataTable, so the raw lowercase values render; the Tag
+   chips below only apply where a Tag is actually rendered (the
+   timeline view and the details dialog). */
+.cohere-audit .p-datatable td.audit-col-action,
+.cohere-audit .p-datatable td.audit-col-entity {
+  font-family: var(--cg-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: none;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+/* Severity outline tags (timeline + details dialog): info
+   severity neutralized to ink; Wave A carries green/red/amber */
+.cohere-audit .p-datatable .p-tag,
+.cohere-audit .timeline-view .p-tag {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.cohere-audit .p-tag.p-tag-info {
+  color: var(--ink);
+  border-color: var(--hairline);
+}
+
+/* 5.6 Description — quieter body copy */
+.cohere-audit .p-datatable td.audit-col-description {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #3f3f46;
+}
+
+/* 5.7 Row action buttons — quiet ghost icon buttons */
+.cohere-audit .p-datatable td .p-button-icon-only.p-button {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  border-radius: 8px;
+  width: 2.1rem;
+  height: 2.1rem;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.cohere-audit .p-datatable td .p-button-icon-only.p-button:enabled:hover {
+  background: var(--folio-paper-sunk);
+  color: var(--ink);
+}
+.cohere-audit .p-datatable td .p-button-icon-only.p-button-info:enabled:hover {
+  background: #eef4fe;
+  color: var(--blue);
+}
+
+/* ---------- 6 · Empty state — stone panel + mono caption ----------
+   BaseDataTable forwards no #empty slot, so the caption is injected
+   via CSS content, localized off the html[lang] attribute the app
+   maintains (loader-final.js → applyDocumentLang). en is the
+   default; it is the only other locale. */
+.cohere-audit .p-datatable .p-datatable-emptymessage > td {
+  background: var(--stone);
+  padding: 2.5rem 1.5rem !important;
+  text-align: center;
+  border-bottom: none !important;
+}
+.cohere-audit .p-datatable .p-datatable-emptymessage > td::after {
+  content: 'NO AUDIT ENTRIES';
+  display: inline-block;
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+}
+:root[lang='it'] .cohere-audit .p-datatable .p-datatable-emptymessage > td::after {
+  content: 'NESSUNA VOCE DI AUDIT';
+}
+
+/* ---------- 7 · Meta strip — paginator as mono text row ---------- */
+.cohere-audit .p-datatable .p-paginator {
+  background: transparent;
+  border-top: 1px solid var(--hairline);
+  border-radius: 0;
+}
+.cohere-audit .p-paginator .p-paginator-current,
+.cohere-audit .p-paginator .p-paginator-rpp-options,
+.cohere-audit .p-paginator .p-dropdown-label {
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- 8 · Details dialog — flat ledger panels ---------- */
+.cohere-audit .audit-details {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.cohere-audit .detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .cohere-audit .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cohere-audit .detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cohere-audit .detail-item .detail-label {
+  font-family: var(--cg-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+}
+
+.cohere-audit .detail-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.cohere-audit .data-changes {
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--hairline);
+  padding-top: 1rem;
+}
+
+.cohere-audit .data-changes h4 {
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--hairline);
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.cohere-audit .data-changes h5 {
+  margin: 0 0 0.4rem;
+  font-family: var(--cg-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+.cohere-audit .data-changes .text-red-600 {
+  color: var(--red) !important;
+}
+.cohere-audit .data-changes .text-green-600 {
+  color: var(--green) !important;
+}
+
+.cohere-audit .json-viewer {
+  background: var(--stone);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.cohere-audit .json-viewer pre {
+  margin: 0;
+  font-family: var(--cg-mono);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+/* ---------- 9 · Responsive ---------- */
+@media (max-width: 1100px) {
+  .cohere-audit .cohere-filter-field {
+    padding: 0;
+  }
+  .cohere-audit .cohere-filter-field + .cohere-filter-field::before {
+    display: none;
+  }
+  .cohere-audit .filters-base {
+    gap: 0.75rem 1rem;
+  }
+  .cohere-audit .filters-base .p-calendar,
+  .cohere-audit .filters-base .p-dropdown {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .audit-logs-page.cohere-audit {
+    padding: 1rem 1rem 1.75rem;
+  }
+  .cohere-audit .cohere-masthead {
+    padding-bottom: 1.15rem;
+  }
+  .cohere-audit .cohere-masthead-title {
+    font-size: clamp(2.05rem, 9vw, 2.6rem);
+  }
+  .cohere-audit .cohere-masthead-actions {
+    width: 100%;
+    padding-bottom: 0;
+  }
+  .cohere-audit .filters-base {
+    flex-direction: column;
+    align-items: stretch;
+    row-gap: 0.85rem;
+  }
+  .cohere-audit .filters-base .p-calendar,
+  .cohere-audit .filters-base .p-dropdown,
+  .cohere-audit .filters-base .p-inputtext {
+    width: 100%;
+  }
+  .cohere-audit .filter-actions {
+    flex-wrap: wrap;
+  }
+  .cohere-audit .timeline-container {
+    padding-left: 1.75rem;
+  }
+  .cohere-audit .timeline-marker {
+    left: -1.75rem;
+    width: 1.35rem;
+    height: 1.35rem;
+    font-size: 0.6rem;
+    top: 0.95rem;
+  }
+  .cohere-audit .timeline-container::before {
+    left: 0.66rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cohere-audit .p-datatable td .p-button-icon-only.p-button {
+    transition: none;
+  }
+}

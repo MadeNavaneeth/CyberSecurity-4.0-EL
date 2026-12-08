@@ -1,0 +1,641 @@
+{
+  "id": "https://openalex.org/W4385562826",
+  "doi": "https://doi.org/10.6028/nist.cswp.29",
+  "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+  "display_name": "The NIST Cybersecurity Framework (CSF) 2.0",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-02-26",
+  "publication_date_precision": "day",
+  "ids": {
+    "openalex": "https://openalex.org/W4385562826",
+    "doi": "https://doi.org/10.6028/nist.cswp.29"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.6028/nist.cswp.29",
+    "doi": "https://doi.org/10.6028/nist.cswp.29",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.6028/nist.cswp.29",
+    "pdf_url": "https://doi.org/10.6028/nist.cswp.29",
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Institute of Standards and Technology",
+    "raw_type": "report"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W4385562826"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "report",
+  "is_traditional": false,
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.6028/nist.cswp.29",
+    "any_repository_has_fulltext": false
+  },
+  "authorships": [],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": null,
+  "has_fulltext": true,
+  "cited_by_count": 1125,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": null,
+  "cited_by_percentile_year": {
+    "min": 99,
+    "max": 100
+  },
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10734",
+    "display_name": "Information and Cyber Security",
+    "score": 0.9970999956130981,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10734",
+      "display_name": "Information and Cyber Security",
+      "score": 0.9970999956130981,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11572",
+      "display_name": "Information Technology Governance and Strategy",
+      "score": 0.0010000000474974513,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1404",
+        "display_name": "Management Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T12221",
+      "display_name": "Cybersecurity and Cyber Warfare Studies",
+      "score": 0.000699999975040555,
+      "subfield": {
+        "id": "https://openalex.org/subfields/3320",
+        "display_name": "Political Science and International Relations"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/33",
+        "display_name": "Social Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/nist-cybersecurity-framework",
+      "display_name": "NIST Cybersecurity Framework",
+      "score": 0.902999997138977
+    },
+    {
+      "id": "https://openalex.org/keywords/cybersecurity-risk-management",
+      "display_name": "cyber risk management",
+      "score": 0.9079999923706055
+    },
+    {
+      "id": "https://openalex.org/keywords/cybersecurity-maturity",
+      "display_name": "cybersecurity maturity",
+      "score": 0.5559999942779541
+    },
+    {
+      "id": "https://openalex.org/keywords/risk-assessment",
+      "display_name": "risk assessment",
+      "score": 0.7160000205039978
+    },
+    {
+      "id": "https://openalex.org/keywords/risk-prioritization",
+      "display_name": "risk prioritization",
+      "score": 0.8629999756813049
+    },
+    {
+      "id": "https://openalex.org/keywords/cybersecurity-controls",
+      "display_name": "cybersecurity controls",
+      "score": 0.6990000009536743
+    },
+    {
+      "id": "https://openalex.org/keywords/cybersecurity-practices",
+      "display_name": "cybersecurity practices",
+      "score": 0.5460000038146973
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C111219384",
+      "wikidata": "https://www.wikidata.org/wiki/Q6954384",
+      "display_name": "NIST",
+      "level": 2,
+      "score": 0.9295713305473328
+    },
+    {
+      "id": "https://openalex.org/C38652104",
+      "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+      "display_name": "Computer security",
+      "level": 1,
+      "score": 0.6879844665527344
+    },
+    {
+      "id": "https://openalex.org/C101433766",
+      "wikidata": "https://www.wikidata.org/wiki/Q3543263",
+      "display_name": "Maturity (psychological)",
+      "level": 2,
+      "score": 0.6129560470581055
+    },
+    {
+      "id": "https://openalex.org/C2778137410",
+      "wikidata": "https://www.wikidata.org/wiki/Q2732820",
+      "display_name": "Government (linguistics)",
+      "level": 2,
+      "score": 0.5215865969657898
+    },
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.4397370219230652
+    },
+    {
+      "id": "https://openalex.org/C85890633",
+      "wikidata": "https://www.wikidata.org/wiki/Q929673",
+      "display_name": "Capability Maturity Model",
+      "level": 3,
+      "score": 0.4367372393608093
+    },
+    {
+      "id": "https://openalex.org/C144133560",
+      "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+      "display_name": "Business",
+      "level": 0,
+      "score": 0.4162575602531433
+    },
+    {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.12125107645988464
+    },
+    {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C41895202",
+      "wikidata": "https://www.wikidata.org/wiki/Q8162",
+      "display_name": "Linguistics",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C204321447",
+      "wikidata": "https://www.wikidata.org/wiki/Q30642",
+      "display_name": "Natural language processing",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C199360897",
+      "wikidata": "https://www.wikidata.org/wiki/Q9143",
+      "display_name": "Programming language",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C2777904410",
+      "wikidata": "https://www.wikidata.org/wiki/Q7397",
+      "display_name": "Software",
+      "level": 2,
+      "score": 0.0
+    }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+    {
+      "id": "doi:10.6028/nist.cswp.29",
+      "doi": "https://doi.org/10.6028/nist.cswp.29",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.6028/nist.cswp.29",
+      "pdf_url": "https://doi.org/10.6028/nist.cswp.29",
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "National Institute of Standards and Technology",
+      "raw_type": "report"
+    }
+  ],
+  "best_oa_location": {
+    "id": "doi:10.6028/nist.cswp.29",
+    "doi": "https://doi.org/10.6028/nist.cswp.29",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.6028/nist.cswp.29",
+    "pdf_url": "https://doi.org/10.6028/nist.cswp.29",
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Institute of Standards and Technology",
+    "raw_type": "report"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+    {
+      "id": "https://openalex.org/F4320332178",
+      "display_name": "National Institute of Standards and Technology",
+      "ror": "https://ror.org/05xpvk416"
+    },
+    {
+      "id": "https://openalex.org/F4320337573",
+      "display_name": "Information Technology Laboratory",
+      "ror": "https://ror.org/0440c3437"
+    }
+  ],
+  "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4385562826.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4385562826.grobid-xml"
+  },
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+    "https://openalex.org/W4385563080",
+    "https://openalex.org/W4404182963",
+    "https://openalex.org/W4391166849",
+    "https://openalex.org/W4404183043",
+    "https://openalex.org/W4404132341",
+    "https://openalex.org/W4404518988",
+    "https://openalex.org/W4408927048",
+    "https://openalex.org/W7204170157",
+    "https://openalex.org/W4399452334",
+    "https://openalex.org/W4399452754"
+  ],
+  "abstract_inverted_index": {
+    "The": [
+      0,
+      53
+    ],
+    "NIST": [
+      1
+    ],
+    "Cybersecurity": [
+      2
+    ],
+    "Framework": [
+      3
+    ],
+    "(CSF)": [
+      4
+    ],
+    "2.0": [
+      5,
+      88
+    ],
+    "provides": [
+      6
+    ],
+    "guidance": [
+      7,
+      71
+    ],
+    "to": [
+      8,
+      15,
+      43,
+      66,
+      80
+    ],
+    "industry,": [
+      9
+    ],
+    "government": [
+      10
+    ],
+    "agencies,": [
+      11
+    ],
+    "and": [
+      12,
+      48,
+      74,
+      89,
+      92
+    ],
+    "other": [
+      13
+    ],
+    "organizations": [
+      14
+    ],
+    "manage": [
+      16
+    ],
+    "cybersecurity": [
+      17,
+      25,
+      51
+    ],
+    "risks.": [
+      18
+    ],
+    "It": [
+      19
+    ],
+    "offers": [
+      20
+    ],
+    "a": [
+      21
+    ],
+    "taxonomy": [
+      22
+    ],
+    "of": [
+      23,
+      36,
+      95
+    ],
+    "high-level": [
+      24
+    ],
+    "outcomes": [
+      26,
+      59
+    ],
+    "that": [
+      27,
+      68,
+      76,
+      99
+    ],
+    "can": [
+      28,
+      101
+    ],
+    "be": [
+      29,
+      61,
+      78,
+      102
+    ],
+    "used": [
+      30,
+      79
+    ],
+    "by": [
+      31
+    ],
+    "any": [
+      32
+    ],
+    "organization": [
+      33
+    ],
+    "—": [
+      34,
+      42
+    ],
+    "regardless": [
+      35
+    ],
+    "its": [
+      37,
+      50,
+      90
+    ],
+    "size,": [
+      38
+    ],
+    "sector,": [
+      39
+    ],
+    "or": [
+      40
+    ],
+    "maturity": [
+      41
+    ],
+    "better": [
+      44
+    ],
+    "understand,": [
+      45
+    ],
+    "assess,": [
+      46
+    ],
+    "prioritize,": [
+      47
+    ],
+    "communicate": [
+      49
+    ],
+    "efforts.": [
+      52
+    ],
+    "CSF": [
+      54,
+      87
+    ],
+    "does": [
+      55
+    ],
+    "not": [
+      56
+    ],
+    "prescribe": [
+      57
+    ],
+    "how": [
+      58
+    ],
+    "should": [
+      60
+    ],
+    "achieved.": [
+      62
+    ],
+    "Rather,": [
+      63
+    ],
+    "it": [
+      64,
+      100
+    ],
+    "links": [
+      65
+    ],
+    "resources": [
+      67
+    ],
+    "provide": [
+      69
+    ],
+    "additional": [
+      70
+    ],
+    "on": [
+      72
+    ],
+    "practices": [
+      73
+    ],
+    "controls": [
+      75
+    ],
+    "could": [
+      77
+    ],
+    "achieve": [
+      81
+    ],
+    "those": [
+      82
+    ],
+    "outcomes.": [
+      83
+    ],
+    "This": [
+      84
+    ],
+    "document": [
+      85
+    ],
+    "explains": [
+      86
+    ],
+    "components": [
+      91
+    ],
+    "describes": [
+      93
+    ],
+    "some": [
+      94
+    ],
+    "the": [
+      96
+    ],
+    "many": [
+      97
+    ],
+    "ways": [
+      98
+    ],
+    "used.": [
+      103
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4385562826",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 838
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 219
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 60
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 1
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 1
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 3
+    },
+    {
+      "year": 2012,
+      "cited_by_count": 1
+    }
+  ],
+  "updated_date": "2026-12-07T08:38:52.554165",
+  "created_date": "2023-08-04T00:00:00"
+}

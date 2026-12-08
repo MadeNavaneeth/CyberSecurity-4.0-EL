@@ -1,0 +1,1363 @@
+{
+  "id": "https://openalex.org/W2619874920",
+  "doi": "https://doi.org/10.6028/nist.sp.800-82r3",
+  "title": "Guide to Industrial Control Systems (ICS) Security",
+  "display_name": "Guide to Industrial Control Systems (ICS) Security",
+  "alternate_titles": [],
+  "publication_year": 2015,
+  "publication_date": "2015-06-01",
+  "publication_date_precision": "month",
+  "ids": {
+    "openalex": "https://openalex.org/W2619874920",
+    "doi": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "mag": "2619874920"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.6028/nist.sp.800-82r3",
+    "doi": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "pdf_url": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Institute of Standards and Technology",
+    "raw_type": "report"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W2619874920"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "report",
+  "is_traditional": false,
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5070926143",
+        "display_name": "Keith A. Stouffer",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0003-1220-5487",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-1220-5487"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I1321296531",
+          "display_name": "National Institute of Standards and Technology",
+          "ror": "https://ror.org/05xpvk416",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I4210126846",
+          "display_name": "Information Technology Laboratory",
+          "ror": "https://ror.org/0440c3437",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Keith Stouffer",
+      "raw_affiliation_strings": [
+        "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-1220-5487",
+      "affiliations": [
+        {
+          "raw_affiliation_string": "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930",
+          "institution_ids": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5036182687",
+        "display_name": "Michael Pease",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-6489-2621",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-6489-2621"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I1321296531",
+          "display_name": "National Institute of Standards and Technology",
+          "ror": "https://ror.org/05xpvk416",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I4210126846",
+          "display_name": "Information Technology Laboratory",
+          "ror": "https://ror.org/0440c3437",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Michael Pease",
+      "raw_affiliation_strings": [
+        "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-6489-2621",
+      "affiliations": [
+        {
+          "raw_affiliation_string": "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930",
+          "institution_ids": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5026496522",
+        "display_name": "Chee Tang Chin",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-5488-8645",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-5488-8645"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I1321296531",
+          "display_name": "National Institute of Standards and Technology",
+          "ror": "https://ror.org/05xpvk416",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I4210126846",
+          "display_name": "Information Technology Laboratory",
+          "ror": "https://ror.org/0440c3437",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "CheeYee Tang",
+      "raw_affiliation_strings": [
+        "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-5488-8645",
+      "affiliations": [
+        {
+          "raw_affiliation_string": "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930",
+          "institution_ids": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5029793748",
+        "display_name": "Timothy Zimmerman",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0001-8451-0515",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-8451-0515"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I1321296531",
+          "display_name": "National Institute of Standards and Technology",
+          "ror": "https://ror.org/05xpvk416",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I4210126846",
+          "display_name": "Information Technology Laboratory",
+          "ror": "https://ror.org/0440c3437",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Timothy Zimmerman",
+      "raw_affiliation_strings": [
+        "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-8451-0515",
+      "affiliations": [
+        {
+          "raw_affiliation_string": "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930",
+          "institution_ids": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5016909110",
+        "display_name": "Victoria Yan Pillitteri",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-7446-7506",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-7446-7506"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I1321296531",
+          "display_name": "National Institute of Standards and Technology",
+          "ror": "https://ror.org/05xpvk416",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I4210126846",
+          "display_name": "Information Technology Laboratory",
+          "ror": "https://ror.org/0440c3437",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Victoria Pillitteri",
+      "raw_affiliation_strings": [
+        "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7446-7506",
+      "affiliations": [
+        {
+          "raw_affiliation_string": "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930",
+          "institution_ids": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5054093531",
+        "display_name": "Suzanne Lightman",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-5007-3887",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-5007-3887"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I1321296531",
+          "display_name": "National Institute of Standards and Technology",
+          "ror": "https://ror.org/05xpvk416",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065"
+          ]
+        },
+        {
+          "id": "https://openalex.org/I4210126846",
+          "display_name": "Information Technology Laboratory",
+          "ror": "https://ror.org/0440c3437",
+          "country_code": "US",
+          "type": "government",
+          "lineage": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I1343035065",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Suzanne Lightman",
+      "raw_affiliation_strings": [
+        "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-5007-3887",
+      "affiliations": [
+        {
+          "raw_affiliation_string": "National Institute of Standards and Technology Attn: Computer Security Division , Information Technology Laboratory 100 Bureau Drive (Mail Stop 8930) Gaithersburg , MD 20899-8930",
+          "institution_ids": [
+            "https://openalex.org/I1321296531",
+            "https://openalex.org/I4210126846"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5110763395",
+        "display_name": "Adam Hahn",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Adam Hahn",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5106412714",
+        "display_name": "Stephanie Saravia",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Stephanie Saravia",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5048065774",
+        "display_name": "Aslam Sherule",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-2003-3817",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-2003-3817"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Aslam Sherule",
+      "raw_affiliation_strings": [],
+      "raw_orcid": "https://orcid.org/0000-0002-2003-3817",
+      "affiliations": []
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5011847558",
+        "display_name": "Michael Thompson",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Michael Thompson",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": null,
+  "has_fulltext": true,
+  "cited_by_count": 2180,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": null,
+  "cited_by_percentile_year": {
+    "min": 99,
+    "max": 100
+  },
+  "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10917",
+    "display_name": "Smart Grid Security and Resilience",
+    "score": 0.5342000126838684,
+    "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10917",
+      "display_name": "Smart Grid Security and Resilience",
+      "score": 0.5342000126838684,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2207",
+        "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10734",
+      "display_name": "Information and Cyber Security",
+      "score": 0.3962000012397766,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1710",
+        "display_name": "Information Systems"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T13344",
+      "display_name": "Industrial Automation and Control Systems",
+      "score": 0.0203000009059906,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2207",
+        "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/industrial-control-systems",
+      "display_name": "industrial control systems",
+      "score": 0.8870000243186951
+    },
+    {
+      "id": "https://openalex.org/keywords/ics-security",
+      "display_name": "ICS security",
+      "score": 0.9549999833106995
+    },
+    {
+      "id": "https://openalex.org/keywords/cybersecurity",
+      "display_name": "cybersecurity",
+      "score": 0.47600001096725464
+    },
+    {
+      "id": "https://openalex.org/keywords/federal-information-security-management-act",
+      "display_name": "FISMA",
+      "score": 0.6579999923706055
+    },
+    {
+      "id": "https://openalex.org/keywords/federal-information-systems",
+      "display_name": "federal information systems",
+      "score": 0.5870000123977661
+    },
+    {
+      "id": "https://openalex.org/keywords/information-security-standards",
+      "display_name": "information security standards",
+      "score": 0.5360000133514404
+    },
+    {
+      "id": "https://openalex.org/keywords/critical-infrastructure-protection",
+      "display_name": "critical infrastructure protection",
+      "score": 0.5339999794960022
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C2775924081",
+      "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+      "display_name": "Control (management)",
+      "level": 2,
+      "score": 0.507897675037384
+    },
+    {
+      "id": "https://openalex.org/C40071531",
+      "wikidata": "https://www.wikidata.org/wiki/Q2513962",
+      "display_name": "Industrial control system",
+      "level": 3,
+      "score": 0.44003427028656006
+    },
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.41915377974510193
+    },
+    {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.06563401222229004
+    }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+    {
+      "id": "doi:10.6028/nist.sp.800-82r3",
+      "doi": "https://doi.org/10.6028/nist.sp.800-82r3",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.6028/nist.sp.800-82r3",
+      "pdf_url": "https://doi.org/10.6028/nist.sp.800-82r3",
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "National Institute of Standards and Technology",
+      "raw_type": "report"
+    },
+    {
+      "id": "doi:10.6028/nist.sp.800-82r2",
+      "doi": "https://doi.org/10.6028/nist.sp.800-82r2",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.6028/nist.sp.800-82r2",
+      "pdf_url": "https://doi.org/10.6028/nist.sp.800-82r2",
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "National Institute of Standards and Technology",
+      "raw_type": "report"
+    },
+    {
+      "id": "doi:10.6028/nist.sp.800-82r3.ipd",
+      "doi": "https://doi.org/10.6028/nist.sp.800-82r3.ipd",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.6028/nist.sp.800-82r3.ipd",
+      "pdf_url": "https://doi.org/10.6028/nist.sp.800-82r3.ipd",
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "posted-content"
+    }
+  ],
+  "best_oa_location": {
+    "id": "doi:10.6028/nist.sp.800-82r3",
+    "doi": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "pdf_url": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "National Institute of Standards and Technology",
+    "raw_type": "report"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+    {
+      "id": "https://openalex.org/F4320306078",
+      "display_name": "U.S. Department of Defense",
+      "ror": "https://ror.org/0447fe631"
+    },
+    {
+      "id": "https://openalex.org/F4320306110",
+      "display_name": "U.S. Department of Homeland Security",
+      "ror": "https://ror.org/00jyr0d86"
+    },
+    {
+      "id": "https://openalex.org/F4320308293",
+      "display_name": "U.S. Nuclear Regulatory Commission",
+      "ror": "https://ror.org/03nhmbj89"
+    },
+    {
+      "id": "https://openalex.org/F4320332161",
+      "display_name": "National Institutes of Health",
+      "ror": "https://ror.org/01cwqze88"
+    },
+    {
+      "id": "https://openalex.org/F4320332178",
+      "display_name": "National Institute of Standards and Technology",
+      "ror": "https://ror.org/05xpvk416"
+    },
+    {
+      "id": "https://openalex.org/F4320337573",
+      "display_name": "Information Technology Laboratory",
+      "ror": "https://ror.org/0440c3437"
+    },
+    {
+      "id": "https://openalex.org/F4320338290",
+      "display_name": "National Laboratory of the Rockies",
+      "ror": "https://ror.org/036266993"
+    }
+  ],
+  "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2619874920.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2619874920.grobid-xml"
+  },
+  "referenced_works_count": 76,
+  "referenced_works": [
+    "https://openalex.org/W199255154",
+    "https://openalex.org/W237573202",
+    "https://openalex.org/W609417443",
+    "https://openalex.org/W635420928",
+    "https://openalex.org/W650868181",
+    "https://openalex.org/W1595201491",
+    "https://openalex.org/W2113188272",
+    "https://openalex.org/W2168393938",
+    "https://openalex.org/W2241836009",
+    "https://openalex.org/W2278556049",
+    "https://openalex.org/W2587686732",
+    "https://openalex.org/W2611133825",
+    "https://openalex.org/W2615833242",
+    "https://openalex.org/W2617200927",
+    "https://openalex.org/W2617342586",
+    "https://openalex.org/W2617416222",
+    "https://openalex.org/W2617787249",
+    "https://openalex.org/W2617872846",
+    "https://openalex.org/W2617928660",
+    "https://openalex.org/W2618350904",
+    "https://openalex.org/W2618490554",
+    "https://openalex.org/W2618946148",
+    "https://openalex.org/W2619630761",
+    "https://openalex.org/W2619779390",
+    "https://openalex.org/W2620229640",
+    "https://openalex.org/W2620482464",
+    "https://openalex.org/W2624721792",
+    "https://openalex.org/W2625313884",
+    "https://openalex.org/W2625329361",
+    "https://openalex.org/W2626716678",
+    "https://openalex.org/W2626911297",
+    "https://openalex.org/W2641889561",
+    "https://openalex.org/W2670691739",
+    "https://openalex.org/W2726202436",
+    "https://openalex.org/W2726910570",
+    "https://openalex.org/W2732475303",
+    "https://openalex.org/W2744235660",
+    "https://openalex.org/W2760927723",
+    "https://openalex.org/W2789421101",
+    "https://openalex.org/W2789825598",
+    "https://openalex.org/W2790069426",
+    "https://openalex.org/W2790868216",
+    "https://openalex.org/W2791061415",
+    "https://openalex.org/W2792626313",
+    "https://openalex.org/W2794304098",
+    "https://openalex.org/W2892412031",
+    "https://openalex.org/W2892759841",
+    "https://openalex.org/W2895135048",
+    "https://openalex.org/W2896516490",
+    "https://openalex.org/W2946945292",
+    "https://openalex.org/W2947846882",
+    "https://openalex.org/W2976189582",
+    "https://openalex.org/W3023686371",
+    "https://openalex.org/W3085412016",
+    "https://openalex.org/W3157915803",
+    "https://openalex.org/W3214395631",
+    "https://openalex.org/W4206210804",
+    "https://openalex.org/W4207062481",
+    "https://openalex.org/W4214651586",
+    "https://openalex.org/W4214704132",
+    "https://openalex.org/W4214745194",
+    "https://openalex.org/W4229937553",
+    "https://openalex.org/W4231101783",
+    "https://openalex.org/W4232597839",
+    "https://openalex.org/W4234388477",
+    "https://openalex.org/W4236839279",
+    "https://openalex.org/W4239907196",
+    "https://openalex.org/W4241650197",
+    "https://openalex.org/W4244361872",
+    "https://openalex.org/W4246981980",
+    "https://openalex.org/W4248617782",
+    "https://openalex.org/W4285133156",
+    "https://openalex.org/W4300927181",
+    "https://openalex.org/W7099317269",
+    "https://openalex.org/W7100775658",
+    "https://openalex.org/W7100893856"
+  ],
+  "related_works": [
+    "https://openalex.org/W4256621493",
+    "https://openalex.org/W2892759841",
+    "https://openalex.org/W2892412031",
+    "https://openalex.org/W4246377012",
+    "https://openalex.org/W2657095061",
+    "https://openalex.org/W3124606978",
+    "https://openalex.org/W2789825598",
+    "https://openalex.org/W4205197389",
+    "https://openalex.org/W4206254186",
+    "https://openalex.org/W2670691739"
+  ],
+  "abstract_inverted_index": {
+    "This": [
+      0,
+      74,
+      178
+    ],
+    "publication": [
+      1,
+      126,
+      179
+    ],
+    "has": [
+      2
+    ],
+    "been": [
+      3
+    ],
+    "developed": [
+      4
+    ],
+    "by": [
+      5,
+      143,
+      183
+    ],
+    "NIST": [
+      6
+    ],
+    "to": [
+      7,
+      56,
+      130,
+      194
+    ],
+    "further": [
+      8
+    ],
+    "its": [
+      9
+    ],
+    "statutory": [
+      10,
+      149
+    ],
+    "responsibilities": [
+      11
+    ],
+    "under": [
+      12,
+      148
+    ],
+    "the": [
+      13,
+      61,
+      79,
+      82,
+      132,
+      144,
+      161,
+      165,
+      171,
+      197
+    ],
+    "Federal": [
+      14,
+      119
+    ],
+    "Information": [
+      15,
+      95,
+      121
+    ],
+    "Security": [
+      16,
+      117
+    ],
+    "Modernization": [
+      17
+    ],
+    "Act": [
+      18
+    ],
+    "(FISMA)": [
+      19
+    ],
+    "of": [
+      20,
+      64,
+      81,
+      84,
+      105,
+      118,
+      146,
+      164,
+      167,
+      170
+    ],
+    "2014,": [
+      21
+    ],
+    "44": [
+      22
+    ],
+    "U.S.C.": [
+      23
+    ],
+    "§": [
+      24
+    ],
+    "3541": [
+      25
+    ],
+    "et": [
+      26
+    ],
+    "seq.,": [
+      27
+    ],
+    "Public": [
+      28
+    ],
+    "Law": [
+      29
+    ],
+    "(P.L.)": [
+      30
+    ],
+    "113-283.NIST": [
+      31
+    ],
+    "is": [
+      32,
+      76,
+      110,
+      191
+    ],
+    "responsible": [
+      33
+    ],
+    "for": [
+      34,
+      44
+    ],
+    "developing": [
+      35
+    ],
+    "information": [
+      36,
+      46,
+      109
+    ],
+    "security": [
+      37,
+      58
+    ],
+    "standards": [
+      38,
+      50,
+      133
+    ],
+    "and": [
+      39,
+      51,
+      86,
+      134,
+      138,
+      190
+    ],
+    "guidelines,": [
+      40
+    ],
+    "including": [
+      41
+    ],
+    "minimum": [
+      42
+    ],
+    "requirements": [
+      43,
+      80
+    ],
+    "federal": [
+      45,
+      66,
+      141,
+      176
+    ],
+    "systems,": [
+      47
+    ],
+    "but": [
+      48
+    ],
+    "such": [
+      49,
+      72
+    ],
+    "guidelines": [
+      52,
+      135,
+      154
+    ],
+    "shall": [
+      53
+    ],
+    "not": [
+      54,
+      192
+    ],
+    "apply": [
+      55
+    ],
+    "national": [
+      57
+    ],
+    "systems": [
+      59
+    ],
+    "without": [
+      60
+    ],
+    "express": [
+      62
+    ],
+    "approval": [
+      63
+    ],
+    "appropriate": [
+      65
+    ],
+    "officials": [
+      67
+    ],
+    "exercising": [
+      68
+    ],
+    "policy": [
+      69
+    ],
+    "authority": [
+      70
+    ],
+    "over": [
+      71
+    ],
+    "systems.": [
+      73
+    ],
+    "guideline": [
+      75
+    ],
+    "consistent": [
+      77
+    ],
+    "with": [
+      78
+    ],
+    "Office": [
+      83
+    ],
+    "Management": [
+      85
+    ],
+    "Budget": [
+      87
+    ],
+    "(OMB)": [
+      88
+    ],
+    "Circular": [
+      89,
+      100,
+      113
+    ],
+    "A-130,": [
+      90,
+      101,
+      114
+    ],
+    "Section": [
+      91
+    ],
+    "8b(3),": [
+      92
+    ],
+    "Securing": [
+      93
+    ],
+    "Agency": [
+      94
+    ],
+    "Systems,": [
+      96
+    ],
+    "as": [
+      97,
+      157
+    ],
+    "analyzed": [
+      98
+    ],
+    "in": [
+      99,
+      112,
+      124,
+      196
+    ],
+    "Appendix": [
+      102,
+      115
+    ],
+    "IV:": [
+      103
+    ],
+    "Analysis": [
+      104
+    ],
+    "Key": [
+      106
+    ],
+    "Sections.": [
+      107
+    ],
+    "Supplemental": [
+      108
+    ],
+    "provided": [
+      111
+    ],
+    "III,": [
+      116
+    ],
+    "Automated": [
+      120
+    ],
+    "Resources.": [
+      122
+    ],
+    "Nothing": [
+      123
+    ],
+    "this": [
+      125
+    ],
+    "should": [
+      127,
+      152
+    ],
+    "be": [
+      128,
+      155,
+      181
+    ],
+    "taken": [
+      129
+    ],
+    "contradict": [
+      131
+    ],
+    "made": [
+      136
+    ],
+    "mandatory": [
+      137
+    ],
+    "binding": [
+      139
+    ],
+    "on": [
+      140,
+      186
+    ],
+    "agencies": [
+      142
+    ],
+    "Secretary": [
+      145,
+      166
+    ],
+    "Commerce": [
+      147
+    ],
+    "authority.": [
+      150
+    ],
+    "Nor": [
+      151
+    ],
+    "these": [
+      153
+    ],
+    "interpreted": [
+      156
+    ],
+    "altering": [
+      158
+    ],
+    "or": [
+      159,
+      173
+    ],
+    "superseding": [
+      160
+    ],
+    "existing": [
+      162
+    ],
+    "authorities": [
+      163
+    ],
+    "Commerce,": [
+      168
+    ],
+    "Director": [
+      169
+    ],
+    "OMB,": [
+      172
+    ],
+    "any": [
+      174
+    ],
+    "other": [
+      175
+    ],
+    "official.": [
+      177
+    ],
+    "may": [
+      180
+    ],
+    "used": [
+      182
+    ],
+    "nongovernmental": [
+      184
+    ],
+    "organizations": [
+      185
+    ],
+    "a": [
+      187
+    ],
+    "voluntary": [
+      188
+    ],
+    "basis": [
+      189
+    ],
+    "subject": [
+      193
+    ],
+    "copyright": [
+      195
+    ],
+    "United": [
+      198
+    ],
+    "States.": [
+      199
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2619874920",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 704
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 286
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 172
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 156
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 135
+    },
+    {
+      "year": 2021,
+      "cited_by_count": 139
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 136
+    },
+    {
+      "year": 2019,
+      "cited_by_count": 115
+    },
+    {
+      "year": 2018,
+      "cited_by_count": 110
+    },
+    {
+      "year": 2017,
+      "cited_by_count": 80
+    },
+    {
+      "year": 2016,
+      "cited_by_count": 56
+    },
+    {
+      "year": 2015,
+      "cited_by_count": 30
+    },
+    {
+      "year": 2014,
+      "cited_by_count": 21
+    },
+    {
+      "year": 2013,
+      "cited_by_count": 16
+    },
+    {
+      "year": 2012,
+      "cited_by_count": 9
+    }
+  ],
+  "updated_date": "2026-12-07T08:38:52.554165",
+  "created_date": "2017-06-05T00:00:00"
+}

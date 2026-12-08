@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.github
+*.log
+.DS_Store
+Dockerfile
+docker-compose*.yml
+.vscode
+.idea
+coverage
+cypress/videos
+cypress/screenshots

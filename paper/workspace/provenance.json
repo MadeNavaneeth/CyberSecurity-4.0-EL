@@ -1,0 +1,236 @@
+{
+  "pipeline": "PaperOrchestra Step 5 - content-refinement-agent",
+  "generated_at": "2026-12-08T14:53:59.573853+00:00",
+  "workspace": "D:\\Projects\\CyberSecurity 4.0 EL\\paper\\workspace",
+  "iteration_cap": 2,
+  "halted_because": "iteration cap reached (2)",
+  "best_iter": 2,
+  "promoted_from": "refinement/iter2/paper.tex",
+  "anti_leakage": "Reviews and revisions used only paper.tex and the provided workspace materials (experimental_log.md, conference_guidelines.md, research_brief.md, refs.bib, figures/captions.json, citation_pool.json). No external facts, no new citations, no new numbers.",
+  "gates": {
+    "gate_a_ai_failure_modes": "PASS",
+    "gate_b_claim_evidence": {
+      "status": "PASS",
+      "unsupported_count": 0,
+      "report": "claim_evidence_report.json"
+    },
+    "gate_c_research_brief": "READ"
+  },
+  "inputs": {
+    "draft": {
+      "sha256": "6721f0546ba6ae3ded0f094876230213c267c38e42a3530ff5f839223efd9b3b",
+      "bytes": 31234
+    },
+    "experimental_log": {
+      "sha256": "56fa7e2df01efdf2b3c172e6664bb2c762b0dd3e7ab32b854e0b59dbde9391ac",
+      "bytes": 4679
+    },
+    "conference_guidelines": {
+      "sha256": "cfd7ea092aa45001163a183b48fdc65dcce255abd6a284ca55dd5eb32d3a983c",
+      "bytes": 1004
+    },
+    "research_brief": {
+      "sha256": "ef4aea38f4c8e1b93da83f8bbd5e668e52cde817fadc864b9a775f2fb6ea51d9",
+      "bytes": 12227
+    },
+    "citation_pool": {
+      "sha256": "bd6835dd1d7a79c7da44cc25cce26454d5ac6887c1530ba4d31b4ea3a6716616",
+      "bytes": 54578
+    },
+    "claim_evidence_report": {
+      "sha256": "402cc82695f98b33e6aa7a7b521b8112d2957245afcc192326149b2e50d3ec9c",
+      "bytes": 1609
+    }
+  },
+  "outline": {
+    "sha256": "46fa38388bcd54dec626676eecf63e853f381a697d39a0ee48587718a1fee3b6",
+    "bytes": 32847
+  },
+  "refs_bib": {
+    "sha256": "16dd87e8e857820a4acf149151dfaa47355253c5bd1001ee69bcf91d6d1df5cb",
+    "bytes": 8727
+  },
+  "figures": {
+    "captions.json": {
+      "sha256": "7503b232e58e51147a676a8bedb511479ecfcf60dcaa1bbc57755a23e6d4cfaf",
+      "bytes": 1926
+    },
+    "fig_auditability_field_coverage.png": {
+      "sha256": "4f7c0c6257ec6925fe8ead1ec678a4e1ac464d45c75d732a3e0aaef4c7f8b078",
+      "bytes": 105927
+    },
+    "fig_endpoint_latency_median_p95.png": {
+      "sha256": "b024620643924de1328b5515d5e84aefd235630ecf69f196f7ae3df1337dad7d",
+      "bytes": 61216
+    },
+    "fig_inherent_score_band_distribution.png": {
+      "sha256": "bd04e5dbca678a9b9f2da4a828741c9ac80dba2378580bf63b28068d4f6df82b",
+      "bytes": 58364
+    },
+    "fig_likelihood_impact_distribution.png": {
+      "sha256": "04df411cfb3e030f4df13adcd49c83177351222848ad5ce479da9651cca01db5",
+      "bytes": 51181
+    }
+  },
+  "iteration_artifacts": {
+    "worklog": {
+      "sha256": "bbff6ca1b8913f030738b0faed709454d652eafc6e5ee04012d64ba690beaf2e",
+      "bytes": 28525
+    },
+    "da_concessions": {
+      "sha256": "7dca1d00728f042da06efdb1305ea0677a646d1b2ae90ca228658212b83ae86c",
+      "bytes": 1359
+    },
+    "iter1_review": {
+      "sha256": "cc12c782686b36bb62b1df7975ce35c90b3bc4a2be2212f4fcd71ed0f1b582bd",
+      "bytes": 5958
+    },
+    "iter1_score": {
+      "sha256": "991e000f28ed6c3a0a05df87abd9d39ec52bb5ee95dc3be5be43dd755b896f2e",
+      "bytes": 4470
+    },
+    "iter1_delta": {
+      "sha256": "6d8d1e2fa252e50dbb2f292ec7e668a233348376f3926ba09ee76799c2c4686b",
+      "bytes": 1372
+    },
+    "iter1_da_guard": {
+      "sha256": "d3f81855830f1282cc44a3c6dc25b6fd1020a4ae73c4d7879c60a7914decd9a1",
+      "bytes": 254
+    },
+    "iter2_review": {
+      "sha256": "d938a7ed546ff76110db7025545a09c49c645ffa42d9d94ec98fefbcfb843314",
+      "bytes": 4233
+    },
+    "iter2_score": {
+      "sha256": "3b5d86297b8ad787bbd14577c82c7141d742dddc0b2f52cac3db65a78a84c7fd",
+      "bytes": 3436
+    },
+    "iter2_delta": {
+      "sha256": "f1972d9123dbd7d2dee3a595b2ba8a7f53f63716cf65f2a59de7e2db54f8610c",
+      "bytes": 1374
+    },
+    "iter2_da_guard": {
+      "sha256": "76d1634dfeffbdfe1fe67214f3e61378ef2b0a89f4105d38a196264f3a19612d",
+      "bytes": 254
+    },
+    "iter1_worklog_entry": {
+      "sha256": "ebf84ad93bb25103889b36dda144b0f5db3a917f40f3a9fc7acf3a8af7df0bfa",
+      "bytes": 2892
+    },
+    "iter2_worklog_entry": {
+      "sha256": "fd8960c2b8c74732971bd7ef94f45e5d8ccda3d4b76d45b03e2d5c91dcd49527",
+      "bytes": 2371
+    },
+    "report_md": {
+      "sha256": "af8fd4901ab87ffe158cea64043f5bf0b134c855fc8a7a3cc4a4c3e2a75b49e3",
+      "bytes": 5101
+    }
+  },
+  "iterations": [
+    {
+      "iter": 0,
+      "overall": 64.5,
+      "band": "Major Revision",
+      "decision": "BASELINE",
+      "delta": null,
+      "axes": {
+        "scientific_depth": 56,
+        "technical_execution": 62,
+        "logical_flow": 74,
+        "writing_clarity": 72,
+        "evidence_presentation": 57,
+        "academic_style": 76
+      },
+      "snapshot": {
+        "paper_tex": {
+          "sha256": "6721f0546ba6ae3ded0f094876230213c267c38e42a3530ff5f839223efd9b3b",
+          "bytes": 31234
+        },
+        "paper_pdf": {
+          "sha256": "aef3eef4046c10cb190e0c29f94215eaa2530586503191209cdc3e18ebb0a0f5",
+          "bytes": 529931
+        }
+      }
+    },
+    {
+      "iter": 1,
+      "overall": 66.9,
+      "band": "Minor Revision",
+      "decision": "ACCEPT_IMPROVED",
+      "delta": 2.4,
+      "axes": {
+        "scientific_depth": 59,
+        "technical_execution": 64,
+        "logical_flow": 75,
+        "writing_clarity": 75,
+        "evidence_presentation": 60,
+        "academic_style": 78
+      },
+      "snapshot": {
+        "paper_tex": {
+          "sha256": "27d09561dbebd33a56d3bda3e155bd491a475a02a1d74304837e5f179fa33d95",
+          "bytes": 31528
+        },
+        "paper_pdf": {
+          "sha256": "51a2ab597069e80ca587489e2f763308ab58f9a0bdeffcdb1ac2f1d0ab84efc2",
+          "bytes": 530487
+        }
+      }
+    },
+    {
+      "iter": 2,
+      "overall": 68.05,
+      "band": "Minor Revision",
+      "decision": "ACCEPT_IMPROVED",
+      "delta": 1.15,
+      "axes": {
+        "scientific_depth": 60,
+        "technical_execution": 65,
+        "logical_flow": 77,
+        "writing_clarity": 76,
+        "evidence_presentation": 61,
+        "academic_style": 79
+      },
+      "snapshot": {
+        "paper_tex": {
+          "sha256": "b6460868c6954927e4b83de4c692f2dfcdff11dacaaf9029a8050493d053e9cb",
+          "bytes": 31465
+        },
+        "paper_pdf": {
+          "sha256": "7ee93bed52639661e8cc0111d0f4b0a524616bad482a4fd15a63a3d773de1f8e",
+          "bytes": 530451
+        }
+      }
+    }
+  ],
+  "final": {
+    "paper_tex": {
+      "sha256": "b6460868c6954927e4b83de4c692f2dfcdff11dacaaf9029a8050493d053e9cb",
+      "bytes": 31465
+    },
+    "paper_pdf": {
+      "sha256": "0434121342e42d751a1d299804867f732258b81cd19dc58342e26587e9828f56",
+      "bytes": 530451
+    },
+    "pages": 6,
+    "citation_keys": 23,
+    "figures": 4,
+    "tables": 3,
+    "compiled_with": "pdflatex -> bibtex -> pdflatex -> pdflatex (MiKTeX)"
+  },
+  "decisions": {
+    "iter1": "ACCEPT_IMPROVED (+2.40, 64.5 Major -> 66.9 Minor); DA critical F1 resolved and validly conceded at rebuttal_score 4; no revert.",
+    "iter2": "ACCEPT_IMPROVED (+1.15, 66.9 Minor -> 68.05 Minor); DA F2 resolved, F3 minor standing but non-blocking; no revert.",
+    "reverted_any": false
+  },
+  "safety": {
+    "new_citations": 0,
+    "new_numbers": 0,
+    "intro_related_work_unchanged": true,
+    "preamble_unchanged": true,
+    "figures": 4,
+    "tables": 3,
+    "pages": 6,
+    "limitations_section_retained": true
+  }
+}

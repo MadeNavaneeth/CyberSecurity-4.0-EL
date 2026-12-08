@@ -1,0 +1,29 @@
+{
+    "strings": {
+        "placeholder": "Cerca per nome, codice o sito",
+        "results": "Risultati",
+        "noResults": "Nessun risultato trovato",
+        "loading": "Ricerca in corso…",
+        "search": "Cerca",
+        "clear": "Pulisci",
+        "select": "Seleziona",
+        "view": "Visualizza",
+        "edit": "Modifica",
+        "delete": "Elimina",
+        "restore": "Ripristina",
+        "startTyping": "Inserisci almeno due caratteri.",
+        "loginRequired": "Per utilizzare questa funzione, effettua il login",
+        "workspace": "Cerca nell’area di lavoro",
+        "failed": "La ricerca non è disponibile al momento."
+    },
+    "types": {
+        "asset": "Dispositivi",
+        "site": "Siti",
+        "location": "Località",
+        "manufacturer": "Produttori",
+        "contact": "Contatti",
+        "role": "Ruoli",
+        "user": "Utenti",
+        "supplier": "Fornitori"
+    }
+}

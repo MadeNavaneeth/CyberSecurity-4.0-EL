@@ -1,0 +1,48 @@
+{
+  "axis_scores": {
+    "scientific_depth": {
+      "score": 60,
+      "justification": "The method now states that the weights form an evidence hierarchy rather than estimated effect sizes, and the clamp's ordinal role is explicit. The product is still unvalidated against expert judgement or outcomes, which bounds the depth score."
+    },
+    "technical_execution": {
+      "score": 65,
+      "justification": "The clamp boundary is now tied to the 18 rule-level and 6 additional tests in the method section, and the auditability analysis keeps the suggestion-path denominator. The evaluation remains one host, 20 suggestion-path entries, no overrides, and no concurrency."
+    },
+    "logical_flow": {
+      "score": 77,
+      "justification": "Section IV-A now carries the evidence that supports its clamp definition, and Section V-B ends on the impact anomaly rather than on test counts. The evaluation reads in a single line from setup to coverage to auditability to latency."
+    },
+    "writing_clarity": {
+      "score": 76,
+      "justification": "The weight semantics and the likelihood-five behaviour are now explicit, the setup and auditability paragraphs are tighter, and only two em dashes remain. Semicolon density is still above a comfortable level in the result lists."
+    },
+    "evidence_presentation": {
+      "score": 61,
+      "justification": "The eight entries at likelihood five are now interpreted rather than merely counted, and every figure and table remains referenced and discussed. No result carries uncertainty, and the auditability evidence still comes from one synthetic register."
+    },
+    "academic_style": {
+      "score": 79,
+      "justification": "The prose is formal, bounded, and free of the earlier 'open' hedge; the conclusion is shorter and states priorities rather than a long wish list. Some lists remain dense."
+    }
+  },
+  "overall_score": 68.05,
+  "decision_band": "Minor Revision",
+  "decision": "Borderline",
+  "strengths": [
+    "The clamp boundary is now supported where it is defined, and the eight likelihood-five entries are interpreted rather than left as a bare count.",
+    "The weights are explicitly an evidence hierarchy, which makes the ordinal reading of S coherent.",
+    "The auditability result keeps the correct denominator: all 20 suggestion-path entries carry both maps.",
+    "The conclusion states a short priority list instead of repeating the abstract and a six-item wish list.",
+    "All honest limitations remain, including no baseline, synthetic data, 20/90 maps, zero overrides, and narrow latency."
+  ],
+  "weaknesses": [
+    "No comparative baseline, expert elicitation, or sensitivity analysis tests ranking quality; this remains the largest gap and cannot be closed by presentation revision.",
+    "The evaluation still covers one synthetic register on one host, with no concurrency and no analyst use of the override path.",
+    "Semicolon density remains high in the result lists, and some paragraphs still carry three clauses.",
+    "The abstract's 'no composite index' phrasing is reconciled in Section IV-D but remains a phrase a skimming reviewer may question."
+  ],
+  "questions": [
+    "Does the paper's ordinal reading of S survive a reader who treats the 5x5 product as an interval score?",
+    "Can the audit path be exercised by an analyst without changing the presented evidence?"
+  ]
+}

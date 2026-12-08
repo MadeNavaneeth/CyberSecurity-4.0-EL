@@ -1,0 +1,42 @@
+{
+  "paperId": "ae3070a106e5dea20c08876dfe69b82c9bb38824",
+  "externalIds": {
+    "MAG": "2071513314",
+    "DBLP": "conf/srds/ChengWJS12",
+    "DOI": "10.1109/SRDS.2012.4",
+    "CorpusId": 11751467
+  },
+  "title": "Aggregating CVSS Base Scores for Semantics-Rich Network Security Metrics",
+  "venue": "2012 IEEE 31st Symposium on Reliable Distributed Systems",
+  "year": 2012,
+  "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null,
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SRDS.2012.4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SRDS.2012.4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2012-10-08",
+  "journal": {
+    "name": "2012 IEEE 31st Symposium on Reliable Distributed Systems",
+    "pages": "31-40"
+  },
+  "authors": [
+    {
+      "authorId": "2263567",
+      "name": "Peng-Su Cheng"
+    },
+    {
+      "authorId": "40256874",
+      "name": "Lingyu Wang"
+    },
+    {
+      "authorId": "1699357",
+      "name": "S. Jajodia"
+    },
+    {
+      "authorId": "1889355",
+      "name": "A. Singhal"
+    }
+  ],
+  "abstract": null
+}

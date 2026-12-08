@@ -1,0 +1,45 @@
+{
+    "title": "Profilo Utente",
+    "fields": {
+        "fullName": "Nome Completo",
+        "email": "Email",
+        "role": "Ruolo",
+        "tenant": "Area di lavoro",
+        "lastLogin": "Ultimo Accesso",
+        "security": "Sicurezza",
+        "resetPasswordInfo": "Inserisci la password attuale e la nuova password per aggiornare le tue credenziali di accesso.",
+        "currentPassword": "Password Attuale",
+        "newPassword": "Nuova Password",
+        "confirmPassword": "Conferma Password",
+        "settings": "Impostazioni",
+        "resetPassword": "Reset Password",
+        "notificationsEnabled": "Notifiche Abilitate"
+    },
+    "strings": {
+        "userInfo": "Informazioni Utente",
+        "security": "Sicurezza",
+        "resetPasswordInfo": "Inserisci la password attuale e la nuova password per aggiornare le tue credenziali di accesso.",
+        "currentPasswordRequired": "La password attuale è obbligatoria",
+        "newPasswordRequired": "La nuova password è obbligatoria",
+        "passwordMinLength": "La password deve essere di almeno 8 caratteri",
+        "confirmPasswordRequired": "La conferma password è obbligatoria",
+        "passwordsDoNotMatch": "Le password non coincidono",
+        "passwordResetSuccess": "Password aggiornata con successo",
+        "passwordResetError": "Errore durante il reset della password",
+        "fetchError": "Errore nel caricamento del profilo utente",
+        "settingsComingSoon": "Impostazioni aggiuntive saranno disponibili prossimamente",
+        "enterCurrentPassword": "Inserisci la password attuale",
+        "enterNewPassword": "Inserisci la nuova password",
+        "confirmNewPassword": "Conferma la nuova password",
+        "notificationsEnabledHelp": "Abilita o disabilita tutte le notifiche email. Quando disabilitato, non riceverai nessuna notifica, indipendentemente dalle preferenze specifiche.",
+        "notificationsUpdated": "Preferenza notifiche aggiornata con successo",
+        "notificationsUpdateError": "Errore nell'aggiornamento della preferenza notifiche"
+    },
+    "messages": {
+        "success": "Operazione completata con successo",
+        "error": "Errore",
+        "warning": "Attenzione",
+        "info": "Informazione",
+        "confirmDelete": "Sei sicuro di voler eliminare questo elemento?"
+    }
+}

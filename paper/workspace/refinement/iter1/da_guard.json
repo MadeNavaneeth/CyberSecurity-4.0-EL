@@ -1,0 +1,14 @@
+{
+  "rounds_analyzed": 1,
+  "valid_concessions": [
+    {
+      "round": 1,
+      "id": "F1",
+      "severity": "critical"
+    }
+  ],
+  "violations": [],
+  "standing_criticals": [],
+  "block_accept": false,
+  "recommended_action": "PROCEED"
+}

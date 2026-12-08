@@ -1,0 +1,37 @@
+Industrace
+=======
+
+Copyright (c) BeSafe S.r.l.
+Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
+
+Upstream project: https://github.com/industrace/industrace
+(pinned clone of Industrace v2.3.3 — see git history of this fork for the pin)
+
+Changes in this fork
+--------------------
+This repository adds an additive "Industrial Asset Risk Register" module
+(backend only) on top of Industrace v2.3.3:
+
+- backend/app/models/risk_register.py      (ThreatLibrary, RiskEntry, RiskHistory)
+- backend/app/crud/risk_register.py        (CRUD, aggregations, CSV export)
+- backend/app/routers/risk_register.py     (REST API under /api/risk-register)
+- backend/app/schemas/risk_register.py     (Pydantic schemas)
+- backend/app/services/risk_register_rules.py (explainable likelihood/impact rules)
+- backend/app/init_data/seed_risk_register.py (idempotent seed)
+- backend/alembic/versions/create_risk_register_models.py (migration)
+- backend/tests/test_risk_register_rules.py (unit tests)
+- RBAC section "risk_register" (defaults: admin 3, editor 2, viewer 1)
+- additive hooks in app/main.py, app/models|schemas|crud/__init__.py,
+  app/services/rbac_permissions.py, app/update_roles_permissions.py
+
+Industrace's own composite 0-10 asset risk scoring is untouched; the risk
+register is a separate, classic likelihood (1-5) x impact (1-5) model.
+
+Permission notice
+-----------------
+BeSafe S.r.l. permits the use of this modified version in an internal demo
+environment, provided that this NOTICE is preserved and the AGPL-3.0 license
+text (see LICENSE) is kept intact. Redistribution of this modified version
+must comply with AGPL-3.0, including making the corresponding source code of
+this fork available to network users of "Remote Network Interaction" as
+defined by the AGPL.

@@ -1,0 +1,43 @@
+FROM python:3.11-slim
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    tcpdump \
+    iproute2 \
+    net-tools \
+    procps \
+    gcc \
+    build-essential \
+    python3-dev \
+    libpcap-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create a non-root user for security
+RUN useradd -m -s /bin/bash probe && \
+    mkdir -p /app /logs && \
+    chown -R probe:probe /app /logs
+
+# Set working directory
+WORKDIR /app
+
+# Copy requirements
+COPY requirements.probe.txt .
+
+# Install Python dependencies
+RUN pip install --no-cache-dir -r requirements.probe.txt
+
+# Copy probe Python modules
+COPY *.py ./
+COPY probe.conf.example .
+
+# Change ownership
+RUN chown -R probe:probe /app
+
+# Switch to the non-root user
+USER probe
+
+# Expose monitoring port (optional)
+EXPOSE 8080
+
+# Start command
+CMD ["python", "network_probe_client.py", "-c", "probe.conf"]

@@ -1,0 +1,38 @@
+{
+  "paperId": "d2836b8169e0333f6cd1ec680cdb2a7a4097bb4b",
+  "externalIds": {
+    "DBLP": "journals/compsec/KhalilBK24",
+    "DOI": "10.1016/j.cose.2023.103543",
+    "CorpusId": 264385427
+  },
+  "title": "Threat modeling of industrial control systems: A systematic literature review",
+  "venue": "Computers & security",
+  "year": 2023,
+  "openAccessPdf": {
+    "url": "https://doi.org/10.1016/j.cose.2023.103543",
+    "status": "HYBRID",
+    "license": "CCBY",
+    "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.cose.2023.103543?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.cose.2023.103543, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2023-10-01",
+  "journal": {
+    "name": "Comput. Secur.",
+    "pages": "103543",
+    "volume": "136"
+  },
+  "authors": [
+    {
+      "authorId": "2175158373",
+      "name": "Shaymaa Mamdouh Khalil"
+    },
+    {
+      "authorId": "2755071",
+      "name": "Hayretdin Bahşi"
+    },
+    {
+      "authorId": "31338052",
+      "name": "T. Korõtko"
+    }
+  ],
+  "abstract": null
+}

@@ -1,0 +1,512 @@
+{
+  "c01": {
+    "status": 200,
+    "title": "A survey of cyber security management in industrial control systems",
+    "DOI": "10.1016/j.ijcip.2015.02.002",
+    "type": "journal-article",
+    "published": [
+      2015,
+      6
+    ],
+    "container": "International Journal of Critical Infrastructure Protection",
+    "authors": [
+      [
+        "William",
+        "Knowles"
+      ],
+      [
+        "Daniel",
+        "Prince"
+      ],
+      [
+        "David",
+        "Hutchison"
+      ],
+      [
+        "Jules Ferdinand Pagna",
+        "Disso"
+      ],
+      [
+        "Kevin",
+        "Jones"
+      ]
+    ],
+    "page": "52-80",
+    "volume": "9",
+    "issue": null,
+    "publisher": "Elsevier BV"
+  },
+  "c02": {
+    "status": 200,
+    "title": "Threat modeling of industrial control systems: A systematic literature review",
+    "DOI": "10.1016/j.cose.2023.103543",
+    "type": "journal-article",
+    "published": [
+      2024,
+      1
+    ],
+    "container": "Computers &amp; Security",
+    "authors": [
+      [
+        "Shaymaa Mamdouh",
+        "Khalil"
+      ],
+      [
+        "Hayretdin",
+        "Bahsi"
+      ],
+      [
+        "Tarmo",
+        "Korõtko"
+      ]
+    ],
+    "page": "103543",
+    "volume": "136",
+    "issue": null,
+    "publisher": "Elsevier BV"
+  },
+  "c03": {
+    "status": 200,
+    "title": "A safety/security risk analysis approach of Industrial Control Systems: A cyber bowtie – combining new version of attack tree with bowtie analysis",
+    "DOI": "10.1016/j.cose.2017.09.004",
+    "type": "journal-article",
+    "published": [
+      2018,
+      1
+    ],
+    "container": "Computers &amp; Security",
+    "authors": [
+      [
+        "H.",
+        "Abdo"
+      ],
+      [
+        "M.",
+        "Kaouk"
+      ],
+      [
+        "J.-M.",
+        "Flaus"
+      ],
+      [
+        "F.",
+        "Masse"
+      ]
+    ],
+    "page": "175-195",
+    "volume": "72",
+    "issue": null,
+    "publisher": "Elsevier BV"
+  },
+  "c04": {
+    "status": 200,
+    "title": "A cybersecurity risk assessment methodology for industrial automation control systems",
+    "DOI": "10.1007/s10207-025-00990-9",
+    "type": "journal-article",
+    "published": [
+      2025,
+      2,
+      14
+    ],
+    "container": "International Journal of Information Security",
+    "authors": [
+      [
+        "Francesco",
+        "Brancati"
+      ],
+      [
+        "Diamantea",
+        "Mongelli"
+      ],
+      [
+        "Francesco",
+        "Mariotti"
+      ],
+      [
+        "Paolo",
+        "Lollini"
+      ]
+    ],
+    "page": null,
+    "volume": "24",
+    "issue": "2",
+    "publisher": "Springer Science and Business Media LLC"
+  },
+  "c05": {
+    "status": 200,
+    "title": "Applicability of the IEC 62443 standard in Industry 4.0 / IIoT",
+    "DOI": "10.1145/3339252.3341481",
+    "type": "proceedings-article",
+    "published": [
+      2019,
+      8,
+      26
+    ],
+    "container": "Proceedings of the 14th International Conference on Availability, Reliability and Security",
+    "authors": [
+      [
+        "Björn",
+        "Leander"
+      ],
+      [
+        "Aida",
+        "Čaušević"
+      ],
+      [
+        "Hans",
+        "Hansson"
+      ]
+    ],
+    "page": "1-8",
+    "volume": null,
+    "issue": null,
+    "publisher": "ACM"
+  },
+  "c06": {
+    "status": 200,
+    "title": "Mapping of Industrial IoT to IEC 62443 Standards",
+    "DOI": "10.3390/s25030728",
+    "type": "journal-article",
+    "published": [
+      2025,
+      1,
+      25
+    ],
+    "container": "Sensors",
+    "authors": [
+      [
+        "Ivan",
+        "Cindrić"
+      ],
+      [
+        "Marko",
+        "Jurčević"
+      ],
+      [
+        "Tamara",
+        "Hadjina"
+      ]
+    ],
+    "page": "728",
+    "volume": "25",
+    "issue": "3",
+    "publisher": "MDPI AG"
+  },
+  "c07": {
+    "status": 200,
+    "title": "What's Wrong with Risk Matrices?",
+    "DOI": "10.1111/j.1539-6924.2008.01030.x",
+    "type": "journal-article",
+    "published": [
+      2008,
+      4
+    ],
+    "container": "Risk Analysis",
+    "authors": [
+      [
+        "Louis",
+        "Anthony (Tony)Cox"
+      ]
+    ],
+    "page": "497-512",
+    "volume": "28",
+    "issue": "2",
+    "publisher": "Wiley"
+  },
+  "c08": {
+    "status": 200,
+    "title": "Problems with scoring methods and ordinal scales in risk assessment",
+    "DOI": "10.1147/jrd.2010.2042914",
+    "type": "journal-article",
+    "published": [
+      2010,
+      5
+    ],
+    "container": "IBM Journal of Research and Development",
+    "authors": [
+      [
+        "D.",
+        "Hubbard"
+      ],
+      [
+        "D.",
+        "Evans"
+      ]
+    ],
+    "page": "2:1-2:10",
+    "volume": "54",
+    "issue": "3",
+    "publisher": "IBM"
+  },
+  "c09": {
+    "status": 200,
+    "title": "Exploit Prediction Scoring System (EPSS)",
+    "DOI": "10.1145/3436242",
+    "type": "journal-article",
+    "published": [
+      2021,
+      7,
+      9
+    ],
+    "container": "Digital Threats: Research and Practice",
+    "authors": [
+      [
+        "Jay",
+        "Jacobs"
+      ],
+      [
+        "Sasha",
+        "Romanosky"
+      ],
+      [
+        "Benjamin",
+        "Edwards"
+      ],
+      [
+        "Idris",
+        "Adjerid"
+      ],
+      [
+        "Michael",
+        "Roytman"
+      ]
+    ],
+    "page": "1-17",
+    "volume": "2",
+    "issue": "3",
+    "publisher": "Association for Computing Machinery (ACM)"
+  },
+  "c10": {
+    "status": 200,
+    "title": "Aggregating CVSS Base Scores for Semantics-Rich Network Security Metrics",
+    "DOI": "10.1109/srds.2012.4",
+    "type": "proceedings-article",
+    "published": [
+      2012,
+      10
+    ],
+    "container": "2012 IEEE 31st Symposium on Reliable Distributed Systems",
+    "authors": [
+      [
+        "Pengsu",
+        "Cheng"
+      ],
+      [
+        "Lingyu",
+        "Wang"
+      ],
+      [
+        "Sushil",
+        "Jajodia"
+      ],
+      [
+        "Anoop",
+        "Singhal"
+      ]
+    ],
+    "page": "31-40",
+    "volume": null,
+    "issue": null,
+    "publisher": "IEEE"
+  },
+  "c11": {
+    "status": 200,
+    "title": "Fuzzy Expert System of Information Security Risk Assessment on the Example of Analysis Learning Management Systems",
+    "DOI": "10.1109/access.2021.3129488",
+    "type": "journal-article",
+    "published": [
+      2021
+    ],
+    "container": "IEEE Access",
+    "authors": [
+      [
+        "S. A.",
+        "Abdymanapov"
+      ],
+      [
+        "M.",
+        "Muratbekov"
+      ],
+      [
+        "S.",
+        "Altynbek"
+      ],
+      [
+        "A.",
+        "Barlybayev"
+      ]
+    ],
+    "page": "156556-156565",
+    "volume": "9",
+    "issue": null,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  },
+  "c12": {
+    "status": 200,
+    "title": "Vulnerability Prediction From Source Code Using Machine Learning",
+    "DOI": "10.1109/access.2020.3016774",
+    "type": "journal-article",
+    "published": [
+      2020
+    ],
+    "container": "IEEE Access",
+    "authors": [
+      [
+        "Zeki",
+        "Bilgin"
+      ],
+      [
+        "Mehmet Akif",
+        "Ersoy"
+      ],
+      [
+        "Elif Ustundag",
+        "Soykan"
+      ],
+      [
+        "Emrah",
+        "Tomur"
+      ],
+      [
+        "Pinar",
+        "Comak"
+      ],
+      [
+        "Leyli",
+        "Karacay"
+      ]
+    ],
+    "page": "150672-150684",
+    "volume": "8",
+    "issue": null,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  },
+  "c13": {
+    "status": 200,
+    "title": "Guide to Operational Technology (OT) security",
+    "DOI": "10.6028/nist.sp.800-82r3",
+    "type": "report",
+    "published": [
+      2023,
+      9,
+      28
+    ],
+    "container": null,
+    "authors": [
+      [
+        "Keith",
+        "Stouffer"
+      ],
+      [
+        "Michael",
+        "Pease"
+      ],
+      [
+        "CheeYee",
+        "Tang"
+      ],
+      [
+        "Timothy",
+        "Zimmerman"
+      ],
+      [
+        "Victoria",
+        "Pillitteri"
+      ],
+      [
+        "Suzanne",
+        "Lightman"
+      ],
+      [
+        "Adam",
+        "Hahn"
+      ],
+      [
+        "Stephanie",
+        "Saravia"
+      ],
+      [
+        "Aslam",
+        "Sherule"
+      ],
+      [
+        "Michael",
+        "Thompson"
+      ]
+    ],
+    "page": null,
+    "volume": null,
+    "issue": null,
+    "publisher": "National Institute of Standards and Technology (U.S.)"
+  },
+  "c14": {
+    "status": 200,
+    "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+    "DOI": "10.6028/nist.cswp.29",
+    "type": "report",
+    "published": [
+      2024,
+      2,
+      26
+    ],
+    "container": null,
+    "authors": [
+      [
+        "",
+        ""
+      ]
+    ],
+    "page": null,
+    "volume": null,
+    "issue": null,
+    "publisher": "National Institute of Standards and Technology"
+  },
+  "c15": {
+    "status": 200,
+    "title": "Guide for conducting risk assessments",
+    "DOI": "10.6028/nist.sp.800-30r1",
+    "type": "report",
+    "published": [
+      2012
+    ],
+    "container": null,
+    "authors": [
+      [
+        "",
+        ""
+      ]
+    ],
+    "page": null,
+    "volume": null,
+    "issue": null,
+    "publisher": "National Institute of Standards and Technology"
+  },
+  "c16": {
+    "status": 200,
+    "title": "The common vulnerability scoring system (CVSS) and its applicability to federal agency systems",
+    "DOI": "10.6028/nist.ir.7435",
+    "type": "report",
+    "published": [
+      2007
+    ],
+    "container": null,
+    "authors": [
+      [
+        "Peter",
+        "Mell"
+      ],
+      [
+        "Karen",
+        "Scarfone"
+      ],
+      [
+        "Sasha",
+        "Romanosky"
+      ]
+    ],
+    "page": null,
+    "volume": null,
+    "issue": null,
+    "publisher": "National Institute of Standards and Technology"
+  }
+}

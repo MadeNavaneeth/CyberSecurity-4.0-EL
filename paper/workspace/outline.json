@@ -1,0 +1,417 @@
+{
+  "plotting_plan": [
+    {
+      "figure_id": "fig_inherent_score_band_distribution",
+      "title": "Inherent-Score Bands and Mean Inherent versus Residual Scores",
+      "plot_type": "plot",
+      "data_source": "experimental_log.md",
+      "objective": "Two-panel bar chart: the left panel shows the 90 seeded entries by inherent-score band (low 1-4: 15; medium 5-9: 37; high 10-14: 14; critical 15-25: 24); the right panel shows the mean inherent score 9.69 (n=90) beside the mean residual score 4.90 (n=39), with the differing sample sizes labelled on the bars; no values beyond those in experimental_log.md may be plotted.",
+      "aspect_ratio": "4:3"
+    },
+    {
+      "figure_id": "fig_likelihood_impact_distribution",
+      "title": "Likelihood and Impact Value Distributions",
+      "plot_type": "plot",
+      "data_source": "experimental_log.md",
+      "objective": "Grouped bar chart of the five likelihood values (1: 24, 2: 13, 3: 22, 4: 23, 5: 8) and the five impact values (1: 6, 2: 11, 3: 23, 4: 22, 5: 28) over the 90 seeded entries, annotated with the fact that 50 of 90 impact values are 4 or 5.",
+      "aspect_ratio": "3:2"
+    },
+    {
+      "figure_id": "fig_auditability_field_coverage",
+      "title": "Auditability Field Coverage in the Seeded Register",
+      "plot_type": "plot",
+      "data_source": "experimental_log.md",
+      "objective": "Horizontal bar chart of auditability-field coverage over the 90 seeded entries, shown as counts and percentages: stored likelihood factors 20/90 (22.2%), stored impact factors 20/90 (22.2%), residual pair 39/90 (43.3%), threat linkage 30/90 (33.3%), due date 90/90 (100.0%), recorded analyst override 0/90 (0.0%).",
+      "aspect_ratio": "4:3"
+    },
+    {
+      "figure_id": "fig_endpoint_latency_median_p95",
+      "title": "HTTP Endpoint Latency: Median and 95th Percentile",
+      "plot_type": "plot",
+      "data_source": "experimental_log.md",
+      "objective": "Grouped bar chart of median and p95 latency in milliseconds over 30 sequential loopback requests per endpoint: summary 16.1 and 19.5, matrix 8.5 and 10.7, list 30.8 and 42.6; annotate the summary endpoint minimum of 13.9 ms and maximum of 20.0 ms.",
+      "aspect_ratio": "16:9"
+    }
+  ],
+  "intro_related_work_plan": {
+    "cutoff_date": "2026-12-20",
+    "introduction_strategy": {
+      "hook_hypothesis": "Operators of water, energy and manufacturing plants must maintain a risk register that covers every class in a heterogeneous OT estate (PLCs, RTUs, HMIs, IEDs, servers, sensors and network devices) and must be able to defend each ranked figure during an audit or after an incident.",
+      "problem_gap_hypothesis": "General-purpose IT registers score assets as homogeneous configuration items and therefore miss the OT drivers named in idea.md (Purdue level, safety function, remote-access mode, connectivity, IEC 62443 security-level gap, CVSS and KEV evidence), while full IEC 62443 compliance suites are heavy to adopt and produce compliance artefacts rather than an operational ranked register. What is missing is a compact, asset-type-aware and fully explainable scoring layer whose every score can be recomputed from stored inputs.",
+      "search_directions": [
+        "Find 2-3 highly cited papers or government technical reports establishing the operational impact of ICS/OT incidents in water, energy and manufacturing; accept only work published no later than 2026-12-20.",
+        "Find 1-2 survey or review papers on OT/ICS cybersecurity risk management that establish the sub-field and its open problems.",
+        "Find the canonical IEC 62443 overview and the NIST SP 800-82 operational-technology security guide as the two governance anchors; one reference each.",
+        "Find 1-2 papers critiquing likelihood-impact risk matrices or comparing qualitative and quantitative risk assessment, to support the auditability argument.",
+        "Find 1 reference on enterprise risk registers or ISO 31000-style risk management to define the register concept precisely."
+      ],
+      "target_citation_count": "6-8 unique references after de-duplication against Related Work",
+      "scope_note": "Keep the hook and gap scoped to the single seeded industrial evaluation in experimental_log.md: 41 assets, 90 entries, synthetic DEMO data. Do not claim plant-wide or sector-wide generalization."
+    },
+    "related_work_strategy": {
+      "overview": "Three clusters, each preceding this work and competing with it on a different axis: how OT risk is assessed (methods), what standards require (governance), and how scores are produced and explained (rules versus learned models). The clusters are deliberately disjoint from the Introduction's macro framing. Target 9-11 unique references here so that Introduction, Related Work and implementation citations together stay within the venue cap of 24.",
+      "target_citation_count": "8-10 unique references after de-duplication",
+      "subsections": [
+        {
+          "subsection_title": "2.1 OT Risk Assessment Methods",
+          "methodology_cluster": "Qualitative and semi-quantitative OT risk assessment: likelihood-impact matrices, HAZOP, bow-tie and fault-tree analysis, attack-graph or path-based methods, and probabilistic approaches.",
+          "sota_investigation_mission": "Identify 3-4 representative OT/ICS risk assessment methods published no later than 2026-12-20, spanning matrix-based, structured hazard-analysis and graph-based approaches. For each, record the artefact it produces (study report, expert-elicited ranking, attack graph) and whether it defines a reusable per-asset scoring function over asset attributes.",
+          "limitation_hypothesis": "These methods deliver plant-specific depth through expert elicitation but are executed as one-off studies. They do not provide a continuously maintained register with a stored per-entry derivation, and their asset models are usually bespoke to the site.",
+          "limitation_search_queries": [
+            "OT risk assessment one-off study maintenance limitations",
+            "risk matrix expert elicitation reproducibility industrial control systems",
+            "attack graph risk assessment ICS scalability operational register"
+          ],
+          "bridge_to_our_method": "The rule set keeps the likelihood-impact vocabulary these methods use but makes it reusable and auditable: every suggestion is a pure function of stored asset attributes, and its factor map is persisted with the entry.",
+          "target_citation_count": "3-4"
+        },
+        {
+          "subsection_title": "2.2 ICS Compliance Frameworks and Standards",
+          "methodology_cluster": "ICS security standards and compliance frameworks: IEC 62443 security levels and zones/conduits, NIST SP 800-82, the NIST Cybersecurity Framework, and ISO/IEC 27005 risk-treatment vocabulary.",
+          "sota_investigation_mission": "Identify the canonical IEC 62443 and NIST SP 800-82 documents plus 1-2 papers analysing their adoption in OT, all published no later than 2026-12-20. Record what each prescribes (security levels, zones and conduits, programme controls, risk-treatment vocabulary) and whether it prescribes a per-asset likelihood-impact scoring function.",
+          "limitation_hypothesis": "The frameworks define what to assess, how to organise a programme and how to express treatment, but they do not prescribe a compact scoring function over asset attributes. Full adoption is heavy for small operators and yields compliance artefacts rather than a live ranked register.",
+          "limitation_search_queries": [
+            "IEC 62443 adoption barriers small operators",
+            "NIST SP 800-82 compliance versus operational risk register",
+            "ICS security standards compliance artefacts risk prioritisation gap"
+          ],
+          "bridge_to_our_method": "The scorer consumes the IEC 62443 security-level gap as one input factor and keeps the register lightweight, so standards supply the factors while the register produces the operational ranking.",
+          "target_citation_count": "3-4"
+        },
+        {
+          "subsection_title": "2.3 Explainable Rule-Based Scoring versus Learned Risk Models",
+          "methodology_cluster": "Transparent severity and exploitation metrics (CVSS, EPSS), rule-based or expert-system scoring, and machine-learning risk prediction with post-hoc explanation.",
+          "sota_investigation_mission": "Identify CVSS and EPSS as the canonical transparent metrics, 2-3 rule-based or expert-system scoring approaches, and 2-3 machine-learning vulnerability or risk prediction papers, all published no later than 2026-12-20. Record input features, explanation mechanism and data requirements for each.",
+          "limitation_hypothesis": "Learned models can capture feature interactions but require training data and produce explanations that are post-hoc rather than the actual derivation. Rule-based scores are auditable but are often asset-agnostic, leave their weighting undocumented, or do not store why a particular value was produced.",
+          "limitation_search_queries": [
+            "machine learning cyber risk prediction opacity industrial control systems",
+            "post-hoc explanation versus intrinsic rule-based security scoring",
+            "CVSS severity aggregation limitations asset context"
+          ],
+          "bridge_to_our_method": "The scorer has no learned component: seven binary likelihood indicators and a small base-score table produce the pair, and the exact factor map is stored, so the explanation is the derivation rather than an approximation of it.",
+          "target_citation_count": "4-5"
+        }
+      ],
+      "reference_budget": "Hard cap 24 references (conference_guidelines.md). Planned unique set is about 23: 6-8 Introduction, 8-10 Related Work, and 9 implementation or standards references, with IEC 62443, NIST SP 800-82, CVSS and MITRE ATT&CK shared across sections. If the pool exceeds 24, drop optional tool citations (Vue.js, Docker, SQLAlchemy) before dropping any standards, metric or baseline reference."
+    }
+  },
+  "section_plan": [
+    {
+      "section_title": "Abstract",
+      "subsections": [
+        {
+          "subsection_title": "Abstract: Context and Problem",
+          "content_bullets": [
+            "Open with the operational obligation: water, energy and manufacturing operators must rank risk across PLCs, RTUs, HMIs, IEDs, servers, sensors and network devices, as stated in idea.md section Problem Statement.",
+            "State the gap in one sentence: IT registers score assets as homogeneous configuration items, while full IEC 62443 compliance suites are heavy and produce compliance artefacts rather than an operational ranked register.",
+            "Keep the abstract free of citations and at or below 200 words, per conference_guidelines.md."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "Abstract: Contribution and Evidence",
+          "content_bullets": [
+            "Name the contributions: a deterministic OT-context likelihood and impact rule set, a register record that stores the derivation of every suggestion, and an open containerised implementation that demonstrates ML-free reproducibility.",
+            "Use only log-backed numbers: 41 assets, 11 concrete types, 7 of 7 required classes, 90 risk entries, 18 rule tests plus 6 scoring tests passed, and median endpoint latency between 8.5 and 30.8 ms.",
+            "Close with the scope limit: synthetic DEMO data and no comparative baseline; do not claim accuracy against ground truth."
+          ],
+          "citation_hints": []
+        }
+      ]
+    },
+    {
+      "section_title": "Introduction",
+      "subsections": [
+        {
+          "subsection_title": "1.1 Operational Context and the Register Gap",
+          "content_bullets": [
+            "Establish the governance setting: OT estates mix PLCs, RTUs, HMIs, IEDs, servers, sensors and network devices, and operators must maintain a risk register that covers every class (idea.md section Problem Statement).",
+            "Contrast a general-purpose IT register, which treats assets as homogeneous configuration items, with the OT properties that change risk: Purdue level, safety function, remote-access mode, connection count, IEC 62443 security-level gap, maximum CVSS and CISA KEV evidence.",
+            "State the two-sided gap: compliance suites are heavy and artefact-oriented, while lightweight registers produce figures that cannot be reconstructed when challenged."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'IEC 62443'",
+            "research paper or technical report introducing 'NIST SP 800-82 Guide to Operational Technology Security'",
+            "survey paper on industrial control system cybersecurity"
+          ]
+        },
+        {
+          "subsection_title": "1.2 Why an Auditable Derivation Matters",
+          "content_bullets": [
+            "Frame the audit moment: a register figure is challenged after an incident or during review, so the derivation must be reproducible from stored inputs without re-running the scorer (idea.md section Core Hypothesis).",
+            "Argue that human override is a requirement: an analyst must be able to set likelihood or impact while the original derivation stays visible and attributable.",
+            "Scope the claim explicitly: this paper demonstrates transparency and reproducibility of the scoring path, not the predictive accuracy of the scores."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'risk matrix' likelihood-impact assessment critique",
+            "review paper on operational technology risk assessment methods"
+          ]
+        },
+        {
+          "subsection_title": "1.3 Contributions, Scope and Organisation",
+          "content_bullets": [
+            "List the four contributions from idea.md section Expected Contribution: the rule set, the audit-preserving register model, the open containerised implementation, and the ML-free reproducibility demonstration.",
+            "State the evidence boundary up front: seeded synthetic DEMO data with 41 assets and 90 entries, no production plant data, and no head-to-head baseline (experimental_log.md section 1).",
+            "Map the remaining sections to the template: model in section 3, scoring in section 4, implementation in section 5, evaluation in section 6, limitations in section 7."
+          ],
+          "citation_hints": []
+        }
+      ]
+    },
+    {
+      "section_title": "Related Work",
+      "subsections": [
+        {
+          "subsection_title": "2.1 OT Risk Assessment Methods",
+          "content_bullets": [
+            "Cover the three families that precede this work: qualitative and semi-quantitative likelihood-impact matrices, structured hazard methods such as HAZOP, bow-tie and fault-tree analysis, and graph or path-based methods that model attacker progression.",
+            "Record what each family produces in practice: a plant-specific study, an expert-elicited ranking, or an attack graph, rather than a continuously maintained register with a stored per-entry derivation.",
+            "Close on the specific gap: none of these families defines a reusable per-asset scoring function over OT context attributes that also persists why a value was suggested."
+          ],
+          "citation_hints": [
+            "review paper on OT/ICS risk assessment frameworks",
+            "research paper or technical report introducing 'HAZOP' hazard and operability study",
+            "research paper on attack graph based risk assessment for industrial control systems"
+          ]
+        },
+        {
+          "subsection_title": "2.2 ICS Compliance Frameworks and Standards",
+          "content_bullets": [
+            "Summarise the governance layer: IEC 62443 security levels, zones and conduits; NIST SP 800-82 operational technology guidance; NIST Cybersecurity Framework functions; and ISO/IEC 27005 risk-treatment vocabulary.",
+            "State what the frameworks prescribe (what to assess, how to organise a programme, how to name treatments) and what they leave open (a compact per-asset scoring function and a ranked operational register).",
+            "Note the adoption-cost argument: full compliance suites are heavy for small operators and generate compliance artefacts rather than a live ranking."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'IEC 62443'",
+            "research paper or technical report introducing 'NIST Cybersecurity Framework'",
+            "research paper or technical report introducing 'ISO/IEC 27005'"
+          ]
+        },
+        {
+          "subsection_title": "2.3 Explainable Rule-Based Scoring versus Learned Risk Models",
+          "content_bullets": [
+            "Cover transparent severity and exploitation metrics (CVSS, EPSS), rule-based or expert-system scoring, and machine-learning risk prediction with post-hoc explanation.",
+            "State the trade-off: learned models can capture interactions but need training data and explain after the fact; rule sets are auditable but are often asset-agnostic or leave the weighting undocumented.",
+            "Position this work as a deliberately small intrinsic-explanation scorer: seven binary likelihood indicators and a base-score table, with the factor map stored per entry so the explanation is the derivation."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'Common Vulnerability Scoring System (CVSS)'",
+            "research paper or technical report introducing 'Exploit Prediction Scoring System (EPSS)'",
+            "research paper on machine learning based cyber risk prediction",
+            "survey paper on explainable artificial intelligence in cybersecurity"
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "Asset and Threat Model",
+      "subsections": [
+        {
+          "subsection_title": "3.1 Asset Taxonomy and Required Coverage",
+          "content_bullets": [
+            "Define the seven required classes (PLC, RTU, HMI, IED, server, sensor, network) and map them to the eleven seeded types with counts from experimental_log.md section 2: PLC 8, Server 7, Sensor 6, HMI 5, RTU 3, IED 3, Switch 3, Firewall 2, Gateway 2, Engineering Workstation 1, Actuator 1.",
+            "Define the attributes consumed by scoring: asset type, criticality, Purdue level, remote-access flag and mode, connection count, and IEC 62443 security-level gap (idea.md section Proposed Methodology).",
+            "Add a booktabs table mapping required class to concrete type to impact base score, and state that safety instrumented systems form a separate base-5 category."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'IEC 62443'",
+            "research paper or technical report introducing 'Purdue Enterprise Reference Architecture'"
+          ]
+        },
+        {
+          "subsection_title": "3.2 Threat Context and Risk-Entry Schema",
+          "content_bullets": [
+            "Define threat context: matched CVEs summarised by maximum CVSS, the number of CISA KEV hits, and the MITRE ATT&CK for ICS techniques used to seed the threat library.",
+            "Define the risk-entry record: likelihood and impact in 1..5, S = L x I in 1..25, an optional residual pair (L_r, I_r) with S_r, treatment in {mitigate, accept, transfer, avoid}, status, due date and owner.",
+            "Define the audit fields: l_inputs and i_inputs stored verbatim as JSONB plus overridden_by; note that the schema supports a factor map for every entry even though only 20 of 90 seeded entries carry one."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'MITRE ATT&CK for Industrial Control Systems'",
+            "research paper or technical report introducing 'Common Vulnerability Scoring System (CVSS)'",
+            "research paper or technical report introducing 'CISA Known Exploited Vulnerabilities (KEV) catalog'"
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "Scoring Methodology",
+      "subsections": [
+        {
+          "subsection_title": "4.1 Likelihood Suggestion",
+          "content_bullets": [
+            "Formalise L(a) = clamp(1 + 2[kev_hits >= 1] + 1[cvss_max >= 8.0] + 1[cvss_max >= 9.0] + 1[remote_access] + 1[remote_access and mode = unattended] + 1[connections >= 5] + 1[sl_gap >= 1], 1, 5), reproducing idea.md section Likelihood suggestion as a numbered equation with indicator notation defined at first use.",
+            "State the purity contract: the function receives plain dictionaries, performs no database access, and returns both the score and the factor map that produced it.",
+            "Add a worked six-factor fixture case from experimental_log.md section 3 to show saturation at 5, labelled explicitly as a test fixture rather than a seeded register entry."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'Common Vulnerability Scoring System (CVSS)'",
+            "research paper or technical report introducing 'CISA Known Exploited Vulnerabilities (KEV) catalog'",
+            "research paper or technical report introducing 'MITRE ATT&CK for Industrial Control Systems'"
+          ]
+        },
+        {
+          "subsection_title": "4.2 Impact Suggestion",
+          "content_bullets": [
+            "Define b(type) from idea.md section Impact suggestion: 5 for safety instrumented systems; 4 for PLC, RTU, IED and relay; 4 for HMI, engineering workstation, SCADA, historian and server; 3 for switch, router, firewall and network, and as the default; 2 for sensors.",
+            "Formalise I(a) = clamp(b + 1[criticality in {high, critical}] + 1[purdue_level in {0,1,2}], 1, 5).",
+            "Use the seeded data to explain the concentration at 4 and 5: controller-class base 4 plus a Purdue bonus accounts for 50 of 90 impact values being 4 or 5 (experimental_log.md section 3)."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'Purdue Enterprise Reference Architecture'",
+            "research paper or technical report introducing 'IEC 62443'"
+          ]
+        },
+        {
+          "subsection_title": "4.3 Derivation Record, Override and Reassessment",
+          "content_bullets": [
+            "Specify the derivation contract: the caller persists l_inputs and i_inputs beside the entry so a reviewer can recompute likelihood and impact from the record alone.",
+            "Specify override semantics: an analyst may replace likelihood or impact, overridden_by records the actor, and the original factor map is retained rather than overwritten.",
+            "Describe reassessment and propagation: a reassessment endpoint refreshes suggestions when asset attributes change, and a separate module estimates blast radius over the asset dependency graph (idea.md section Proposed Methodology)."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'NIST SP 800-30 Guide for Conducting Risk Assessments'"
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "System Architecture and Implementation",
+      "subsections": [
+        {
+          "subsection_title": "5.1 Three-Service Deployment and Data Flow",
+          "content_bullets": [
+            "Describe the three Docker services started by one compose file: Vue 3 with PrimeVue on the frontend, FastAPI on the backend, and PostgreSQL 15 for storage (experimental_log.md section 1).",
+            "Trace the three measured read paths: the summary endpoint aggregates counts in SQL, the matrix endpoint returns the 5x5 grid, and the list endpoint serialises full entry rows.",
+            "Note that Alembic migrations apply automatically from an empty volume and seeding completes without manual steps (experimental_log.md section 3)."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'FastAPI'",
+            "research paper or technical report introducing 'PostgreSQL'",
+            "research paper or technical report introducing 'Vue.js'",
+            "research paper or technical report introducing 'Docker'"
+          ]
+        },
+        {
+          "subsection_title": "5.2 Scoring Modules, Persistence and Test Boundaries",
+          "content_bullets": [
+            "Place the likelihood and impact functions in a pure Python package with no SQLAlchemy imports, and keep risk propagation in a separate module (idea.md section Proposed Methodology).",
+            "Map the SQLAlchemy 2 models to the entry schema, including JSONB columns for l_inputs and i_inputs and the overridden_by field.",
+            "State the test boundaries: 18 rule-level unit tests, 6 additional scoring tests, and 49 frontend unit tests (experimental_log.md section 2)."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'SQLAlchemy'"
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "Evaluation",
+      "subsections": [
+        {
+          "subsection_title": "6.1 Dataset, Measurement Protocol and Coverage",
+          "content_bullets": [
+            "State the dataset exactly: 41 assets across 11 concrete types, 7 of 7 required classes, and 90 risk entries; all values are synthetic DEMO data and no production plant data was used (experimental_log.md section 1).",
+            "State the protocol: 30 sequential requests per endpoint over loopback HTTP on one Windows 11 host with Docker Desktop, reporting median and p95.",
+            "List the six metrics (class coverage, inherent-band distribution, likelihood and impact distributions, auditability-field coverage, endpoint latency, rule-level tests) and state that no comparative baseline was run."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'MITRE ATT&CK for Industrial Control Systems'"
+          ]
+        },
+        {
+          "subsection_title": "6.2 Inherent-Score Bands and Residual Separation",
+          "content_bullets": [
+            "Report the band counts low 15, medium 37, high 14 and critical 24 over 90 entries, with mean 9.69, minimum 1 and maximum 25.",
+            "Report the residual subset: 39 entries with a residual pair and mean residual 4.90; state that this is not a controlled before-and-after comparison because 51 entries have no residual.",
+            "Interpret the skew as a property of the seed, which concentrates on exposed network-connected controllers, and explicitly refuse to read it as plant prevalence; reference Figure 1."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "6.3 Likelihood and Impact Distributions",
+          "content_bullets": [
+            "Report likelihood counts 24, 13, 22, 23 and 8 for values 1 to 5, and impact counts 6, 11, 23, 22 and 28.",
+            "Explain the impact concentration at 4 and 5 through the base-score table and the Purdue bonus, and explain the wider likelihood spread through the seven-indicator sum.",
+            "Reference Figure 2 and state that neither distribution is calibrated against observed incident frequency."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "6.4 Auditability Field Coverage",
+          "content_bullets": [
+            "Report auditability coverage: stored likelihood factors 20/90 (22.2%), stored impact factors 20/90 (22.2%), residual pair 39/90 (43.3%), threat linkage 30/90 (33.3%), due date 90/90 (100%), and recorded analyst override 0/90 (0%).",
+            "Explain the 20/90 figure as a seeding artefact: 70 entries were created by the demonstration seed extension rather than through the suggestion endpoint, while the schema supports factor maps for every entry.",
+            "State that the override path is implemented but only unit-tested, because the seeded data contains no overrides; reference Figure 3."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "6.5 Endpoint Latency and Rule-Level Verification",
+          "content_bullets": [
+            "Report summary median 16.1 ms and p95 19.5 ms, matrix median 8.5 ms and p95 10.7 ms, list median 30.8 ms and p95 42.6 ms, with summary minimum 13.9 ms and maximum 20.0 ms over 30 requests each.",
+            "Explain the ordering: summary aggregates in the database, while list serialises 90 full entry rows.",
+            "Report 18 rule tests and 6 scoring tests passed, plus 49 frontend tests, and state that they verify rule mechanics and clamping rather than risk-estimate accuracy; reference Figure 4 and bound the latency claim to loopback, one host, 90 entries and no concurrent load."
+          ],
+          "citation_hints": []
+        }
+      ]
+    },
+    {
+      "section_title": "Discussion and Limitations",
+      "subsections": [
+        {
+          "subsection_title": "7.1 What the Evidence Supports",
+          "content_bullets": [
+            "Argue only three claims from the evidence: all seven required classes are representable, a score is recomputable from stored factors when the factor map exists, and the register answers the measured endpoints in tens of milliseconds at 90 entries.",
+            "Separate transparency from validity: the evaluation contains no ground-truth labels, no expert panel and no comparative baseline, so no accuracy or superiority claim is available.",
+            "Note that the residual mean of 4.90 versus the inherent mean of 9.69 is descriptive of the seeded subset, not evidence of treatment effectiveness."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "7.2 Threats to Validity",
+          "content_bullets": [
+            "Enumerate the threats: single synthetic site, developer-authored asset values, 90 entries, zero recorded overrides, factor maps on only 20 of 90 entries, and latency measured over loopback on one host without concurrent load.",
+            "Discuss construct validity: the likelihood-impact bands are ordinal bins, and the 15-25 critical band aggregates very different profiles such as 3 x 5 and 5 x 5.",
+            "Discuss external validity: 11 types and 41 assets cannot represent plant diversity, and the deliberate seed skew is not a prevalence estimate."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "7.3 Relationship to Compliance Suites and Learned Models",
+          "content_bullets": [
+            "Position the register as a lightweight operational layer that consumes IEC 62443 security-level gaps rather than replacing a 62443 programme.",
+            "Contrast with learned risk models: no training data, no learned weights and no post-hoc explanation; the trade-off is expert-set weights that require calibration.",
+            "List the open questions: weight calibration with analysts, inter-rater agreement on overrides, longitudinal reassessment, and multi-site deployment."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'IEC 62443'"
+          ]
+        }
+      ]
+    },
+    {
+      "section_title": "Conclusion and Future Work",
+      "subsections": [
+        {
+          "subsection_title": "8.1 Summary",
+          "content_bullets": [
+            "Restate the contribution in three sentences: OT-context rule set, audit-preserving record, and containerised implementation.",
+            "Repeat only log-backed numbers: 41 assets, 7 of 7 classes, 90 entries, 18 plus 6 backend tests, and median endpoint latency between 8.5 and 30.8 ms.",
+            "Restate the scope limit: synthetic DEMO data, no production validation and no baseline comparison."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "8.2 Future Work",
+          "content_bullets": [
+            "Propose a production pilot that records analyst overrides to measure agreement between suggested and accepted likelihood and impact values.",
+            "Propose calibrating the seven likelihood indicators and the two impact bonus terms against structured expert elicitation.",
+            "Propose integrating IEC 62443 security-level assessments as a factor source and running longitudinal reassessment studies."
+          ],
+          "citation_hints": []
+        }
+      ]
+    }
+  ]
+}

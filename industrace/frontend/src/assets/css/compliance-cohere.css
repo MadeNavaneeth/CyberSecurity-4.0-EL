@@ -1,0 +1,499 @@
+/* ============================================================
+   Cohere design language — Compliance page (/compliance)
+   ------------------------------------------------------------
+   Wave F (first pass): scoped by the `.cohere-compliance`
+   wrapper class on the page root (see Compliance.vue).
+   Unscoped by design so it can reach the PrimeVue DOM
+   (TabView / DataTable / Message). Every selector is prefixed
+   with `.cohere-compliance`, so nothing here leaks into the
+   rest of the app.
+
+   This page is a read-only IEC 62443-3-3 dashboard for the
+   current tenant: an overview of zone posture (SL-T vs SL-A),
+   a gap-analysis table and the security-requirements catalogue.
+   It renders no export buttons, no meters and no write actions
+   today — keep it honest and design only what exists.
+
+   Flat only: no gradients, no drop shadows. Hairlines and
+   surface shifts (canvas / white / stone) do the structural
+   work. Reuses the Wave A tokens from static/cohere-global.css
+   (--near-black, --stone, --hairline, --ink, --muted, --blue,
+   --green, --amber, --red, --cg-display, --cg-mono …).
+   ============================================================ */
+
+/* ---------- 1 · Page frame ---------- */
+.compliance-page.cohere-compliance {
+  padding: 1.25rem 1.5rem 2.25rem;
+  color: var(--ink);
+}
+
+/* ---------- 2 · Masthead (Wave B/C pattern, 2px rule) ---------- */
+.cohere-compliance .cohere-masthead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 2.5rem;
+  flex-wrap: wrap;
+  padding: 0.5rem 0 1.5rem;
+  border-bottom: 2px solid var(--near-black);
+}
+
+.cohere-compliance .cohere-masthead-copy {
+  min-width: 0;
+}
+
+.cohere-compliance .cohere-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.9rem;
+  font-family: var(--cg-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+}
+
+.cohere-compliance .cohere-kicker-mark {
+  width: 0.55rem;
+  height: 0.55rem;
+  background: var(--coral);
+  flex-shrink: 0;
+}
+
+.cohere-compliance .cohere-masthead-title {
+  margin: 0;
+  font-family: var(--cg-display);
+  font-size: clamp(2.4rem, 5.2vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.cohere-compliance .cohere-masthead-sub {
+  margin: 0.8rem 0 0;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: var(--muted);
+  max-width: 58ch;
+}
+
+/* ---------- 3 · Scope note — flat white panel, blue left rule ---------- */
+.cohere-compliance .scope-note.p-message {
+  margin: 1.4rem 0 0;
+  background: var(--folio-paper-sunk);
+  border: 1px solid var(--folio-rule);
+  border-left: 4px solid var(--folio-accent);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.cohere-compliance .scope-note .p-message-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.75rem 1rem;
+}
+
+.cohere-compliance .scope-note .p-message-icon {
+  color: var(--blue);
+  margin-top: 0.1rem;
+}
+
+.cohere-compliance .scope-note .p-message-text {
+  color: var(--ink);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.cohere-compliance .scope-note .p-message-close-icon {
+  color: var(--muted);
+  border-radius: 6px;
+  align-self: flex-start;
+}
+
+.cohere-compliance .scope-note .p-message-close-icon:hover {
+  color: var(--ink);
+  background: var(--stone);
+}
+
+/* ---------- 4 · Section discipline (mono label + hairline rule) ---------- */
+.cohere-compliance .posture-section {
+  margin-top: 2rem;
+}
+
+.cohere-compliance .section-head {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  padding-bottom: 0.7rem;
+}
+
+.cohere-compliance .section-label {
+  margin: 0;
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.cohere-compliance .section-rule {
+  flex: 1;
+  height: 1px;
+  background: var(--hairline);
+}
+
+/* ---------- 5 · KPI rows — research-table, not boxes ---------- */
+.cohere-compliance .kpi-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.cohere-compliance .kpi-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding: 0.8rem 0.35rem;
+  border-bottom: 1px solid var(--hairline);
+  color: var(--ink);
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.cohere-compliance .kpi-list .kpi-row:first-child {
+  border-top: 1px solid var(--hairline);
+}
+
+.cohere-compliance .kpi-row:hover {
+  background: var(--folio-paper-sunk);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.cohere-compliance .kpi-row:focus-visible {
+  outline: 2px solid var(--cg-ring);
+  outline-offset: 2px;
+}
+
+.cohere-compliance .kpi-row-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.cohere-compliance .kpi-row-label {
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.cohere-compliance .kpi-row-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-shrink: 0;
+}
+
+.cohere-compliance .kpi-row-value {
+  font-family: var(--cg-display);
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  min-width: 2ch;
+  text-align: right;
+}
+
+.cohere-compliance .kpi-row-value.is-success { color: var(--green); }
+.cohere-compliance .kpi-row-value.is-warning { color: var(--folio-medium); }
+.cohere-compliance .kpi-row-value.is-danger  { color: var(--red); }
+
+.cohere-compliance .kpi-row-arrow {
+  font-size: 0.85rem;
+  color: var(--muted);
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.cohere-compliance .kpi-row:hover .kpi-row-arrow {
+  transform: translateX(4px);
+  color: var(--ink);
+}
+
+/* ---------- 6 · Tabs — mono uppercase, hairline + ink indicator ---------- */
+.cohere-compliance .compliance-tabs {
+  margin-top: 2.1rem;
+}
+
+.cohere-compliance .compliance-tabs .p-tabview-nav-container,
+.cohere-compliance .compliance-tabs .p-tabview-nav {
+  background: transparent;
+}
+
+.cohere-compliance .compliance-tabs .p-tabview-nav {
+  border: none;
+  border-bottom: 1px solid var(--hairline);
+  gap: 0.25rem 1.75rem;
+  padding: 0;
+}
+
+.cohere-compliance .compliance-tabs .p-tabview-nav li {
+  margin-right: 0;
+}
+
+.cohere-compliance .compliance-tabs .p-tabview-nav-link {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  margin-bottom: -1px;
+  padding: 0.75rem 0.1rem;
+  font-family: var(--cg-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+  gap: 0.45rem;
+  transition: color 0.15s ease, border-bottom-color 0.15s ease;
+}
+
+.cohere-compliance .compliance-tabs .p-tabview-nav-link:hover {
+  background: transparent;
+  color: var(--ink);
+  border-bottom-color: var(--folio-rule-strong);
+}
+
+.cohere-compliance .compliance-tabs .p-tabview-nav-link:focus-visible {
+  outline: 2px solid var(--cg-ring);
+  outline-offset: 2px;
+}
+
+.cohere-compliance .compliance-tabs .p-tabview-nav-link .pi {
+  font-size: 0.78rem;
+}
+
+.cohere-compliance .compliance-tabs li.p-highlight .p-tabview-nav-link {
+  color: var(--ink);
+  border-bottom-color: var(--near-black);
+}
+
+/* Ink bar replaced by the 2px static rule above */
+.cohere-compliance .compliance-tabs .p-tabview-ink-bar {
+  display: none;
+}
+
+.cohere-compliance .compliance-tabs .p-tabview-panels {
+  background: transparent;
+  padding: 1.25rem 0 0;
+}
+
+.cohere-compliance .tab-header {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+/* Wide tables scroll inside their own wrapper on small screens */
+.cohere-compliance .compliance-tabs .p-datatable-wrapper {
+  overflow-x: auto;
+}
+
+/* ---------- 7 · Gap analysis — flat severity text & dots ---------- */
+.cohere-compliance .gap-value {
+  font-family: var(--cg-mono);
+  font-size: 0.92rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.cohere-compliance .gap-value.is-gap { color: var(--red); }
+.cohere-compliance .gap-value.is-ok  { color: var(--green); }
+
+.cohere-compliance .status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.cohere-compliance .status-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 9999px;
+  flex-shrink: 0;
+  background: var(--muted);
+}
+
+.cohere-compliance .status-chip.is-success { color: var(--green); }
+.cohere-compliance .status-chip.is-success .status-dot { background: var(--green); }
+.cohere-compliance .status-chip.is-danger  { color: var(--red); }
+.cohere-compliance .status-chip.is-danger  .status-dot { background: var(--red); }
+.cohere-compliance .status-chip.is-warning { color: var(--folio-medium); }
+.cohere-compliance .status-chip.is-warning .status-dot { background: var(--amber); }
+.cohere-compliance .status-chip.is-info    { color: var(--blue); }
+.cohere-compliance .status-chip.is-info    .status-dot { background: var(--blue); }
+.cohere-compliance .status-chip.is-secondary { color: var(--muted); }
+.cohere-compliance .status-chip.is-secondary .status-dot { background: var(--folio-rule-strong); }
+
+.cohere-compliance .count-num {
+  font-family: var(--cg-mono);
+  font-size: 0.9rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.cohere-compliance .count-num.is-danger { color: var(--red); }
+.cohere-compliance .count-num.is-warn   { color: var(--folio-medium); }
+.cohere-compliance .count-num.is-ok     { color: var(--green); }
+
+.cohere-compliance .sl-value {
+  font-family: var(--cg-mono);
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.cohere-compliance .zone-link {
+  color: var(--blue);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cohere-compliance .zone-link:hover {
+  color: var(--folio-accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cohere-compliance .text-muted {
+  color: var(--muted);
+}
+
+/* ---------- 8 · Neutral outline chip (Applies To) ---------- */
+.cohere-compliance .chip-row {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.cohere-compliance .cohere-chip {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--folio-rule-strong);
+  background: transparent;
+  color: var(--folio-ink);
+  border-radius: 0;
+  padding: 0.18rem 0.6rem;
+  font-family: var(--cg-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+/* ---------- 9 · Empty states — stone panel + mono caption ---------- */
+.cohere-compliance .empty-state {
+  background: var(--stone);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+
+.cohere-compliance .empty-caption {
+  margin: 0;
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+}
+
+.cohere-compliance .compliance-tabs .p-datatable .p-datatable-emptymessage > td {
+  background: var(--stone);
+  padding: 2.5rem 1.5rem !important;
+  text-align: center;
+  border-bottom: none !important;
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+}
+
+/* ---------- 10 · Requirements filter ---------- */
+.cohere-compliance .requirements-filter {
+  width: 100%;
+  max-width: 26rem;
+}
+
+/* ---------- 11 · Loading state ---------- */
+.cohere-compliance .loading-block {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+/* ---------- 12 · Responsive ---------- */
+@media (max-width: 768px) {
+  .compliance-page.cohere-compliance {
+    padding: 1rem 1rem 1.75rem;
+  }
+
+  .cohere-compliance .cohere-masthead {
+    padding-bottom: 1.15rem;
+  }
+
+  .cohere-compliance .cohere-masthead-title {
+    font-size: clamp(2.05rem, 8vw, 2.6rem);
+  }
+
+  .cohere-compliance .section-label {
+    white-space: normal;
+  }
+
+  .cohere-compliance .kpi-row {
+    padding: 0.72rem 0.1rem;
+    gap: 0.6rem 1rem;
+  }
+
+  .cohere-compliance .kpi-row-value {
+    font-size: clamp(1.55rem, 7vw, 2rem);
+  }
+
+  .cohere-compliance .kpi-row-meta {
+    gap: 0.75rem;
+  }
+
+  .cohere-compliance .compliance-tabs .p-tabview-nav {
+    gap: 0.25rem 1.1rem;
+    overflow-x: auto;
+  }
+
+  .cohere-compliance .requirements-filter {
+    max-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cohere-compliance .kpi-row-arrow,
+  .cohere-compliance .kpi-row,
+  .cohere-compliance .compliance-tabs .p-tabview-nav-link {
+    transition: none;
+  }
+}

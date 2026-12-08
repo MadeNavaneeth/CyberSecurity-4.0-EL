@@ -1,0 +1,188 @@
+{
+  "title": "Setup",
+  "checking": "Verificando...",
+  "fields": {
+    "smtp": {
+      "host": "Host SMTP",
+      "port": "Porta",
+      "username": "Nome utente",
+      "password": "Password",
+      "fromEmail": "Email mittente",
+      "useTls": "Usa TLS"
+    },
+    "syslog": {
+      "host": "Server syslog",
+      "port": "Porta",
+      "protocol": "Protocollo",
+      "facility": "Facility (0-23)",
+      "enabled": "Abilita inoltro"
+    }
+  },
+  "strings": {
+    "description": "Configura le impostazioni del sistema per il tuo tenant",
+    "sso": {
+      "title": "Configurazione SSO",
+      "description": "Configura l'autenticazione Single Sign-On per il tenant"
+    },
+    "users": {
+      "title": "Gestione Utenti",
+      "description": "Gestisci gli utenti del sistema e i loro permessi"
+    },
+    "roles": {
+      "title": "Gestione Ruoli",
+      "description": "Configura i ruoli e i permessi degli utenti"
+    },
+    "notifications": {
+      "title": "Gestione Notifiche",
+      "description": "Configura le notifiche di sistema e la coda di invio"
+    },
+    "smtp": {
+      "title": "Configurazione SMTP",
+      "description": "Configura le impostazioni del server di posta elettronica",
+      "testConnection": "Test Connessione",
+      "saveSettings": "Salva Impostazioni"
+    },
+    "printTemplates": {
+      "title": "Template di Stampa",
+      "description": "Gestisci i template per la stampa dei dispositivi",
+      "initDescription": "Inizializza i template di default",
+      "initDefaults": "Inizializza Default",
+      "defaultTemplatesInfo": "I template di stampa predefiniti includono:",
+      "defaultTemplatesList": [
+        "Scheda Asset completa",
+        "Riepilogo Asset compatto"
+      ],
+      "defaultTemplate1": "Scheda Asset completa",
+      "defaultTemplate2": "Riepilogo Asset compatto",
+      "templatesInitialized": "Template di default inizializzati con successo",
+      "templatesAlreadyExist": "Template già esistenti per questo tenant",
+      "templatesInitError": "Errore nell'inizializzazione dei template"
+    },
+    "printedKit": {
+      "title": "Kit di Stampa",
+      "description": "Gestisci il kit di stampa dei dispositivi",
+      "generate": "Genera Printed Kit",
+      "generating": "Generazione in corso...",
+      "success": "Printed Kit generato con successo",
+      "error": "Errore nella generazione del Printed Kit",
+      "options": {
+        "includeAssets": "Include schede asset",
+        "includeSites": "Include informazioni stabilimenti",
+        "includeContacts": "Include contatti",
+        "includeSuppliers": "Include fornitori"
+      },
+      "info": {
+        "title": "Printed Kit - Documentazione Completa",
+        "description": "Genera una documentazione completa stampabile che include:",
+        "items": [
+          "Informazioni generali del tenant",
+          "Lista degli stabilimenti e aree",
+          "Schede complete di tutti gli asset",
+          "Contatti e fornitori"
+        ],
+        "item1": "Informazioni generali del tenant",
+        "item2": "Lista degli stabilimenti e aree",
+        "item3": "Schede complete di tutti gli asset",
+        "item4": "Contatti e fornitori",
+        "item5": "Panoramica asset critici"
+      },
+      "generationOptions": "Opzioni di generazione:"
+    },
+    "vulnerabilityFeeds": {
+      "title": "Feed Vulnerabilità",
+      "description": "Configura i feed di vulnerabilità (remoti e locali) per il matching automatico"
+    },
+    "externalLog": {
+      "title": "Log Esterno (Syslog)",
+      "description": "Inoltra gli eventi dell'audit log a un server syslog esterno",
+      "testConnection": "Test connessione",
+      "saveSettings": "Salva impostazioni",
+      "info": "Tutta l'attività registrata nell'audit log viene inoltre inviata al server syslog configurato."
+    },
+    "features": {
+      "title": "Moduli opzionali",
+      "description": "Abilita o disabilita i moduli del prodotto per questo tenant",
+      "help": "I moduli disabilitati spariscono dal menu e l'interfaccia si semplifica. I dati restano nel database.",
+      "iec62443": "Conformità ISA/IEC 62443",
+      "iec62443Hint": "Zone di sicurezza, condotti, valutazioni SR, evidenze e widget correlati in dashboard.",
+      "save": "Salva moduli",
+      "enabled": "Abilitato",
+      "disabled": "Disabilitato"
+    }
+  },
+  "messages": {
+    "smtpSaved": "Configurazione SMTP salvata",
+    "smtpTestSuccess": "Connessione SMTP testata con successo",
+    "templatesInitialized": "Template di default inizializzati con successo",
+    "templatesAlreadyExist": "Template già esistenti per questo tenant",
+    "smtpSaveError": "Errore nel salvataggio della configurazione SMTP",
+    "smtpTestError": "Errore nel test della connessione SMTP",
+    "syslogSaved": "Configurazione syslog salvata",
+    "syslogTestSuccess": "Messaggio di test inviato al server syslog",
+    "syslogSaveError": "Errore nel salvataggio della configurazione syslog",
+    "syslogTestError": "Errore nell'invio del messaggio di test al server syslog",
+    "templatesInitError": "Errore nell'inizializzazione dei template",
+    "featuresSaved": "Impostazioni moduli salvate. Ricarica la pagina se il menu non si aggiorna.",
+    "featuresSaveError": "Errore nel salvataggio delle impostazioni moduli"
+  },
+  "welcome": "Benvenuto in Industrace",
+  "description": "Configura la tua organizzazione e l'account amministratore per iniziare.",
+  "back": "Indietro",
+  "next": "Avanti",
+  "refresh": "Aggiorna",
+  "install": "Installa",
+  "goToLogin": "Vai al login",
+  "systemCheck": {
+    "title": "Verifica del sistema",
+    "description": "Verifica che l'ambiente sia pronto per l'installazione.",
+    "database": "Connessione al database",
+    "freshInstall": "Installazione nuova"
+  },
+  "organization": {
+    "title": "Organizzazione",
+    "description": "Dati di base della tua organizzazione.",
+    "name": "Nome organizzazione",
+    "namePlaceholder": "es. Acme Manufacturing",
+    "slug": "Identificatore",
+    "slugPlaceholder": "es. acme-manufacturing",
+    "language": "Lingua",
+    "languagePlaceholder": "Seleziona una lingua"
+  },
+  "admin": {
+    "title": "Account amministratore",
+    "description": "Il primo amministratore può accedere e creare altri utenti.",
+    "name": "Nome completo",
+    "namePlaceholder": "es. Mario Rossi",
+    "email": "Email",
+    "emailPlaceholder": "admin@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "Almeno 8 caratteri"
+  },
+  "review": {
+    "title": "Riepilogo",
+    "description": "Controlla i dettagli prima di installare.",
+    "organization": "Organizzazione",
+    "admin": "Amministratore"
+  },
+  "steps": {
+    "systemCheck": "Verifica del sistema",
+    "organization": "Organizzazione",
+    "admin": "Amministratore",
+    "review": "Riepilogo",
+    "complete": "Completato"
+  },
+  "errors": {
+    "required": "Questo campo è obbligatorio",
+    "invalidEmail": "Inserisci un indirizzo email valido",
+    "invalidSlug": "Usa solo lettere minuscole, numeri e trattini",
+    "passwordTooShort": "La password deve contenere almeno 8 caratteri",
+    "installationFailed": "Installazione non riuscita. Controlla i dati e riprova."
+  },
+  "success": {
+    "title": "Installazione completata",
+    "description": "La tua istanza Industrace è pronta.",
+    "credentials": "Credenziali di accesso",
+    "warning": "Cambia la password dell'amministratore dopo il primo accesso.",
+    "installed": "Installato correttamente"
+  }
+}

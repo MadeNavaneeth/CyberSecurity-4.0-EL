@@ -1,0 +1,48 @@
+{
+  "paperId": "05fe725f6c0905b819de5b2fedbeaabfca91fb11",
+  "externalIds": {
+    "DBLP": "journals/corr/abs-1908-04856",
+    "MAG": "2967263059",
+    "ArXiv": "1908.04856",
+    "DOI": "10.1145/3436242",
+    "CorpusId": 199577534
+  },
+  "title": "Exploit Prediction Scoring System (EPSS)",
+  "venue": "DTRAP",
+  "year": 2019,
+  "openAccessPdf": {
+    "url": "https://doi.org/10.1145/3436242",
+    "status": "GOLD",
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1908.04856, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2019-08-13",
+  "journal": {
+    "name": "Digital Threats: Research and Practice",
+    "pages": "1 - 17",
+    "volume": "2"
+  },
+  "authors": [
+    {
+      "authorId": "39667201",
+      "name": "Jay Jacobs"
+    },
+    {
+      "authorId": "2952105",
+      "name": "S. Romanosky"
+    },
+    {
+      "authorId": "1700532317",
+      "name": "Ben Edwards"
+    },
+    {
+      "authorId": "2587281",
+      "name": "Idris Adjerid"
+    },
+    {
+      "authorId": "48027204",
+      "name": "Michael Roytman"
+    }
+  ],
+  "abstract": "Despite the large investments in information security technologies and research over the past decades, the information security industry is still immature when it comes to vulnerability management. In particular, the prioritization of remediation efforts within vulnerability management programs predominantly relies on a mixture of subjective expert opinion and severity scores. Compounding the need for prioritization is the increase in the number of vulnerabilities the average enterprise has to remediate. This article describes the first open, data-driven framework for assessing vulnerability threat, that is, the probability that a vulnerability will be exploited in the wild within the first 12 months after public disclosure. This scoring system has been designed to be simple enough to be implemented by practitioners without specialized tools or software yet provides accurate estimates (ROC AUC = 0.838) of exploitation. Moreover, the implementation is flexible enough that it can be updated as more, and better, data becomes available. We call this system the Exploit Prediction Scoring System (EPSS)."
+}

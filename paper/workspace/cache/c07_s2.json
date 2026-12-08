@@ -1,0 +1,30 @@
+{
+  "paperId": "d6f62d56de026f2425f19ff0edb96c1f05107ce1",
+  "externalIds": {
+    "MAG": "2137749025",
+    "DOI": "10.1111/j.1539-6924.2008.01030.x",
+    "CorpusId": 45687028,
+    "PubMed": "18419665"
+  },
+  "title": "What's Wrong with Risk Matrices?",
+  "venue": "Risk Analysis",
+  "year": 2008,
+  "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null,
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/j.1539-6924.2008.01030.x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/j.1539-6924.2008.01030.x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2008-04-01",
+  "journal": {
+    "name": "Risk Analysis",
+    "volume": "28"
+  },
+  "authors": [
+    {
+      "authorId": "145769793",
+      "name": "L. Cox"
+    }
+  ],
+  "abstract": null
+}

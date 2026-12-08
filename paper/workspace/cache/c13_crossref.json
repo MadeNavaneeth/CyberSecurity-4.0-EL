@@ -1,0 +1,345 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "institution": [
+      {
+        "id": [
+          {
+            "id": "https://ror.org/05xpvk416",
+            "id-type": "ROR",
+            "asserted-by": "publisher"
+          },
+          {
+            "id": "https://www.isni.org/000000012158463X",
+            "id-type": "ISNI",
+            "asserted-by": "publisher"
+          }
+        ],
+        "name": "National Institute of Standards and Technology",
+        "department": [
+          "Information Technology Laboratory."
+        ]
+      }
+    ],
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ],
+      "date-time": "2026-12-07T20:22:55Z",
+      "timestamp": 1796674975441,
+      "version": "4.11.3"
+    },
+    "publisher-location": "Gaithersburg, MD",
+    "update-to": [
+      {
+        "DOI": "10.6028/nist.sp.800-82r2",
+        "type": "new_version",
+        "label": "New version",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2023,
+              9,
+              28
+            ]
+          ],
+          "date-time": "2023-09-28T00:00:00Z",
+          "timestamp": 1695859200000
+        }
+      }
+    ],
+    "reference-count": 0,
+    "publisher": "National Institute of Standards and Technology (U.S.)",
+    "funder": [
+      {
+        "DOI": "10.13039/100000161",
+        "name": "National Institute of Standards and Technology",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100000161",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100000161",
+        "name": "Information Technology Laboratory",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100000161",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "nvlpubs.nist.gov"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "abstract": "<jats:p>This document provides guidance on how to secure operational\n                technology (OT) while addressing their unique performance, reliability, and safety\n                requirements. OT encompasses a broad range of programmable systems and devices that\n                interact with the physical environment (or manage devices that interact with the\n                physical environment). These systems and devices detect or cause a direct change\n                through the monitoring and/or control of devices, processes, and events. Examples\n                include industrial control systems, building automation systems, transportation\n                systems, physical access control systems, physical environment monitoring systems,\n                and physical environment measurement systems. The document provides an overview of\n                OT and typical system topologies, identifies common threats and vulnerabilities to\n                these systems, and provides recommended security countermeasures to mitigate the\n                associated risks.</jats:p>",
+    "DOI": "10.6028/nist.sp.800-82r3",
+    "type": "report",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          20
+        ]
+      ],
+      "date-time": "2023-09-20T16:51:26Z",
+      "timestamp": 1695228686000
+    },
+    "update-policy": "https://doi.org/10.6028/nist-techpubs.crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 378,
+    "title": [
+      "Guide to Operational Technology (OT) security"
+    ],
+    "prefix": "10.6028",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-1220-5487",
+        "authenticated-orcid": false,
+        "given": "Keith",
+        "family": "Stouffer",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6489-2621",
+        "authenticated-orcid": false,
+        "given": "Michael",
+        "family": "Pease",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5488-8645",
+        "authenticated-orcid": false,
+        "given": "CheeYee",
+        "family": "Tang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8451-0515",
+        "authenticated-orcid": false,
+        "given": "Timothy",
+        "family": "Zimmerman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7446-7506",
+        "authenticated-orcid": false,
+        "given": "Victoria",
+        "family": "Pillitteri",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5007-3887",
+        "authenticated-orcid": false,
+        "given": "Suzanne",
+        "family": "Lightman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Adam",
+        "family": "Hahn",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephanie",
+        "family": "Saravia",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2003-3817",
+        "authenticated-orcid": false,
+        "given": "Aslam",
+        "family": "Sherule",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Thompson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "4068",
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          28
+        ]
+      ]
+    },
+    "container-title": [],
+    "original-title": [],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2024-10-11T14:55:06Z",
+      "timestamp": 1728658506000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          28
+        ]
+      ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.6028/nist.sp.800-82r3",
+    "relation": {
+      "replaces": [
+        {
+          "id-type": "doi",
+          "id": "10.6028/NIST.SP.800-82r2",
+          "asserted-by": "subject"
+        }
+      ]
+    },
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          28
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+        "URL": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+        "order": 0,
+        "name": "licensing",
+        "label": "Licensing Information",
+        "group": {
+          "name": "copyright_licensing",
+          "label": "Copyright, Fair Use, and Licensing"
+        }
+      },
+      {
+        "value": "https://doi.org/10.6028/NIST.SP.800-82r2",
+        "URL": "https://doi.org/10.6028/NIST.SP.800-82r2",
+        "order": 0,
+        "name": "publication_history",
+        "label": "Supersedes",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "order": 0,
+        "name": "publication_history",
+        "label": "Approved by the NIST Editorial Review Board on 2023-09-20",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  }
+}

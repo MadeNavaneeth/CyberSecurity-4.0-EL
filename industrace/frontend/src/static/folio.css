@@ -1,0 +1,854 @@
+/* ============================================================
+   FOLIO — editorial operations design language
+   ------------------------------------------------------------
+   A paper-and-ink system for theIndustrace shell: warm stock,
+   deep green band, signal vermilion, Geist / Geist Mono, rules
+   instead of cards, and square technical controls.
+
+   Loaded after main.css and cohere-global.css. This file owns the
+   visual layer; components keep their behaviour and markup.
+   ============================================================ */
+
+/* ---------- 0 · Typefaces (self-hosted, latin subset) ---------- */
+@font-face {
+  font-family: 'Geist';
+  src: url('../assets/fonts/geist-variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('../assets/fonts/geist-mono-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('../assets/fonts/geist-mono-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- 1 · Tokens ---------- */
+:root {
+  /* Noir surfaces */
+  --folio-paper: #080808;
+  --folio-paper-raised: #121212;
+  --folio-paper-sunk: #1a1a1a;
+  --folio-ink: #f4f2ee;
+  --folio-ink-2: #c7c3ba;
+  --folio-ink-3: #918c82;
+  --folio-rule: #2e2e2e;
+  --folio-rule-soft: #202020;
+  --folio-rule-strong: #4a4a4a;
+
+  /* The band — pure black so the page reads as one field */
+  --folio-band: #000000;
+  --folio-band-deep: #000000;
+  --folio-band-ink: #f4f2ee;
+  --folio-band-muted: #9c978d;
+  --folio-band-rule: rgba(244, 242, 238, 0.22);
+
+  /* Signal accent — the only warm colour outside the risk scale */
+  --folio-accent: #ff5c3c;
+  --folio-accent-ink: #ff8a70;
+  --folio-accent-bright: #ffb29f;
+  --folio-accent-wash: #2a1410;
+  --folio-cobalt: #f4f2ee;
+  --folio-cobalt-soft: #262626;
+
+  /* Semantic risk bands — colour used only where it carries meaning */
+  --folio-low: #7bc79a;
+  --folio-low-soft: #12241a;
+  --folio-medium: #d9b25c;
+  --folio-medium-soft: #271f10;
+  --folio-high: #f09a66;
+  --folio-high-soft: #2a1810;
+  --folio-critical: #ff6a4f;
+  --folio-critical-soft: #2a120f;
+
+  /* Type */
+  --font-display: 'Geist', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --font-body: 'Geist', 'Inter', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Legacy token remap so untouched pages inherit the same voice */
+  --cg-display: var(--font-display);
+  --cg-body: var(--font-body);
+  --cg-mono: var(--font-mono);
+  --cg-focus: var(--folio-accent);
+  --cg-ring: var(--folio-cobalt);
+  --ink: var(--folio-ink);
+  --muted: var(--folio-ink-3);
+  --hairline: var(--folio-rule);
+  --stone: var(--folio-paper-sunk);
+  --near-black: var(--folio-ink);
+  --deep-green: var(--folio-band);
+  --blue: var(--folio-cobalt);
+  --coral: var(--folio-accent);
+  --green: var(--folio-low);
+  --amber: var(--folio-medium);
+  --red: var(--folio-critical);
+  --cohere-black: #000000;
+  --cohere-navy: var(--folio-band-deep);
+
+  /* Main.css semantic remap */
+  --background-color: var(--folio-paper);
+  --card-bg: var(--folio-paper-raised);
+  --table-header-bg: var(--folio-paper);
+  --table-row-bg: var(--folio-paper-raised);
+  --table-alt-row-bg: var(--folio-paper);
+  --text-color: var(--folio-ink);
+  --text-color-light: var(--folio-ink-3);
+  --border-color: var(--folio-rule);
+  --primary-color: var(--folio-ink);
+  --primary-color-dark: var(--folio-band);
+  --success-color: var(--folio-low);
+  --danger-color: var(--folio-critical);
+  --warning-color: var(--folio-medium);
+  --info-color: var(--folio-cobalt);
+
+  /* PrimeVue surface remap used by older BaseDataTable / layout rules */
+  --surface-card: var(--folio-paper-raised);
+  --surface-section: var(--folio-paper);
+  --surface-border: var(--folio-rule);
+  --surface-hover: var(--folio-paper-sunk);
+  --surface-overlay: var(--folio-paper-raised);
+
+  color-scheme: dark;
+}
+
+/* ---------- 2 · Canvas ---------- */
+html,
+body {
+  background: var(--folio-paper) !important;
+  color: var(--folio-ink) !important;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body) !important;
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-variant-numeric: lining-nums;
+}
+
+.app-container,
+.main-content {
+  background: var(--folio-paper) !important;
+  color: var(--folio-ink) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display) !important;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  color: var(--folio-ink);
+}
+
+p { text-wrap: pretty; }
+
+a {
+  color: var(--folio-ink);
+  text-decoration-color: var(--folio-rule-strong);
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: var(--folio-accent-ink);
+  text-decoration-color: currentColor;
+}
+
+::selection {
+  background: var(--folio-accent);
+  color: var(--folio-paper-raised);
+}
+
+:focus-visible {
+  outline: 2px solid var(--folio-cobalt) !important;
+  outline-offset: 2px;
+}
+
+/* ---------- 3 · Shell ---------- */
+.modern-sidebar {
+  background: var(--folio-band-deep) !important;
+  border-right: 1px solid #262626 !important;
+  color: var(--folio-band-ink) !important;
+}
+
+.main-content {
+  min-width: 0;
+}
+
+::selection { color: #fff; }
+
+/* ---------- 4 · Buttons ---------- */
+.p-button {
+  background: var(--folio-ink) !important;
+  border: 1px solid var(--folio-ink) !important;
+  color: var(--folio-paper-raised) !important;
+  border-radius: 0 !important;
+  height: 38px;
+  padding: 0 18px !important;
+  font-family: var(--font-mono) !important;
+  font-size: 10.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: none;
+  box-shadow: none !important;
+  background-image: none !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.p-button .p-button-icon {
+  font-size: 0.78rem;
+}
+.p-button:enabled:hover {
+  background: var(--folio-accent) !important;
+  border-color: var(--folio-accent) !important;
+  color: var(--folio-paper) !important;
+}
+.p-button:enabled:active {
+  background: var(--folio-accent-ink) !important;
+  border-color: var(--folio-accent-ink) !important;
+  color: var(--folio-paper) !important;
+}
+.p-button:disabled,
+.p-button.p-disabled {
+  opacity: 0.38;
+}
+
+.p-button.p-button-secondary,
+.p-button.p-button-outlined {
+  background: transparent !important;
+  border: 1px solid var(--folio-ink) !important;
+  color: var(--folio-ink) !important;
+}
+.p-button.p-button-secondary:enabled:hover,
+.p-button.p-button-outlined:enabled:hover {
+  background: var(--folio-ink) !important;
+  border-color: var(--folio-ink) !important;
+  color: var(--folio-paper-raised) !important;
+}
+
+.p-button.p-button-text {
+  background: transparent !important;
+  border: 0 !important;
+  color: var(--folio-ink) !important;
+  padding: 0 6px !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.p-button.p-button-text:enabled:hover {
+  background: transparent !important;
+  color: var(--folio-accent-ink) !important;
+}
+
+.p-button.p-button-link {
+  background: transparent !important;
+  border: 0 !important;
+  color: var(--folio-cobalt) !important;
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: var(--font-body) !important;
+  font-size: 12px !important;
+}
+
+.p-button.p-button-icon-only {
+  width: 32px;
+  height: 32px;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  color: var(--folio-ink-3) !important;
+}
+.p-button.p-button-icon-only:enabled:hover {
+  background: var(--folio-paper-sunk) !important;
+  border-color: var(--folio-rule) !important;
+  color: var(--folio-ink) !important;
+}
+
+.p-button.p-button-danger,
+.p-button.p-button-outlined.p-button-danger {
+  background: transparent !important;
+  border-color: var(--folio-critical) !important;
+  color: var(--folio-critical) !important;
+}
+.p-button.p-button-danger:enabled:hover {
+  background: var(--folio-critical) !important;
+  color: var(--folio-paper) !important;
+}
+
+.p-button.p-button-sm {
+  height: 30px;
+  padding: 0 12px !important;
+  font-size: 9.5px !important;
+}
+
+/* Segmented controls */
+.p-selectbutton {
+  border: 1px solid var(--folio-ink) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  padding: 2px;
+  gap: 2px;
+  overflow: visible;
+}
+.p-selectbutton .p-button {
+  background: transparent !important;
+  border: 0 !important;
+  color: var(--folio-ink-3) !important;
+  height: 28px;
+  padding: 0 12px !important;
+  border-radius: 0 !important;
+  font-family: var(--font-mono) !important;
+  font-size: 9.5px !important;
+  letter-spacing: 0.08em;
+}
+.p-selectbutton .p-button:enabled:hover {
+  background: var(--folio-paper-sunk) !important;
+  color: var(--folio-ink) !important;
+}
+.p-selectbutton .p-button.p-highlight {
+  background: var(--folio-ink) !important;
+  color: var(--folio-paper-raised) !important;
+}
+
+/* ---------- 5 · Inputs ---------- */
+.p-inputtext,
+.p-inputtextarea,
+.p-textarea,
+.p-dropdown,
+.p-multiselect,
+.p-autocomplete .p-autocomplete-input,
+.p-calendar .p-inputtext,
+.p-inputnumber-input,
+.p-password-input,
+.p-chips .p-chips-multiple-container,
+input[type='search'],
+input[type='text'],
+input[type='email'],
+input[type='password'],
+select {
+  background: var(--folio-paper-raised) !important;
+  color: var(--folio-ink) !important;
+  border: 1px solid var(--folio-rule) !important;
+  border-radius: 0 !important;
+  font-family: var(--font-body) !important;
+  font-size: 13px !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.p-inputtext,
+.p-dropdown,
+.p-multiselect,
+.p-inputnumber,
+.p-calendar,
+.p-password {
+  min-height: 36px;
+}
+.p-inputtext {
+  padding: 7px 10px !important;
+}
+.p-dropdown .p-dropdown-label,
+.p-multiselect .p-multiselect-label {
+  padding: 8px 10px !important;
+  font-size: 13px;
+}
+.p-dropdown .p-dropdown-trigger,
+.p-multiselect .p-multiselect-trigger {
+  width: 32px;
+  color: var(--folio-ink-3);
+}
+.p-inputtext::placeholder,
+.p-inputtextarea::placeholder,
+.p-dropdown .p-dropdown-label.p-placeholder,
+.p-multiselect .p-multiselect-label.p-placeholder {
+  color: var(--folio-ink-3) !important;
+  opacity: 0.9;
+}
+.p-inputtext:enabled:hover,
+.p-dropdown:not(.p-disabled):hover,
+.p-multiselect:not(.p-disabled):hover {
+  border-color: var(--folio-ink-3) !important;
+}
+.p-inputtext:enabled:focus,
+.p-inputtextarea:enabled:focus,
+.p-textarea:enabled:focus,
+.p-dropdown:not(.p-disabled).p-focus,
+.p-multiselect:not(.p-disabled).p-focus,
+.p-calendar:not(.p-disabled).p-focus .p-inputtext,
+.p-autocomplete:not(.p-disabled).p-focus .p-autocomplete-input,
+.p-inputnumber-input:enabled:focus,
+.p-password-input:enabled:focus,
+.p-chips:not(.p-disabled).p-focus .p-chips-multiple-container {
+  border-color: var(--folio-ink) !important;
+  box-shadow: inset 0 -2px 0 var(--folio-accent) !important;
+  outline: none !important;
+}
+.p-inputtext[readonly] {
+  background: var(--folio-paper) !important;
+}
+.p-input-icon-left > i,
+.p-input-icon-left > .pi {
+  left: 11px;
+  color: var(--folio-ink-3);
+}
+.p-input-icon-left > .p-inputtext {
+  padding-left: 32px !important;
+}
+
+.p-checkbox .p-checkbox-box {
+  width: 15px;
+  height: 15px;
+  border: 1px solid var(--folio-rule-strong);
+  border-radius: 0;
+  background: var(--folio-paper-raised);
+}
+.p-checkbox .p-checkbox-box.p-highlight {
+  background: var(--folio-ink);
+  border-color: var(--folio-ink);
+}
+.p-checkbox .p-checkbox-icon {
+  font-size: 9px;
+}
+.p-checkbox-box.p-focus {
+  box-shadow: 0 0 0 2px var(--folio-paper), 0 0 0 4px var(--folio-cobalt) !important;
+}
+
+/* Overlays */
+.p-dropdown-panel,
+.p-multiselect-panel,
+.p-autocomplete-panel,
+.p-datepicker,
+.p-tieredmenu,
+.p-menu,
+.p-overlaypanel {
+  background: var(--folio-paper-raised) !important;
+  border: 1px solid var(--folio-rule-strong) !important;
+  border-radius: 0 !important;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45) !important;
+}
+.p-dropdown-panel .p-dropdown-header,
+.p-multiselect-panel .p-multiselect-header {
+  background: var(--folio-paper) !important;
+  border-bottom: 1px solid var(--folio-rule) !important;
+  border-radius: 0 !important;
+}
+.p-dropdown-panel .p-dropdown-item,
+.p-multiselect-panel .p-multiselect-item,
+.p-autocomplete-panel .p-autocomplete-item {
+  border-radius: 0 !important;
+  font-size: 13px;
+  color: var(--folio-ink) !important;
+}
+.p-dropdown-panel .p-dropdown-item:hover,
+.p-dropdown-panel .p-dropdown-item.p-focus,
+.p-multiselect-panel .p-multiselect-item:hover,
+.p-multiselect-panel .p-multiselect-item.p-focus,
+.p-autocomplete-panel .p-autocomplete-item:hover,
+.p-autocomplete-panel .p-autocomplete-item.p-focus {
+  background: var(--folio-paper-sunk) !important;
+}
+.p-dropdown-panel .p-dropdown-item.p-highlight,
+.p-multiselect-panel .p-multiselect-item.p-highlight {
+  background: var(--folio-ink) !important;
+  color: var(--folio-paper-raised) !important;
+}
+.p-datepicker .p-highlight {
+  background: var(--folio-ink) !important;
+  color: var(--folio-paper-raised) !important;
+}
+
+/* ---------- 6 · Data tables ---------- */
+.p-datatable,
+.p-datatable .p-datatable-wrapper {
+  background: transparent !important;
+}
+.p-datatable .p-datatable-thead,
+.p-datatable-scrollable-table > .p-datatable-thead {
+  background: var(--folio-paper) !important;
+}
+.p-datatable .p-datatable-header {
+  background: var(--folio-paper) !important;
+  border: 1px solid var(--folio-rule) !important;
+  border-bottom: 0 !important;
+  color: var(--folio-ink-3) !important;
+}
+.p-datatable .p-datatable-thead > tr > th {
+  background: transparent !important;
+  border: 0 !important;
+  border-top: 1.5px solid var(--folio-ink) !important;
+  border-bottom: 1px solid var(--folio-rule-strong) !important;
+  color: var(--folio-ink-3) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 9px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: none;
+  padding: 9px 10px !important;
+  white-space: nowrap;
+}
+.p-datatable .p-sortable-column .p-sortable-column-icon {
+  font-size: 0.6rem;
+  color: var(--folio-ink-3);
+  margin-left: 4px;
+}
+.p-datatable .p-datatable-tbody > tr {
+  background: transparent !important;
+}
+.p-datatable .p-datatable-tbody > tr > td {
+  border: 0 !important;
+  border-bottom: 1px solid var(--folio-rule-soft) !important;
+  background: transparent !important;
+  color: var(--folio-ink);
+  padding: 10px !important;
+  vertical-align: middle;
+}
+.p-datatable .p-datatable-tbody > tr:hover > td {
+  background: var(--folio-paper-raised) !important;
+}
+.p-datatable .p-datatable-tbody > tr.p-highlight > td,
+.p-datatable .p-datatable-tbody > tr[data-p-highlight='true'] > td {
+  background: var(--folio-paper-sunk) !important;
+}
+.p-datatable .p-datatable-tbody > tr.p-highlight > td:first-child {
+  box-shadow: inset 3px 0 0 var(--folio-accent);
+}
+.p-datatable .p-paginator {
+  background: transparent !important;
+  border-top: 1px solid var(--folio-rule) !important;
+  padding: 10px 0 !important;
+}
+.p-paginator .p-paginator-element {
+  border-radius: 0 !important;
+  color: var(--folio-ink-3);
+  min-width: 30px;
+  height: 30px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  background: transparent;
+}
+.p-paginator .p-paginator-element:not(.p-highlight):hover {
+  background: var(--folio-paper-sunk) !important;
+  color: var(--folio-ink);
+}
+.p-paginator .p-paginator-page.p-highlight {
+  background: var(--folio-ink) !important;
+  color: var(--folio-paper-raised) !important;
+}
+.p-paginator .p-dropdown {
+  min-height: 30px;
+  height: 30px;
+}
+.p-paginator .p-dropdown .p-dropdown-label {
+  padding: 4px 8px !important;
+  font-size: 11px !important;
+}
+.p-datatable .p-datatable-loading-overlay {
+  background: rgba(8, 8, 8, 0.8);
+}
+
+/* ---------- 7 · Tags / chips / badges ---------- */
+.p-tag {
+  background: transparent !important;
+  border: 1px solid currentColor !important;
+  border-radius: 0 !important;
+  color: var(--folio-ink-2) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 8.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: none;
+  padding: 2px 6px !important;
+  line-height: 1.5;
+}
+.p-tag.p-tag-success { color: var(--folio-low) !important; }
+.p-tag.p-tag-danger { color: var(--folio-critical) !important; }
+.p-tag.p-tag-warning { color: #e5c36a !important; }
+.p-tag.p-tag-info { color: var(--folio-cobalt) !important; }
+.p-tag.p-tag-secondary { color: var(--folio-ink-3) !important; }
+.p-tag.p-tag-help,
+.p-tag.p-tag-primary {
+  color: var(--folio-ink-2) !important;
+  border-color: var(--folio-rule) !important;
+}
+.p-tag.p-tag-success,
+.p-tag.p-tag-info,
+.p-tag.p-tag-warning,
+.p-tag.p-tag-danger,
+.p-tag.p-tag-help,
+.p-tag.p-tag-primary,
+.p-tag.p-tag-secondary {
+  background: transparent !important;
+}
+
+.badge-success,
+.badge-danger,
+.badge-warning,
+.badge-info {
+  background: transparent !important;
+}
+
+.p-badge {
+  background: var(--folio-ink) !important;
+  color: var(--folio-paper-raised) !important;
+  border-radius: 0 !important;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 9px;
+}
+
+/* ---------- 8 · Dialogs / cards / panels ---------- */
+.p-dialog {
+  background: var(--folio-paper-raised) !important;
+  border: 1px solid var(--folio-rule-strong) !important;
+  border-radius: 0 !important;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7) !important;
+  overflow: hidden;
+}
+.p-dialog .p-dialog-header {
+  background: var(--folio-band) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--folio-band-rule) !important;
+  border-radius: 0 !important;
+  color: var(--folio-band-ink) !important;
+  padding: 14px 20px !important;
+}
+.p-dialog .p-dialog-title {
+  font-family: var(--font-mono) !important;
+  font-size: 10px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: none;
+  color: var(--folio-band-ink) !important;
+}
+.p-dialog .p-dialog-header-icon {
+  color: var(--folio-band-ink) !important;
+  background: transparent !important;
+  border: 1px solid var(--folio-band-rule) !important;
+  border-radius: 0 !important;
+  width: 28px;
+  height: 28px;
+}
+.p-dialog .p-dialog-header-icon:hover {
+  background: var(--folio-accent) !important;
+  border-color: var(--folio-accent) !important;
+  color: var(--folio-paper) !important;
+}
+.p-dialog .p-dialog-header-icon:focus,
+.p-dialog .p-dialog-header-icon:focus-visible {
+  background: transparent !important;
+  color: var(--folio-band-ink) !important;
+  box-shadow: none !important;
+  outline: 2px solid var(--folio-rule-strong) !important;
+  outline-offset: 2px !important;
+}
+.p-dialog .p-dialog-content {
+  background: var(--folio-paper-raised) !important;
+  color: var(--folio-ink) !important;
+  padding: 22px !important;
+}
+.p-dialog .p-dialog-footer {
+  background: var(--folio-paper-raised) !important;
+  border-top: 1px solid var(--folio-rule) !important;
+  padding: 14px 20px !important;
+}
+.p-dialog-mask {
+  background: rgba(0, 0, 0, 0.72) !important;
+}
+
+.p-card,
+.p-panel {
+  background: var(--folio-paper-raised) !important;
+  border: 1px solid var(--folio-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.p-message {
+  background: var(--folio-paper-raised) !important;
+  border: 1px solid var(--folio-rule) !important;
+  border-left: 3px solid var(--folio-accent) !important;
+  border-radius: 0 !important;
+  color: var(--folio-ink) !important;
+}
+.p-message .p-message-summary { color: var(--folio-ink) !important; }
+.p-message .p-message-detail { color: var(--folio-ink-2) !important; }
+.p-message .p-message-icon { color: var(--folio-accent-ink) !important; }
+
+.p-tabview,
+.p-tabview-panels,
+.p-tabview-panel {
+  background: transparent !important;
+  color: var(--folio-ink) !important;
+}
+.p-tabview .p-tabview-nav {
+  background: transparent !important;
+  border-color: var(--folio-rule) !important;
+}
+.p-tabview .p-tabview-nav li .p-tabview-nav-link {
+  background: transparent !important;
+  border-color: transparent !important;
+  color: var(--folio-ink-3) !important;
+}
+.p-tabview .p-tabview-nav li.p-highlight .p-tabview-nav-link {
+  color: var(--folio-ink) !important;
+  border-color: var(--folio-accent) !important;
+}
+
+.p-toolbar {
+  background: var(--folio-paper-raised) !important;
+  border: 1px solid var(--folio-rule) !important;
+  border-radius: 0 !important;
+}
+
+.p-accordion .p-accordion-header-link {
+  background: var(--folio-paper-raised) !important;
+  border-color: var(--folio-rule) !important;
+  color: var(--folio-ink) !important;
+}
+.p-accordion .p-accordion-content {
+  background: var(--folio-paper-raised) !important;
+  border-color: var(--folio-rule) !important;
+  color: var(--folio-ink) !important;
+}
+
+.p-dataview .p-dataview-header,
+.p-dataview .p-dataview-content {
+  background: transparent !important;
+  border-color: var(--folio-rule) !important;
+  color: var(--folio-ink) !important;
+}
+
+.p-toast .p-toast-message {
+  background: var(--folio-paper-raised) !important;
+  border: 1px solid var(--folio-rule-strong) !important;
+  border-left: 4px solid var(--folio-ink) !important;
+  border-radius: 0 !important;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45) !important;
+}
+.p-toast .p-toast-summary {
+  font-family: var(--font-display) !important;
+  font-weight: 500;
+}
+.p-toast .p-toast-detail {
+  color: var(--folio-ink-2) !important;
+}
+
+.p-tooltip .p-tooltip-text {
+  background: var(--folio-ink) !important;
+  color: var(--folio-paper-raised) !important;
+  border-radius: 0 !important;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- 9 · Footer ---------- */
+.footer,
+.footer * {
+  font-family: var(--font-mono);
+}
+.footer {
+  background: var(--folio-paper) !important;
+  border-top: 1px solid var(--folio-rule);
+  color: var(--folio-ink-3) !important;
+}
+
+/* ---------- 9b · Legacy class compatibility ---------- */
+.card {
+  background: var(--folio-paper-raised) !important;
+  border: 1px solid var(--folio-rule) !important;
+  color: var(--folio-ink) !important;
+  border-radius: 0 !important;
+}
+.table,
+.table th,
+.table td {
+  background: transparent !important;
+  color: var(--folio-ink) !important;
+  border-color: var(--folio-rule) !important;
+}
+.form-control,
+.form-input {
+  background: var(--folio-paper-raised) !important;
+  border: 1px solid var(--folio-rule) !important;
+  border-radius: 0 !important;
+  color: var(--folio-ink) !important;
+}
+.form-control::placeholder,
+.form-input::placeholder {
+  color: var(--folio-ink-3) !important;
+}
+.btn-primary {
+  background: var(--folio-ink) !important;
+  border-color: var(--folio-ink) !important;
+  color: var(--folio-paper) !important;
+  border-radius: 0 !important;
+}
+.btn-outline {
+  background: transparent !important;
+  border-color: var(--folio-rule-strong) !important;
+  color: var(--folio-ink) !important;
+  border-radius: 0 !important;
+}
+
+/* ---------- 10 · Scrollbars ---------- */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--folio-paper);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--folio-rule-strong);
+  border: 2px solid var(--folio-paper);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--folio-ink-3);
+}
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--folio-rule-strong) var(--folio-paper);
+}
+
+/* ---------- 11 · Editorial helpers ---------- */
+.folio-kicker {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--folio-ink-3);
+}
+.folio-rule {
+  height: 1px;
+  background: var(--folio-rule);
+  border: 0;
+}
+
+/* ---------- 12 · Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- 13 · Print ---------- */
+@media print {
+  .page-content {
+    padding: 0 !important;
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "paperId": "fd837dfbc305d6f62e490192455533139b1f72fc",
+  "externalIds": {
+    "MAG": "2967819419",
+    "DBLP": "conf/IEEEares/LeanderCH19",
+    "DOI": "10.1145/3339252.3341481",
+    "CorpusId": 199527282
+  },
+  "title": "Applicability of the IEC 62443 standard in Industry 4.0 / IIoT",
+  "venue": "ARES",
+  "year": 2019,
+  "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3339252.3341481?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3339252.3341481, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "publicationDate": "2019-08-26",
+  "journal": {
+    "name": "Proceedings of the 14th International Conference on Availability, Reliability and Security"
+  },
+  "authors": [
+    {
+      "authorId": "151507032",
+      "name": "B. Leander"
+    },
+    {
+      "authorId": "2807301",
+      "name": "Aida Čaušević"
+    },
+    {
+      "authorId": "79309496",
+      "name": "H. Hansson"
+    }
+  ],
+  "abstract": "Today's industrial automation systems are undergoing a digital transformation that implies a shift towards the Internet of Things (IoT), leading to the Industrial Internet of Things (IIoT) paradigm. Existing Industrial Automated Control Systems (IACS), enriched with a potentially large number of IoT devices are expected to make systems more efficient, flexible, provide intelligence, and ultimately enable autonomous control. In general, the majority of such systems come with high level of criticality that calls for well-established methods and approaches when achieving cybersecurity, preferably prescribed by a standard. IEC 62443 is an industrial standard that provides procedures to manage risks related to cybersecurity threats in IACS. Given the new IIoT paradigm, it is likely that existing standards are not sufficiently aligned with the challenges related to developing and maintaining cybersecurity in such systems. In this paper we review the applicability of the IEC 62443 standard in IIoT contexts and discuss potential challenges the process owners might encounter. Our analysis underlines that some areas within the standard could prove difficult to reach compliance with. In particular, handling of cross zone communication and software updates require additional guidance."
+}

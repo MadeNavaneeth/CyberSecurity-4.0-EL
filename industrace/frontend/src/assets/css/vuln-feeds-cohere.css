@@ -1,0 +1,385 @@
+/* ============================================================
+   Cohere design language — Vulnerability Feeds (/vulnerability-feeds)
+   ------------------------------------------------------------
+   Wave J: scoped by the `.cohere-vf` wrapper class on the page
+   root (see VulnerabilityFeeds.vue). Imported unscoped so it can
+   reach the PrimeVue DataTable DOM. Every selector is prefixed
+   with `.cohere-vf`, so nothing here leaks into the rest of the
+   app. Reuses Wave A tokens from static/cohere-global.css.
+   ============================================================ */
+
+/* ---------- 1 · Page frame ---------- */
+.vulnerability-feeds-page.cohere-vf {
+  padding: 1.25rem 1.5rem 2.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  color: var(--ink);
+}
+
+/* ---------- 2 · Masthead (Wave B/C pattern, 2px ink rule) ---------- */
+.cohere-vf .cohere-masthead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 2.5rem;
+  flex-wrap: wrap;
+  padding: 0.5rem 0 1.4rem;
+  border-bottom: 2px solid var(--near-black);
+}
+
+.cohere-vf .cohere-masthead-copy {
+  min-width: 0;
+}
+
+.cohere-vf .cohere-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.9rem;
+  font-family: var(--cg-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+}
+
+.cohere-vf .cohere-kicker-mark {
+  width: 0.55rem;
+  height: 0.55rem;
+  background: var(--coral);
+  flex-shrink: 0;
+}
+
+.cohere-vf .cohere-masthead-title {
+  margin: 0;
+  font-family: var(--cg-display);
+  font-size: clamp(2.4rem, 5.2vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.cohere-vf .cohere-masthead-sub {
+  margin: 0.8rem 0 0;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: var(--muted);
+  max-width: 58ch;
+}
+
+.cohere-vf .cohere-masthead-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Filled action = near-black pill */
+.cohere-vf .cohere-btn-ink.p-button {
+  background: var(--near-black);
+  border: 1px solid var(--near-black);
+  color: #ffffff;
+  border-radius: 9999px;
+  padding: 0.52rem 1.2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.cohere-vf .cohere-btn-ink.p-button:enabled:hover {
+  background: var(--cohere-black);
+  border-color: var(--cohere-black);
+  color: #ffffff;
+}
+
+/* ---------- 3 · Loading ---------- */
+.cohere-vf .loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  gap: 1rem;
+  color: var(--muted);
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+/* ---------- 4 · Research table (feeds) ---------- */
+.cohere-vf .feeds-table-section {
+  margin-top: 1.6rem;
+}
+
+/* Wide tables scroll inside their own wrapper on small screens */
+.cohere-vf .p-datatable-wrapper {
+  overflow-x: auto;
+}
+
+.cohere-vf .p-datatable .p-datatable-header {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--hairline);
+  border-radius: 0;
+  padding: 0.1rem 0.1rem 0.8rem;
+}
+
+/* Mono uppercase chips (source / type) — outline, white fill */
+.cohere-vf .p-tag.cohere-mono-chip {
+  white-space: nowrap;
+  background: var(--folio-paper-raised);
+  color: var(--ink);
+  border-color: var(--hairline);
+}
+
+/* Source cell */
+.cohere-vf .feed-source-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.cohere-vf .feed-name {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.cohere-vf .feed-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.cohere-vf .feed-error-inline {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.25rem;
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: var(--red);
+  margin-top: 0.1rem;
+}
+.cohere-vf .feed-error-inline .pi {
+  font-size: 0.7rem;
+  margin-top: 0.2rem;
+}
+
+/* Type cell */
+.cohere-vf .feed-type-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.cohere-vf .feed-meta-line {
+  font-family: var(--cg-mono);
+  font-size: 0.68rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+/* URL cell */
+.cohere-vf .feed-url-cell {
+  display: block;
+  min-width: 0;
+}
+
+.cohere-vf .feed-url {
+  font-family: var(--cg-mono);
+  font-size: 0.76rem;
+  color: var(--blue);
+  text-decoration: none;
+  word-break: break-all;
+  line-height: 1.4;
+}
+.cohere-vf .feed-url:hover {
+  color: #124ea6;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cohere-vf .feed-url-muted {
+  font-family: var(--cg-mono);
+  color: var(--muted);
+}
+
+/* Last sync cell */
+.cohere-vf .feed-last-sync {
+  font-family: var(--cg-mono);
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.cohere-vf .feed-never {
+  font-family: var(--cg-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+/* Status cell */
+.cohere-vf .feed-status-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.cohere-vf .feed-sync-enabled {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--cg-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  padding: 0.12rem 0.45rem;
+  border-radius: 9999px;
+  border: 1px solid var(--hairline);
+  background: var(--folio-paper-raised);
+  width: fit-content;
+}
+.cohere-vf .feed-sync-enabled.is-enabled {
+  color: var(--green);
+  border-color: #bcd8c8;
+}
+.cohere-vf .feed-sync-enabled.is-disabled {
+  color: var(--muted);
+}
+
+.cohere-vf .feed-last-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--cg-mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-transform: lowercase;
+}
+
+/* Flat semantic dot for last-sync status */
+.cohere-vf .feed-status-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  flex-shrink: 0;
+  display: inline-block;
+}
+.cohere-vf .feed-status-dot-success { background: var(--green); }
+.cohere-vf .feed-status-dot-warning { background: var(--amber); }
+.cohere-vf .feed-status-dot-danger  { background: var(--red); }
+.cohere-vf .feed-status-dot-muted   { background: var(--muted); }
+
+/* Rows cell */
+.cohere-vf .feed-rows {
+  font-family: var(--cg-mono);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+/* Actions cell */
+.cohere-vf .feed-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.cohere-vf .feed-actions .p-button.p-button-sm {
+  padding: 0.32rem 0.75rem;
+  font-size: 0.8rem;
+}
+
+/* ---------- 5 · Empty state — stone panel + mono caption ---------- */
+.cohere-vf .cohere-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--stone);
+  color: var(--muted);
+  padding: 2rem 1rem;
+  border-bottom: none;
+}
+
+.cohere-vf .cohere-empty-caption {
+  font-family: var(--cg-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+}
+
+/* ---------- 6 · Stats strip — capability-card restraint ---------- */
+.cohere-vf .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1.25rem 2rem;
+  margin-bottom: 1.75rem;
+}
+
+.cohere-vf .stat-card {
+  border-top: 2px solid var(--near-black);
+  padding-top: 0.7rem;
+  min-width: 0;
+}
+
+.cohere-vf .stat-value {
+  font-family: var(--cg-display);
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.cohere-vf .stat-label {
+  margin-top: 0.4rem;
+  font-family: var(--cg-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--muted);
+}
+
+/* ---------- 7 · Responsive ---------- */
+@media (max-width: 1100px) {
+  .vulnerability-feeds-page.cohere-vf {
+    padding: 1rem 1.25rem 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .vulnerability-feeds-page.cohere-vf {
+    padding: 1rem 1rem 1.75rem;
+  }
+  .cohere-vf .cohere-masthead {
+    padding-bottom: 1.1rem;
+  }
+  .cohere-vf .cohere-masthead-title {
+    font-size: clamp(2.05rem, 9.5vw, 2.6rem);
+  }
+  .cohere-vf .feed-actions {
+    justify-content: flex-start;
+  }
+  .cohere-vf .stats-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1rem 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cohere-vf .feed-actions .p-button {
+    transition: none;
+  }
+}

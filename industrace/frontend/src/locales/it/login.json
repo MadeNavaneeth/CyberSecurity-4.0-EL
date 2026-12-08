@@ -1,0 +1,59 @@
+{
+  "title": "Login",
+  "messages": {
+    "ssoError": "Errore durante il login SSO"
+  },
+  "fields": {
+    "fullName": "Nome completo",
+    "firstName": "Nome",
+    "lastName": "Cognome",
+    "phone1": "Telefono 1",
+    "phone2": "Telefono 2",
+    "type": "Tipo",
+    "notes": "Note",
+    "internal": "Interno",
+    "supplier": "Fornitore",
+    "other": "Altro"
+  },
+  "strings": {
+    "email": "Email",
+    "password": "Password",
+    "welcomeMessage": "Benvenuto in Industrace",
+    "signIn": "Accedi",
+    "enterCredentials": "Inserisci le tue credenziali per accedere",
+    "emailPlaceholder": "Inserisci la tua email",
+    "passwordPlaceholder": "Inserisci la tua password",
+    "emailRequired": "L'email è obbligatoria",
+    "emailInvalid": "Inserisci un'email valida",
+    "passwordRequired": "La password è obbligatoria",
+    "rememberMe": "Ricordami",
+    "forgotPassword": "Password dimenticata?",
+    "or": "oppure",
+    "demoMode": "Modalità Demo",
+    "noAccount": "Non hai un account?",
+    "signUp": "Registrati",
+    "submit": "Accedi",
+    "headline": "Ogni asset. Un'unica console.",
+    "secureAccess": "Accesso OT sicuro",
+    "mastheadStrip": "Impianto di Produzione Principale · Console di Sicurezza OT · Dal 2026",
+    "securityNote": "MFA applicata dove configurata · La sessione scade dopo 30 minuti",
+    "loginWithMicrosoft": "Accedi con Microsoft",
+    "loginWithGoogle": "Accedi con Google",
+    "loginWithOkta": "Accedi con Okta",
+    "loginWithSSO": "Accedi con SSO",
+    "backToHome": "Torna alla home",
+    "workspaceSignIn": "Usa il tuo account Industrace per accedere al registro dei rischi.",
+    "rememberHelp": "Mantieni questa sessione quando chiudi il browser. Usa solo un dispositivo fidato."
+  },
+  "landing": {
+    "title": "Registro dei rischi industriali",
+    "description": "Stabilisci le priorità per i rischi delle apparecchiature industriali e verifica chi è responsabile della loro risoluzione.",
+    "openWorkspace": "Apri l’area di lavoro",
+    "assetsTitle": "Trova un asset",
+    "assetsDescription": "Cerca le apparecchiature e consulta i rischi associati.",
+    "prioritiesTitle": "Esamina le priorità",
+    "prioritiesDescription": "Confronta probabilità e impatto e scopri come è stato calcolato ogni punteggio.",
+    "followUpTitle": "Segui i progressi",
+    "followUpDescription": "Consulta responsabili, scadenze e stato di ogni rischio."
+  }
+}
